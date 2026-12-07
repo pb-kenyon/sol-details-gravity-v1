@@ -1,0 +1,537 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--Text-Primary:#1a1a1a;--Text-Secondary:#404040;--Text-Tertiary:#666666;--Text-Subtle:#808080;--Text-Primary-Inverse:#e5e5e5;--Text-Secondary-Inverse:#d1d1d1;--Text-Tertiary-Inverse:#bfbfbf;--Text-Selected:#1b3b62;--Text-Disabled:#595959;--Text-Disabled-Read-Only:#404040;--Text-Brand:#2f5c96;--Text-Brand-Subtle:#1b3b62;--Text-Link:#3355ff;--Text-Link-Hover:#2945ce;--Text-Link-Pressed:#1f349d;--Text-Required:#ba1515;--Text-Attention:#daa20b;--Text-Warning:#954e08;--Text-Negative:#ba1515;--Text-Negative-Hover:#7a1f1f;--Text-Negative-Pressed:#491717;--Text-Positive:#007c29;--Text-Primary-Static:#1a1a1a;--Text-Secondary-Static:#333333;--Text-Tertiary-Static:#666666;--Text-Primary-Inverse-Static:#e5e5e5;--Text-Secondary-Inverse-Static:#dbdbdb;--Text-Tertiary-Inverse-Static:#cccccc;--Text-Canvas-Palette-Neutral-1:#757575;--Text-Canvas-Palette-Neutral-2:#4d4d4d;--Text-Canvas-Palette-Neutral-3:#333333;--Text-Canvas-Palette-Neutral-4:#191919;--Text-Canvas-Palette-Red-1:#ee0000;--Text-Canvas-Palette-Red-2:#b50505;--Text-Canvas-Palette-Red-3:#670505;--Text-Canvas-Palette-Red-4:#2c0808;--Text-Canvas-Palette-Orange-1:#b26000;--Text-Canvas-Palette-Orange-2:#763f00;--Text-Canvas-Palette-Orange-3:#4d2900;--Text-Canvas-Palette-Orange-4:#1a0e00;--Text-Canvas-Palette-Yellow-1:#767a00;--Text-Canvas-Palette-Yellow-2:#595c00;--Text-Canvas-Palette-Yellow-3:#3b3d00;--Text-Canvas-Palette-Yellow-4:#191a00;--Text-Canvas-Palette-Green-1:#258733;--Text-Canvas-Palette-Green-2:#1f702a;--Text-Canvas-Palette-Green-3:#14481b;--Text-Canvas-Palette-Green-4:#0b280f;--Text-Canvas-Palette-Blue-1:#1f44ff;--Text-Canvas-Palette-Blue-2:#0024d9;--Text-Canvas-Palette-Blue-3:#001892;--Text-Canvas-Palette-Blue-4:#000a3c;--Text-Canvas-Palette-Purple-1:#b028ff;--Text-Canvas-Palette-Purple-2:#8300cf;--Text-Canvas-Palette-Purple-3:#510080;--Text-Canvas-Palette-Purple-4:#1c002c;--Background-Primary:#ffffff;--Background-Hover:#e5e5e5;--Background-Pressed:#dbdbdb;--Background-Neutral:#dbdbdb;--Background-Neutral-Hover:#d1d1d1;--Background-Neutral-Pressed:#b3b3b3;--Background-Selected:#d9e4fc;--Background-Focus:#ecf1fc;--Background-Subtle:#e5e5e5;--Background-Very-Subtle:#f0f0f0;--Background-Subtlest:#fafafa;--Background-Inverse:#1a1a1a;--Background-Disabled:#dbdbdb;--Background-Table-Row:#ffffff;--Background-Table-Row-Alt:#f5f5f5;--Background-Brand:#2f5c96;--Background-Brand-Alt:#445872;--Background-Brand-Hover:#1b3b62;--Background-Brand-Pressed:#153254;--Background-Brand-Subtle:#b9d0ff;--Background-Brand-Subtlest:#ecf1fc;--Background-Brand-Subtle-Hover:#d9e4fc;--Background-Brand-Subtle-Pressed:#b9d0ff;--Background-Brand-Very-Subtle:#d9e4fc;--Background-Info:#5a76ff;--Background-Info-Subtle:#d0d8ff;--Background-Attention:#ffbd0a;--Background-Attention-Hover:#daa20b;--Background-Attention-Pressed:#a17a12;--Background-Attention-Subtle:#fef2d0;--Background-Attention-Very-Subtle:#fef8e6;--Background-Attention-Subtlest:#fffbf2;--Background-Warning:#f27f0d;--Background-Warning-Hover:#c4670b;--Background-Warning-Pressed:#954e08;--Background-Warning-Subtle:#fce1c7;--Background-Warning-Very-Subtle:#fff4e9;--Background-Warning-Subtlest:#fff8f2;--Background-Negative:#ba1515;--Background-Negative-Hover:#7a1f1f;--Background-Negative-Pressed:#491717;--Background-Negative-Subtle:#f9caca;--Background-Negative-Very-Subtle:#fbeaea;--Background-Negative-Subtlest:#fdfafa;--Background-Positive:#009933;--Background-Positive-Subtle:#c4e7d0;--Background-Positive-Very-Subtle:#e0f1e6;--Background-Positive-Subtlest:#f4f9f6;--Background-Positive-Chip:#3cb665;--Background-Mono:#1a1a1a;--Background-Mono-Hover:#333333;--Background-Mono-Pressed:#4c4c4c;--Background-Inverse-Static:#1a1a1a;--Background-System-Static:#000000;--Background-Comment-Important:#f07272;--Background-Comment:#f7b06a;--Background-Project-Intake:#fce1c7;--Background-Project-Initial-Sourcing:#f9c998;--Background-Project-Solicitation:#ecf1fc;--Background-Project-Tendering:#d9e4fc;--Background-Project-Evaluation:#b9d0ff;--Background-Project-Contracting:#e0f1e6;--Background-Project-Fullfillment:#a7dcb9;--Background-Project-Payments:#70c98e;--Background-Heatmap-Red-L10:#ff6161;--Background-Heatmap-Red-L9:#ff7c7c;--Background-Heatmap-Red-L8:#ff9595;--Background-Heatmap-Red-L7:#ffa4a4;--Background-Heatmap-Red-L6:#ffb3b3;--Background-Heatmap-Red-L5:#ffc3c3;--Background-Heatmap-Red-L4:#ffd2d2;--Background-Heatmap-Red-L3:#ffe1e1;--Background-Heatmap-Red-L2:#fff0f0;--Background-Heatmap-Red-L1:#fff5f5;--Background-Heatmap-Orange-L10:#f3811c;--Background-Heatmap-Orange-L9:#f59038;--Background-Heatmap-Orange-L8:#f6a055;--Background-Heatmap-Orange-L7:#f8b071;--Background-Heatmap-Orange-L6:#f9bf8c;--Background-Heatmap-Orange-L5:#facda5;--Background-Heatmap-Orange-L4:#fcdabd;--Background-Heatmap-Orange-L3:#fde6d3;--Background-Heatmap-Orange-L2:#fef0e4;--Background-Heatmap-Orange-L1:#fef7f1;--Background-Heatmap-Yellow-L10:#fdbd00;--Background-Heatmap-Yellow-L9:#fdc41a;--Background-Heatmap-Yellow-L8:#fdca33;--Background-Heatmap-Yellow-L7:#fed14d;--Background-Heatmap-Yellow-L6:#fed766;--Background-Heatmap-Yellow-L5:#fede80;--Background-Heatmap-Yellow-L4:#fee599;--Background-Heatmap-Yellow-L3:#feebb3;--Background-Heatmap-Yellow-L2:#fff2cc;--Background-Heatmap-Yellow-L1:#fff8e6;--Background-Heatmap-Green-L10:#009933;--Background-Heatmap-Green-L9:#18a447;--Background-Heatmap-Green-L8:#30af5a;--Background-Heatmap-Green-L7:#48b96e;--Background-Heatmap-Green-L6:#60c481;--Background-Heatmap-Green-L5:#78cf95;--Background-Heatmap-Green-L4:#90daa8;--Background-Heatmap-Green-L3:#a8e5bc;--Background-Heatmap-Green-L2:#c0f0d0;--Background-Heatmap-Green-L1:#d8fae3;--Background-Heatmap-Blue-L10:#77b2ff;--Background-Heatmap-Blue-L9:#86bbff;--Background-Heatmap-Blue-L8:#95c3ff;--Background-Heatmap-Blue-L7:#a4ccff;--Background-Heatmap-Blue-L6:#b3d4ff;--Background-Heatmap-Blue-L5:#c3ddff;--Background-Heatmap-Blue-L4:#d2e5ff;--Background-Heatmap-Blue-L3:#e1eeff;--Background-Heatmap-Blue-L2:#f0f6ff;--Background-Heatmap-Blue-L1:#f5f9ff;--Background-Heatmap-Purple-L10:#9471ff;--Background-Heatmap-Purple-L9:#9e81ff;--Background-Heatmap-Purple-L8:#a78fff;--Background-Heatmap-Purple-L7:#b19eff;--Background-Heatmap-Purple-L6:#bcacff;--Background-Heatmap-Purple-L5:#c6baff;--Background-Heatmap-Purple-L4:#d1c8ff;--Background-Heatmap-Purple-L3:#ddd5ff;--Background-Heatmap-Purple-L2:#e8e3ff;--Background-Heatmap-Purple-L1:#f4f0ff;--Icon-Primary:#1a1a1a;--Icon-Secondary:#404040;--Icon-Tertiary:#666666;--Icon-Subtle:#808080;--Icon-Inverse:#e5e5e5;--Icon-Selected:#1b3b62;--Icon-Disabled:#666666;--Icon-Link:#3355ff;--Icon-Link-Hover:#2945ce;--Icon-Link-Pressed:#1f349d;--Icon-Brand:#2f5c96;--Icon-Brand-2:#1b3b62;--Icon-Neutral:#1a1a1a;--Icon-Neutral-Secondary:#333333;--Icon-Neutral-Tertiary:#4c4c4c;--Icon-Info:#3355ff;--Icon-Warning:#954e08;--Icon-Attention:#daa20b;--Icon-Negative:#ba1515;--Icon-Positive:#007c29;--Icon-Primary-Static:#1a1a1a;--Icon-Inverse-Static:#e5e5e5;--Border-Primary:#b3b3b3;--Icon-Rating:#2f5c96;--Icon-VL-Brand:#2b5926;--Icon-PB-Brand:#0a1c33;--Border-Subtle:#dbdbdb;--Border-Very-Subtle:#e5e5e5;--Border-Subtlest:#f0f0f0;--Border-Focus:#3355ff;--Border-Inverse:#ffffff;--Border-Selected:#3355ff;--Border-Disabled:#cccccc;--Border-Brand:#2f5c96;--Border-Info:#3355ff;--Border-Attention:#bd8e0f;--Border-Warning:#954e08;--Border-Negative:#e61a1a;--Border-Positive:#009933;--Border-Project-Intake:#c4670b;--Border-Project-Initial-Sourcing:#c4670b;--Border-Project-Solicitation:#1b3b62;--Border-Project-Tendering:#1b3b62;--Border-Project-Evaluation:#1b3b62;--Border-Project-Contracting:#14632e;--Border-Project-Fulfillment:#14632e;--Border-Project-Payments:#14632e;--Surface-L0:#ebebeb;--Surface-L1:#f0f0f0;--Surface-L2:#f5f5f5;--Surface-L3:#fafafa;--Surface-L4:#fafafa;--Surface-L5:#fafafa;--Surface-L6:#fafafa;--Surface-Edit-Mode:#d0d6e3;--Overlay-30:#ffffff4d;--Border-Mono:#1a1a1a;--Overlay-30-Static:#ffffff4d;--Overlay-30-Inverse:#0000004d;--Overlay-30-Inverse-Static:#0000004d;--Overlay-70:#ffffffb3;--Overlay-70-Static:#ffffffb3;--Overlay-70-Inverse:#000000b3;--Overlay-70-Inverse-Static:#000000b3;--Border-Comment-Important:#f07272;--Border-Comment:#f7b06a;--Brand-PB-Primary-Navy:#0a1c33;--Brand-PB-Primary-Blue:#0066ff;--Brand-PB-Primary-Light:#d6e0e5;--Brand-PB-Logo-Planet-Text:#ffffff;--Brand-PB-Logo-Planet-Background:#0a1c33;--Brand-PB-Logo-Bids-Background:#0066ff;--Brand-PB-Logo-Bids-Text:#ffffff;--Brand-VL-Primary-Navy:#141e2f;--Brand-VL-Primary-Blue:#5bb9eb;--Brand-VL-Primary-Green:#73c82c;--Brand-VL-Primary-Light:#797a7b;--Brand-VL-Logo-Text-Primary:#141e2f;--Brand-VL-Logo-Text-Secondary:#797a7b;--Brand-VL-Accessible-Background:#2b5926;--Brand-VL-Accessible-Text:#377b00;--Neutral-0:#ffffff;--Neutral-10:#fafafa;--Neutral-20:#f5f5f5;--Neutral-30:#f0f0f0;--Neutral-40:#ebebeb;--Neutral-50:#e5e5e5;--Neutral-75:#e0e0e0;--Neutral-100:#dbdbdb;--Neutral-125:#d6d6d6;--Neutral-150:#d1d1d1;--Neutral-200:#cccccc;--Neutral-250:#bfbfbf;--Neutral-300:#b3b3b3;--Neutral-350:#a6a6a6;--Neutral-400:#999999;--Neutral-450:#8c8c8c;--Neutral-500:#808080;--Neutral-550:#737373;--Neutral-600:#666666;--Neutral-650:#595959;--Neutral-700:#4c4c4c;--Neutral-750:#404040;--Neutral-800:#333333;--Neutral-850:#262626;--Neutral-900:#1a1a1a;--Neutral-950:#0d0d0d;--Neutral-975:#050505;--Neutral-1000:#000000;--Neutral-0--30:#ffffff4d;--Neutral-0--70:#ffffffb3;--Neutral-1000--30:#0000004d;--Neutral-1000--70:#000000b3;--Brand-50:#f3f7ff;--Brand-100:#ecf1fc;--Brand-150:#d9e4fc;--Brand-200:#b9d0ff;--Brand-250:#76a0f5;--Brand-300:#78a5ed;--Brand-400:#4380cd;--Brand-500:#2f5c96;--Brand-600:#1b3b62;--Brand-700:#153254;--Brand-800:#112945;--Brand-PB-Secondary-Yellow-25:#fffbf2;--Brand-850:#0e233c;--Brand-PB-Secondary-Blue-50:#ecf8fe;--Brand-900:#0b1a2b;--Brand-PB-Secondary-Yellow-50:#fef8e6;--Brand-950:#091523;--Brand-975:#050d16;--Brand-1000:#02080f;--Brand-PB-Secondary-Yellow-100:#fef2d0;--Brand-PB-Secondary-Blue-100:#d9f1fc;--Brand-PB-Secondary-Green-50:#f1faef;--Brand-Gravity-Black:#1c1c1c;--Brand-Gravity-Gray:#7d7d7d;--Brand-PB-Secondary-Green-100:#ddf3d9;--Brand-PB-Secondary-Green-200:#bbe7b4;--Brand-PB-Secondary-Green-300:#9adb8e;--Brand-PB-Secondary-Green-400:#7ad06a;--Brand-PB-Secondary-Green-500:#4ac43d;--Brand-PB-Secondary-Green-600:#3e9735;--Brand-PB-Secondary-Green-700:#398131;--Brand-PB-Secondary-Green-750:#377b00;--Brand-PB-Secondary-Green-800:#2b5926;--Brand-PB-Secondary-Green-850:#23471f;--Brand-PB-Secondary-Green-900:#152b12;--Brand-PB-Secondary-Green-950:#0e1d0c;--Brand-PB-Secondary-Green-1000:#070e06;--Brand-PB-Secondary-Yellow-200:#fde5a1;--Brand-PB-Secondary-Yellow-300:#fcd774;--Brand-PB-Secondary-Yellow-400:#fbca4b;--Brand-PB-Secondary-Yellow-500:#ffbd0a;--Brand-PB-Secondary-Yellow-600:#daa20b;--Brand-PB-Secondary-Yellow-650:#bd8e0f;--Brand-PB-Secondary-Yellow-700:#a17a12;--Brand-PB-Secondary-Yellow-750:#866713;--Brand-PB-Secondary-Yellow-800:#6b520f;--Brand-PB-Secondary-Yellow-850:#503e0b;--Brand-PB-Secondary-Yellow-900:#362908;--Brand-PB-Secondary-Yellow-950:#241b05;--Brand-PB-Secondary-Yellow-1000:#120e03;--Brand-PB-Secondary-Blue-200:#b3e3f9;--Brand-PB-Secondary-Blue-300:#8dd5f6;--Brand-PB-Secondary-Blue-400:#6ac8f3;--Brand-PB-Secondary-Blue-500:#33baf2;--Brand-PB-Secondary-Blue-600:#20a7df;--Brand-PB-Secondary-Blue-700:#1986b2;--Brand-PB-Secondary-Blue-750:#16759c;--Brand-PB-Secondary-Blue-800:#0f668a;--Brand-PB-Secondary-Blue-850:#0d5573;--Brand-PB-Secondary-Blue-900:#063447;--Brand-PB-Secondary-Blue-950:#05222e;--Brand-PB-Secondary-Blue-1000:#041016;--Brand-PB-Accessible-Background:#0a1c33;--Purple-100:#dcd0ff;--Purple-200:#bea9ff;--Purple-300:#a181ff;--Purple-400:#835aff;--Purple-500:#6633ff;--Purple-600:#5229ce;--Purple-700:#3f1f9d;--Purple-800:#2b166c;--Purple-900:#180c3b;--Blue-25:#eef1ff;--Blue-50:#e2e7ff;--Blue-100:#d0d8ff;--Blue-200:#a9b7ff;--Blue-300:#8196ff;--Blue-400:#5a76ff;--Blue-500:#3355ff;--Blue-600:#2945ce;--Blue-700:#1f349d;--Blue-800:#16246c;--Green-25:#f4f9f6;--Blue-900:#0c133b;--Green-50:#e0f1e6;--Green-100:#c4e7d0;--Green-150:#a7dcb9;--Green-200:#8ad1a2;--Green-250:#70c98e;--Green-300:#62c081;--Green-400:#31ad5a;--Green-500:#009933;--Green-600:#007c29;--Green-700:#14632e;--Green-800:#10361d;--Green-900:#091b0f;--Orange-25:#fff8f2;--Green-1000:#0a140d;--Orange-50:#fff4e9;--Orange-100:#fce1c7;--Orange-200:#f9c998;--Orange-300:#f7b06a;--Orange-400:#f4983b;--Orange-500:#f27f0d;--Orange-600:#c4670b;--Orange-700:#954e08;--Orange-800:#673606;--Red-25:#fdfafa;--Orange-900:#381d03;--Red-50:#fbeaea;--Red-100:#f9caca;--Red-200:#f49e9e;--Red-300:#f07272;--Red-400:#fb4949;--Red-500:#e61a1a;--Red-600:#ba1515;--Red-700:#7a1f1f;--Red-800:#491717;--Red-900:#290d0d;--Red-1000:#1d0f0f;--Orange-950:#211101;--Effects-Focus:#3355ff;--Effects-Shadow:#0909091a;--Border-Width-None:0px;--Border-Width-XS:0.5px;--Border-Width-S:1px;--Border-Width-M:1.5px;--Desktop-1920px:1920px;--Desktop-1440px:1440px;--Tablet-1024px:1024px;--Tablet-768px:768px;--Mobile-393px:393px;--Size-XS:10px;--Size-S:12px;--Size-M:14px;--Size-L:16px;--Size-XL:18px;--Size-2XL:20px;--Size-3XL:24px;--Size-4XL:28px;--Size-5XL:32px;--Size-6XL:40px;--Size-7XL:48px;--Size-8XL:56px;--Size-9XL:64px;--Size-10XL:72px;--Heading-5XL-Regular-Size:72px;--Heading-5XL-Light-Size:72px;--Heading-5XL-Semi-Bold-Size:72px;--Heading-3XL-Light-Size:56px;--Heading-3XL-Regular-Size:56px;--Heading-3XL-Semi-Bold-Size:56px;--Heading-4XL-Light-Size:64px;--Heading-4XL-Regular-Size:64px;--Heading-4XL-Semi-Bold-Size:64px;--Heading-2XL-Light-Size:48px;--Heading-2XL-Regular-Size:48px;--Heading-2XL-Semi-Bold-Size:48px;--Heading-XL-Light-Size:40px;--Heading-XL-Regular-Size:40px;--Heading-XL-Semi-Bold-Size:40px;--Heading-S-Light-Size:20px;--Heading-S-Regular-Size:20px;--Heading-S-Semi-Bold-Size:20px;--Heading-M-Light-Size:24px;--Heading-M-Regular-Size:24px;--Heading-M-Semi-Bold-Size:24px;--Heading-L-Regular-Size:32px;--Heading-L-Light-Size:32px;--Heading-L-Semi-Bold-Size:32px;--Heading-XS-Light-Size:16px;--Heading-XS-Regular-Size:16px;--Heading-XS-Semi-Bold-Size:16px;--Link-M-Semi-Bold-Size:14px;--Link-L-Semi-Bold-Size:16px;--Link-S-Semi-Bold-Size:12px;--Label-M-Semi-Bold-Size:14px;--Label-L-Semi-Bold-Size:16px;--Label-S-Semi-Bold-Size:12px;--Heading-2XS-Light-Size:14px;--Heading-2XS-Semi-Bold-Size:14px;--Heading-2XS-Regular-Size:14px;--Space-None:0px;--Border-Radius-None:0px;--Border-Radius-XS:4px;--Border-Radius-S:8px;--Border-Radius-M:12px;--Border-Radius-L:16px;--Border-Radius-XL:24px;--Border-Radius-2XL:32px;--Border-Radius-3XL:40px;--Border-Radius-4XL:48px;--Border-Radius-5XL:56px;--Border-Radius-6XL:64px;--Border-Radius-Pill:999px;--Border-Width-L:2px;--Border-Width-XL:4px;--Border-Width-2XL:8px;--Breakpoint-Width:1440px;--Family-Main:Ubuntu;--Family-Secondary:Noto Sans Mono;--Weight-Light:300;--Weight-Regular:400;--Weight-Semi-Bold:500;--Weight-Bold:700;--Heading-5XL-Light-Weight:300;--Heading-5XL-Regular-Weight:400;--Heading-5XL-Semi-Bold-Weight:500;--Heading-4XL-Light-Weight:300;--Heading-3XL-Light-Weight:300;--Heading-3XL-Regular-Weight:400;--Heading-3XL-Semi-Bold-Weight:500;--Heading-4XL-Regular-Weight:400;--Heading-4XL-Semi-Bold-Weight:500;--Heading-2XL-Light-Weight:300;--Heading-2XL-Regular-Weight:400;--Heading-2XL-Semi-Bold-Weight:500;--Heading-XL-Light-Weight:300;--Heading-XL-Regular-Weight:400;--Heading-XL-Semi-Bold-Weight:500;--Heading-L-Light-Weight:300;--Heading-M-Light-Weight:300;--Heading-S-Light-Weight:300;--Heading-S-Regular-Weight:400;--Heading-S-Semi-Bold-Weight:500;--Heading-M-Regular-Weight:400;--Heading-M-Semi-Bold-Weight:500;--Heading-L-Regular-Weight:400;--Heading-L-Semi-Bold-Weight:500;--Heading-XS-Light-Weight:300;--Heading-XS-Regular-Weight:400;--Heading-XS-Semi-Bold-Weight:500;--Text-2XL-Regular-Weight:400;--Text-XL-Regular-Weight:400;--Text-L-Regular-Weight:400;--Text-M-Regular-Weight:400;--Text-S-Regular-Weight:400;--Text-2XL-Semi-Bold-Weight:500;--Text-XL-Semi-Bold-Weight:500;--Text-L-Semi-Bold-Weight:500;--Text-M-Semi-Bold-Weight:500;--Text-S-Semi-Bold-Weight:500;--Link-L-Semi-Bold-Weight:500;--Link-M-Semi-Bold-Weight:500;--Link-S-Semi-Bold-Weight:500;--Label-L-Semi-Bold-Weight:500;--Label-M-Semi-Bold-Weight:500;--Label-S-Semi-Bold-Weight:500;--Heading-2XS-Light-Weight:300;--Heading-2XS-Regular-Weight:400;--Heading-2XS-Semi-Bold-Weight:500;--Text-XS-Regular-Weight:400;--Text-XS-Semi-Bold-Weight:500;--Line-Height-XS:12px;--Line-Height-S:16px;--Line-Height-M:20px;--Line-Height-L:24px;--Line-Height-XL:26px;--Line-Height-2XL:28px;--Line-Height-3XL:32px;--Line-Height-4XL:36px;--Line-Height-5XL:40px;--Line-Height-6XL:48px;--Line-Height-7XL:56px;--Line-Height-8XL:64px;--Line-Height-9XL:72px;--Line-Height-10XL:80px;--Heading-5XL-Regular-Line-Height:80px;--Heading-5XL-Light-Line-Height:80px;--Heading-5XL-Semi-Bold-Line-Height:80px;--Heading-3XL-Light-Line-Height:64px;--Heading-3XL-Regular-Line-Height:64px;--Heading-3XL-Semi-Bold-Line-Height:64px;--Heading-4XL-Light-Line-Height:72px;--Heading-4XL-Regular-Line-Height:72px;--Heading-4XL-Semi-Bold-Line-Height:72px;--Heading-2XL-Light-Line-Height:56px;--Heading-2XL-Regular-Line-Height:56px;--Heading-2XL-Semi-Bold-Line-Height:56px;--Heading-XL-Light-Line-Height:48px;--Heading-XL-Regular-Line-Height:48px;--Heading-XL-Semi-Bold-Line-Height:48px;--Heading-S-Light-Line-Height:28px;--Heading-S-Regular-Line-Height:28px;--Heading-S-Semi-Bold-Line-Height:28px;--Heading-M-Light-Line-Height:32px;--Heading-M-Regular-Line-Height:32px;--Heading-M-Semi-Bold-Line-Height:32px;--Heading-L-Regular-Line-Height:40px;--Heading-L-Light-Line-Height:40px;--Heading-L-Semi-Bold-Line-Height:40px;--Heading-XS-Light-Line-Height:24px;--Heading-XS-Regular-Line-Height:24px;--Heading-XS-Semi-Bold-Line-Height:24px;--Text-2XL-Regular-Line-Height:32px;--Text-XL-Regular-Line-Height:28px;--Text-L-Regular-Line-Height:24px;--Text-M-Regular-Line-Height:20px;--Text-S-Regular-Line-Height:16px;--Text-2XL-Semi-Bold-Line-Height:32px;--Text-XL-Semi-Bold-Line-Height:28px;--Text-L-Semi-Bold-Line-Height:24px;--Text-M-Semi-Bold-Line-Height:20px;--Text-S-Semi-Bold-Line-Height:16px;--Link-M-Semi-Bold-Line-Height:20px;--Link-L-Semi-Bold-Line-Height:24px;--Link-S-Semi-Bold-Line-Height:16px;--Label-M-Semi-Bold-Line-Height:20px;--Label-L-Semi-Bold-Line-Height:24px;--Label-S-Semi-Bold-Line-Height:16px;--Heading-2XS-Light-Line-Height:20px;--Heading-2XS-Semi-Bold-Line-Height:20px;--Heading-2XS-Regular-Line-Height:20px;--Letter-Spacing-XS:-1px;--Letter-Spacing-S:-0.5px;--Letter-Spacing-None:0px;--Heading-5XL-Regular-Letter-Spacing:-1px;--Heading-5XL-Light-Letter-Spacing:-1px;--Heading-5XL-Semi-Bold-Letter-Spacing:-1px;--Heading-3XL-Light-Letter-Spacing:-1px;--Heading-3XL-Regular-Letter-Spacing:-1px;--Heading-3XL-Semi-Bold-Letter-Spacing:-1px;--Heading-4XL-Light-Letter-Spacing:-1px;--Heading-4XL-Regular-Letter-Spacing:-1px;--Heading-4XL-Semi-Bold-Letter-Spacing:-1px;--Heading-2XL-Light-Letter-Spacing:-1px;--Heading-2XL-Regular-Letter-Spacing:-1px;--Heading-2XL-Semi-Bold-Letter-Spacing:-1px;--Heading-XL-Light-Letter-Spacing:-1px;--Heading-XL-Regular-Letter-Spacing:-1px;--Heading-XL-Semi-Bold-Letter-Spacing:-1px;--Heading-S-Light-Letter-Spacing:-0.5px;--Heading-S-Regular-Letter-Spacing:-0.5px;--Heading-S-Semi-Bold-Letter-Spacing:-0.5px;--Heading-M-Light-Letter-Spacing:-0.5px;--Heading-M-Regular-Letter-Spacing:-0.5px;--Heading-M-Semi-Bold-Letter-Spacing:-0.5px;--Heading-L-Regular-Letter-Spacing:-1px;--Heading-L-Light-Letter-Spacing:-1px;--Heading-L-Semi-Bold-Letter-Spacing:-1px;--Heading-XS-Light-Letter-Spacing:-0.5px;--Heading-XS-Regular-Letter-Spacing:-0.5px;--Heading-XS-Semi-Bold-Letter-Spacing:-0.5px;--Text-2XL-Regular-Letter-Spacing:0px;--Text-XL-Regular-Letter-Spacing:0px;--Text-L-Regular-Letter-Spacing:0px;--Text-M-Regular-Letter-Spacing:0px;--Text-S-Regular-Letter-Spacing:0px;--Text-2XL-Semi-Bold-Letter-Spacing:0px;--Text-XL-Semi-Bold-Letter-Spacing:0px;--Text-L-Semi-Bold-Letter-Spacing:0px;--Text-M-Semi-Bold-Letter-Spacing:0px;--Text-S-Semi-Bold-Letter-Spacing:0px;--Link-M-Semi-Bold-Letter-Spacing:0px;--Link-L-Semi-Bold-Letter-Spacing:0px;--Link-S-Semi-Bold-Letter-Spacing:0px;--Label-M-Semi-Bold-Letter-Spacing:0px;--Label-L-Semi-Bold-Letter-Spacing:0px;--Label-S-Semi-Bold-Letter-Spacing:0px;--Heading-2XS-Light-Letter-Spacing:0px;--Heading-2XS-Semi-Bold-Letter-Spacing:0px;--Heading-2XS-Regular-Letter-Spacing:0px;--Text-XS-Regular-Letter-Spacing:0px;--Text-XS-Semi-Bold-Letter-Spacing:-0.5px;--Text-2XL-Regular-Size:24px;--Text-XL-Regular-Size:20px;--Text-L-Regular-Size:16px;--Text-M-Regular-Size:14px;--Text-S-Regular-Size:12px;--Text-2XL-Semi-Bold-Size:24px;--Text-XL-Semi-Bold-Size:20px;--Text-L-Semi-Bold-Size:16px;--Text-M-Semi-Bold-Size:14px;--Text-S-Semi-Bold-Size:12px;--Text-XS-Regular-Size:10px;--Text-XS-Semi-Bold-Size:10px;--font-ubuntu:Ubuntu;--font-messina:Noto Sans Mono;--font-source-code-pro:Source Code Pro;--font-roboto:Roboto;}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Solicitation Summary</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/planetbidsgravity/tokens.css">
+<link rel="stylesheet" href="ds/planetbidsgravity/components/bundle.css">
+<script src="ds/planetbidsgravity/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+/* ◐ OVERRIDE (Kenyon 10/26/2026): Card header "Compact" variant on every card (usability testing: cards too large, too much wasted space).
+   Title: Heading M Semi Bold (24px) -> Heading S Semi Bold (20px). Header padding: Space-XL (24px) -> Space-M (12px) on all sides (top was already 12px).
+   Card top padding (Space-M 12px, stacked on the header's own 12px) removed so the header sits 12px from the card top.
+   React Card has no size/compact prop; logged in Requirements Notes > Technical requirements. */
+[data-testid="gravity-card"]{padding-top:0!important}
+[data-testid="gravity-card-header"]{padding:var(--Space-M)!important}
+[data-testid="gravity-card-title"]{font-size:var(--Heading-S-Semi-Bold-Size)!important;line-height:var(--Heading-S-Semi-Bold-Line-Height)!important;letter-spacing:var(--Heading-S-Semi-Bold-Letter-Spacing)!important;font-weight:var(--Heading-S-Semi-Bold-Weight)!important}
+/* Body font (11/16/2026): portaled Gravity Modals render under <body>, outside the page root, so they inherit the body font; without this they fell back to the browser serif. */
+body{font-family:Ubuntu,sans-serif;color:var(--Text-Primary)}
+[class*="gravity-modal-module__body"]{overflow-x:hidden}
+/* Gravity Modal in the canvas preview (11/16/2026): the Modal portals to <body> with position:fixed, which the canvas preview does not resolve to the artboard. Positioned against the body instead (the body is the artboard, 100vh), it renders the same in the preview and in Play. */
+body{position:relative;min-height:100vh}
+[class*="gravity-modal-module__overlay"]{position:absolute!important}
+[class*="gravity-modal-module__modal"]{position:absolute!important}
+body{margin:0;background:var(--Surface-L3)}
+a{color:var(--Text-Link)}a:hover{color:var(--Text-Link-Hover)}
+[data-testid="gravity-card"]{width:100%;min-width:300px;flex:1 1 auto;box-sizing:border-box}
+[data-mode="read"] [data-testid="gravity-card"]{box-shadow:0 0 4px 0 var(--Effects-Shadow),0 4px 8px 0 var(--Effects-Shadow)}
+[data-mode="edit"] [data-testid="gravity-card"]{box-shadow:0 0 6px 0 var(--Effects-Shadow),0 10px 16px 0 var(--Effects-Shadow)}
+/* Responsive shell: Side Nav pushes content at Desktop+ (hide = width 0) and is a modal overlay below the composite header at Tablet/Phone. 300ms ease-in-out; immediate with reduced motion. */
+.shell-sidenav{flex:0 0 auto;display:flex;width:260px;overflow:hidden;transition:width 300ms ease-in-out}
+.shell-sidenav[data-mode="desk"][data-open="false"]{width:0;visibility:hidden;transition:width 300ms ease-in-out,visibility 0s linear 300ms}
+.shell-sidenav[data-mode="overlay"]{position:absolute;top:0;bottom:0;left:0;z-index:20;transform:translateX(-100%);visibility:hidden;box-shadow:0 0 6px 0 var(--Effects-Shadow),0 10px 16px 0 var(--Effects-Shadow);transition:transform 300ms ease-in-out,visibility 0s linear 300ms}
+.shell-sidenav[data-mode="overlay"][data-open="true"]{transform:none;visibility:visible;transition:transform 300ms ease-in-out,visibility 0s}
+.shell-scrim{display:none}
+.shell-scrim[data-mode="overlay"]{display:block;position:absolute;inset:0;z-index:15;background:var(--Overlay-30-Inverse);opacity:0;pointer-events:none;transition:opacity 300ms ease-in-out}
+.shell-scrim[data-mode="overlay"][data-open="true"]{opacity:1;pointer-events:auto}
+@media (prefers-reduced-motion: reduce){.shell-sidenav,.shell-scrim{transition:none!important}}
+
+/* ---- SUMMARY (Kenyon 11/27/2026): a long, readable, read-only rendering of the whole solicitation. No cards: content in main content, document style.
+   Sticky "On this page" outline on the right (scroll-spy); below ~1100px of main width it becomes a sticky "Jump to section" select at the top.
+   Section headings are sticky while their section scrolls; large tables show 25 rows then "Show all n". Find in summary (Tool Bar search) highlights matches. ---- */
+.sm-main{flex:1 1 auto;min-width:0;min-height:0;overflow-y:auto;overflow-x:hidden;box-sizing:border-box;padding:0 var(--Space-XL) var(--Space-4XL, 80px);position:relative;scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){.sm-main{scroll-behavior:auto}}
+[data-tier="phone"] .sm-main{padding:0 var(--Space-L) var(--Space-3XL, 64px)}
+.sm-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:var(--Space-2XL, 32px);align-items:start}
+.sm-layout[data-narrow="true"]{grid-template-columns:minmax(0,1fr)}
+.sm-doc{min-width:0}
+.sm-toc{position:sticky;top:0;padding-top:var(--Space-XL);max-height:100vh;overflow-y:auto;box-sizing:border-box}
+.sm-toc h2{margin:0 0 var(--Space-S);font-size:var(--Label-M-Semi-Bold-Size, 14px);line-height:var(--Label-M-Semi-Bold-Line-Height, 20px);font-weight:500;color:var(--Text-Secondary);text-transform:none}
+.sm-toc ol{list-style:none;margin:0;padding:0;border-left:1px solid var(--Border-Subtle)}
+.sm-toc a{display:flex;justify-content:space-between;gap:var(--Space-S);padding:var(--Space-XS) var(--Space-M);margin-left:-1px;border-left:2px solid transparent;text-decoration:none;color:var(--Text-Secondary);font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height)}
+.sm-toc a:hover{color:var(--Text-Primary);background:var(--Background-Hover)}
+.sm-toc a[aria-current="true"]{color:var(--Text-Selected);border-left-color:var(--Border-Selected, var(--Text-Selected));font-weight:500}
+.sm-toc .sm-toc-n{color:var(--Text-Tertiary);font-variant-numeric:tabular-nums}
+.sm-toc ol ol{border-left:0}
+.sm-toc ol ol a{padding-left:var(--Space-XL);font-size:var(--Text-S-Regular-Size, 12px);line-height:var(--Text-S-Regular-Line-Height, 16px)}
+/* Print toggles in On this page (Kenyon 12/03/2026, from the legacy print options): each section has an on/off Toggle (included in print) at the
+   right of its row; Notified Vendors > Compact and Submissions > Exclude line items are nested option rows (disabled while their section is off).
+   Toggles change print only, never the page. Off sections show their label in Text/Tertiary. */
+.sm-toc-cap{margin:0 0 var(--Space-S);font-size:var(--Text-S-Regular-Size, 12px);line-height:var(--Text-S-Regular-Line-Height, 16px);color:var(--Text-Secondary)}
+.sm-toc-row{display:flex;align-items:center;gap:var(--Space-XS)}
+.sm-toc-row>a{flex:1 1 auto;min-width:0}
+.sm-toc-row>.sm-toc-sw{flex:0 0 auto;display:inline-flex;align-items:center}
+/* On this page v2 (Kenyon 12/03/2026): 300px wide; items Text/Primary, off items Text/Disabled; the toggles also show or hide the section on the page. */
+.sm-toc a,.sm-toc a:hover,.sm-toc a[aria-current="true"],.sm-toc-opt{color:var(--Text-Primary)}
+.sm-toc a[data-off="true"],.sm-toc a[data-off="true"] .sm-toc-n,.sm-toc-opt[data-disabled="true"],.sm-toc-opt[data-off="true"]{color:var(--Text-Disabled)}
+.sm-toc a[data-off="true"]{cursor:default}
+.sm-empty{padding:var(--Space-3XL, 48px) 0;color:var(--Text-Secondary);font-size:var(--Text-M-Regular-Size)}
+.sm-toc-opt{display:flex;align-items:center;gap:var(--Space-XS);padding:var(--Space-XS) 0 var(--Space-XS) var(--Space-XL);font-size:var(--Text-S-Regular-Size, 12px);line-height:var(--Text-S-Regular-Line-Height, 16px);color:var(--Text-Secondary)}
+.sm-toc-opt>span{flex:1 1 auto;min-width:0}
+/* Print preview v3 (Kenyon 12/03/2026): the main content IS the print preview. Report output only (no scrolling Gravity tables, no "Show all"):
+   label-value lists, static report tables that wrap, and record blocks. Each section heading has a right-aligned On/Off Toggle synced with On this page;
+   off = collapsed, greyed (Text/Disabled), neutral "Will not print" Badge, still listed on the page; off sections are left out of print. */
+.sm-sec-h .sm-sec-sw{margin-left:auto;display:inline-flex;align-items:center;gap:var(--Space-M);cursor:default}
+.sm-sec-opt{display:inline-flex;align-items:center;gap:var(--Space-S);font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Primary);white-space:nowrap}
+.sm-sec-opt[data-disabled="true"]{color:var(--Text-Disabled)}
+.sm-sec-div{width:1px;align-self:stretch;min-height:24px;background:var(--Border-Subtle)}
+[data-tier="phone"] .sm-sec-h{flex-wrap:wrap}
+.sm-sec[data-off="true"] .sm-sec-h h2,.sm-sec[data-off="true"] .sm-sec-h .sm-count{color:var(--Text-Disabled)}
+.sm-rpt{width:100%;max-width:1200px;border-collapse:collapse;margin:var(--Space-L) 0 0;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);table-layout:auto}
+.sm-rpt th{text-align:left;vertical-align:bottom;font-weight:500;color:var(--Text-Secondary);padding:var(--Space-XS) var(--Space-M) var(--Space-XS) 0;border-bottom:1px solid var(--Border-Primary)}
+.sm-rpt td{vertical-align:top;padding:var(--Space-XS) var(--Space-M) var(--Space-XS) 0;border-bottom:1px solid var(--Border-Subtle);overflow-wrap:anywhere}
+.sm-rpt th[data-right="true"],.sm-rpt td[data-right="true"]{text-align:right}
+.sm-rpt tr{break-inside:avoid}
+.sm-rpt tfoot td{font-weight:500;border-bottom:0;border-top:1px solid var(--Border-Primary)}
+.sm-rec{padding:var(--Space-L) 0;border-bottom:1px solid var(--Border-Subtle);break-inside:avoid-page}
+.sm-rec:last-child{border-bottom:0}
+.sm-rec h3{margin:0 0 var(--Space-S);font-size:var(--Heading-XS-Semi-Bold-Size);line-height:var(--Heading-XS-Semi-Bold-Line-Height);font-weight:500;color:var(--Text-Primary)}
+.sm-rec h3 .sm-sub-id{font-weight:400;color:var(--Text-Secondary)}
+.sm-rec-note{margin:var(--Space-S) 0 0;font-size:var(--Text-S-Regular-Size, 12px);line-height:var(--Text-S-Regular-Line-Height, 16px);color:var(--Text-Secondary)}
+.sm-qa-a{margin:var(--Space-S) 0 0;max-width:960px;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);white-space:pre-line}
+.sm-qa-a b{font-weight:500}
+.sm-nv-vlist{list-style:none;margin:0;padding:0;columns:3 220px;column-gap:var(--Space-XL)}
+.sm-nv-vlist li{break-inside:avoid}
+@media print{.sm-sec-h .sm-sec-sw{display:none!important}}
+.sm-jump{position:sticky;top:0;z-index:6;background:var(--Surface-L3);padding:var(--Space-M) 0 var(--Space-S);border-bottom:1px solid var(--Border-Subtle)}
+.sm-jump label{display:block;font-size:var(--Label-M-Semi-Bold-Size, 14px);font-weight:500;color:var(--Text-Secondary);margin-bottom:var(--Space-XS)}
+.sm-jump select{width:100%;max-width:420px;height:40px;box-sizing:border-box;padding:0 var(--Space-M);border:1px solid var(--Border-Primary);border-radius:var(--Border-Radius-M);background:var(--Background-Primary);font-family:Ubuntu,sans-serif;font-size:var(--Text-M-Regular-Size);color:var(--Text-Primary)}
+.sm-sec{padding-top:var(--Space-XL)}
+.sm-sec+.sm-sec{margin-top:var(--Space-3XL, 48px);border-top:2px solid var(--Border-Primary)}
+.sm-sec-h{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:var(--Space-S);margin:0;padding:var(--Space-M) 0;background:var(--Surface-L3);cursor:pointer;border-bottom:1px solid var(--Border-Subtle)}
+.sm-sec-h h2{margin:0;flex:1 1 auto;min-width:0;font-size:var(--Heading-M-Semi-Bold-Size);line-height:var(--Heading-M-Semi-Bold-Line-Height);font-weight:500;color:var(--Text-Primary)}
+.sm-sec-h .sm-count{font-weight:400;color:var(--Text-Secondary)}
+.sm-grp{padding:var(--Space-L) 0}
+.sm-grp+.sm-grp{border-top:1px solid var(--Border-Subtle)}
+.sm-grp h3{margin:0 0 var(--Space-M);font-size:var(--Heading-XS-Semi-Bold-Size);line-height:var(--Heading-XS-Semi-Bold-Line-Height);font-weight:500;color:var(--Text-Primary)}
+.sm-dl{margin:0;display:grid;grid-template-columns:220px minmax(0,1fr);gap:var(--Space-S) var(--Space-L);max-width:960px}
+.sm-dl dt{font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary)}
+.sm-dl dd{margin:0;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Primary);white-space:pre-line;overflow-wrap:anywhere}
+.sm-dl dd[data-empty="true"]{color:var(--Text-Tertiary)}
+[data-tier="phone"] .sm-dl{grid-template-columns:minmax(0,1fr);gap:2px}
+[data-tier="phone"] .sm-dl dd{margin-bottom:var(--Space-S)}
+.sm-prose{max-width:960px;margin:0;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height)}
+.sm-num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.sm-right{display:block;text-align:right}
+.sm-id{font-weight:500;color:var(--Text-Primary)}
+.sm-more{display:flex;align-items:center;gap:var(--Space-M);padding:var(--Space-M) 0;color:var(--Text-Secondary);font-size:var(--Text-M-Regular-Size)}
+.sm-top{position:sticky;bottom:var(--Space-L);float:right;margin-right:calc(-1 * var(--Space-S));z-index:7}
+.sm-top-wrap{position:sticky;bottom:0;height:0;display:flex;justify-content:flex-end;z-index:7}
+.sm-top-wrap>div{transform:translateY(-64px)}
+.sm-findnote{margin:var(--Space-S) 0 0;font-size:var(--Text-S-Regular-Size, 12px);color:var(--Text-Secondary)}
+::highlight(sm-find){background-color:var(--Background-Attention-Subtle, #fff3c4);color:inherit}
+::highlight(sm-find-cur){background-color:var(--Background-Attention, #f5c242);color:var(--Text-Primary)}
+.sm-print-only{display:none}
+/* Notified Vendors print (Kenyon 12/03/2026, from the legacy Vendor Notification print): the table is replaced in print by a notification summary
+   (vendor count and criteria per notification) and either the Compact list (Name (Vendor ID)) or the full list (name, ID and address | contact, phone, fax, email | certifications). */
+.sm-nv-sum{margin:var(--Space-L) 0;max-width:960px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:var(--Space-XS) var(--Space-L);font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height)}
+.sm-nv-sum dt{color:var(--Text-Secondary)}
+.sm-nv-sum dd{margin:0;white-space:pre-line}
+.sm-nv-list{list-style:none;margin:0;padding:0;columns:3;column-gap:var(--Space-XL);font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height)}
+.sm-nv-list li{break-inside:avoid}
+.sm-nv-v{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr) minmax(0,0.8fr);max-width:1200px;gap:var(--Space-L);padding:var(--Space-M) 0;border-bottom:1px solid var(--Border-Subtle);break-inside:avoid;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height)}
+.sm-nv-v b{font-weight:500}
+.sm-nv-v .sm-nv-l{font-weight:500;color:var(--Text-Primary)}
+.sm-nv-v .sm-nv-types{color:var(--Text-Secondary)}
+.sm-nv-v .sm-nv-types b{display:block;font-weight:500;color:var(--Text-Primary)}
+@container (max-width:720px){.sm-nv-v{grid-template-columns:minmax(0,1fr)}}
+[data-tier="phone"] .sm-nv-v{grid-template-columns:minmax(0,1fr)}
+/* Print (Preview from the Print Summary dialog): document only, chosen sections, all rows, page break before each section. */
+@media print{
+  body{background:#fff}
+  [data-shell],.shell-sidenav,.shell-scrim,.sm-toc,.sm-jump,.sm-top-wrap,.sm-more,.sm-sec-h button{display:none!important}
+  .sm-main{overflow:visible!important;padding:0!important;height:auto!important}
+  [data-sm-root]{height:auto!important;overflow:visible!important}
+  .sm-layout{display:block}
+  .sm-sec[data-print="off"]{display:none!important}
+  .sm-sec{break-before:page;border-top:0;margin-top:0}
+  .sm-sec:first-of-type{break-before:auto}
+  .sm-sec-h{position:static}
+  .sm-print-only{display:block}
+}
+</style>
+</helmet>
+<div ref="{{rootRef}}" data-sm-root="" data-mode="{{modeAttr}}" data-tier="{{tier}}" style="position: relative; height: 100vh; overflow: hidden; display: flex; flex-direction: column; font-family: Ubuntu, sans-serif; color: var(--Text-Primary); background: {{surface}}">
+<div data-shell="" inert="{{pageInert}}" style="display: contents">
+<dc-import name="ShellHeader" tier="{{tier}}" screen-name="Solicitations" hint-size="100%,65px"></dc-import>
+<dc-import name="ShellTitleBar" editing="{{editing}}" tier="{{tier}}" section="Summary" outputs="{{titleOutputs}}" hint-size="100%,72px"></dc-import>
+<!-- Summary Tool Bar: read-only page (no Edit Mode, no Edit / Save): Find in summary (search) with Previous / Next and "n of m"; Collapse All / Expand All. -->
+<dc-import name="ShellToolBar" tier="{{tier}}" nav-open="{{navOpen}}" editing="{{editing}}" no-edit="{{yes}}" search="{{findSearch}}" tools="{{tbTools}}" on-toggle-nav="{{toggleNav}}" hint-size="100%,48px"></dc-import>
+</div>
+<div style="position: relative; flex: 1 1 auto; min-height: 0; display: flex; flex-wrap: nowrap; align-items: stretch; overflow: hidden">
+<!-- Side Nav: in-flow at Desktop+, modal overlay (with scrim) at Tablet/Phone. Closes on toggle, Esc, scrim, or selecting an item. -->
+<div class="shell-sidenav" data-mode="{{navMode}}" data-open="{{navOpenAttr}}" onKeyDown="{{overlayKey}}">
+<dc-import name="ShellSideNav" active="summary" on-select="{{closeNav}}" hint-size="260px,760px"></dc-import>
+</div>
+<div class="shell-scrim" data-mode="{{navMode}}" data-open="{{navOpenAttr}}" onClick="{{scrimClose}}" aria-hidden="true"></div>
+<main inert="{{mainInert}}" id="tabpanel-summary" role="tabpanel" aria-labelledby="sidebar-tab-summary" class="sm-main" ref="{{mainRef}}" onScroll="{{onScroll}}">
+<div class="sm-layout" data-narrow="{{narrowAttr}}">
+<div class="sm-doc" ref="{{docRef}}">
+<!-- Narrow main content: the outline becomes a sticky "Jump to section" select. -->
+<sc-if value="{{narrow}}" hint-placeholder-val="{{false}}">
+<div class="sm-jump"><label for="sm-jump-sel">Jump to section</label><select id="sm-jump-sel" value="{{activeSec}}" onChange="{{jumpSelect}}"><sc-for list="{{toc}}" as="t" hint-placeholder-count="7"><option value="{{t.key}}">{{t.label}}{{t.countText}}</option></sc-for></select></div>
+</sc-if>
+<p class="sm-print-only">Sample Water Services RFQ • RFQ-00-000 • Summary. Printed by [Current user] on {{printedAt}}.</p>
+<sc-for list="{{secs}}" as="sec" hint-placeholder-count="8">
+<section class="sm-sec" id="{{sec.anchor}}" data-sec="{{sec.key}}" data-print="{{sec.printAttr}}" data-off="{{sec.offAttr}}" aria-labelledby="{{sec.hId}}">
+<div class="sm-sec-h" onClick="{{sec.headToggle}}">
+<x-import component-from-global-scope="PlanetbidsGravity.ButtonIcon" icon="{{sec.chev}}" variant="tertiary-mono" size="sm" disabled="{{sec.off}}" aria-expanded="{{sec.expanded}}" aria-controls="{{sec.bodyId}}" aria-label="{{sec.toggleLabel}}" title="{{sec.toggleLabel}}" on-click="{{sec.toggle}}"></x-import>
+<h2 id="{{sec.hId}}">{{sec.label}} <span class="sm-count">{{sec.countText}}</span></h2>
+<!-- Section On/Off (synced with On this page). Off: collapsed, greyed, neutral Badge, left out of print. -->
+<div class="sm-sec-sw">
+<!-- Sub-option toggles (Kenyon 12/03/2026): Notified Vendors > Compact, Submissions > Exclude line items; synced with On this page; disabled while the section is off. -->
+<sc-for list="{{sec.opts}}" as="so" hint-placeholder-count="0"><span class="sm-sec-opt" data-disabled="{{so.disabledAttr}}"><span id="{{so.id}}">{{so.label}}</span><x-import component-from-global-scope="PlanetbidsGravity.Toggle" size="sm" variant="normal" show-text-labels="{{yes}}" text-labels="{{onOffLabels}}" checked="{{so.checked}}" disabled="{{so.disabled}}" on-change="{{so.toggle}}" aria-labelledby="{{so.id}}"></x-import></span></sc-for>
+<sc-if value="{{sec.hasOpts}}" hint-placeholder-val="{{false}}"><span class="sm-sec-div" aria-hidden="true"></span></sc-if>
+<sc-if value="{{sec.off}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Badge" type="subtle" status="default">Will not print</x-import></sc-if>
+<x-import component-from-global-scope="PlanetbidsGravity.Toggle" size="sm" variant="normal" show-text-labels="{{yes}}" text-labels="{{onOffLabels}}" checked="{{sec.on}}" on-change="{{sec.setOn}}" aria-label="{{sec.onAria}}"></x-import>
+</div>
+</div>
+<sc-if value="{{sec.open}}" hint-placeholder-val="{{true}}">
+<div id="{{sec.bodyId}}">
+<!-- Solicitation Details: label-value groups. -->
+<sc-for list="{{sec.groups}}" as="g" hint-placeholder-count="0">
+<div class="sm-grp" id="{{g.anchor}}">
+<h3>{{g.label}}</h3>
+<sc-if value="{{g.isProse}}" hint-placeholder-val="{{false}}"><p class="sm-prose">{{g.text}}</p></sc-if>
+<sc-if value="{{g.isDl}}" hint-placeholder-val="{{true}}"><dl class="sm-dl"><sc-for list="{{g.rows}}" as="f" hint-placeholder-count="4"><dt>{{f.label}}</dt><dd data-empty="{{f.empty}}">{{f.value}}</dd></sc-for></dl></sc-if>
+</div>
+</sc-for>
+<!-- Report table (Line Items, Prospective Bidders, Addenda, Email History): static, every row, wraps; header repeats on each printed page. -->
+<sc-if value="{{sec.isRpt}}" hint-placeholder-val="{{false}}">
+<table class="sm-rpt"><thead><tr><sc-for list="{{sec.cols}}" as="c" hint-placeholder-count="4"><th scope="col" data-right="{{c.right}}" style="{{c.style}}">{{c.label}}</th></sc-for></tr></thead>
+<tbody><sc-for list="{{sec.rows}}" as="r" hint-placeholder-count="6"><tr><sc-for list="{{r.cells}}" as="cl" hint-placeholder-count="4"><td class="{{cl.cls}}" data-right="{{cl.right}}">{{cl.v}}</td></sc-for></tr></sc-for></tbody></table>
+</sc-if>
+<!-- Notified Vendors: notification summary, then Compact (summary only + vendor names) or the full vendor list (contact information and Vendor Types codes). -->
+<sc-if value="{{sec.isNv}}" hint-placeholder-val="{{false}}">
+<dl class="sm-nv-sum"><sc-for list="{{sec.nvSum}}" as="ns" hint-placeholder-count="3"><dt>{{ns.label}}</dt><dd>{{ns.value}}</dd></sc-for></dl>
+<sc-if value="{{sec.nvCompact}}" hint-placeholder-val="{{false}}"><dl class="sm-nv-sum"><dt>Vendors</dt><dd><ul class="sm-nv-vlist"><sc-for list="{{sec.nvRows}}" as="nv" hint-placeholder-count="6"><li>{{nv.name}} ({{nv.id}})</li></sc-for></ul></dd></dl></sc-if>
+<sc-if value="{{sec.nvFull}}" hint-placeholder-val="{{true}}"><div><sc-for list="{{sec.nvRows}}" as="nv" hint-placeholder-count="3"><div class="sm-nv-v">
+<div><b>{{nv.name}}</b> ({{nv.id}})<br>{{nv.addr}}<br>{{nv.city}}<br>{{nv.country}}</div>
+<div><span class="sm-nv-l">Contact:</span> {{nv.contact}}<br><span class="sm-nv-l">Phone:</span> {{nv.phone}}<br><span class="sm-nv-l">Fax:</span> {{nv.fax}}<br><span class="sm-nv-l">Email:</span> {{nv.email}}</div>
+<div class="sm-nv-types"><b>Vendor types</b>{{nv.types}}</div>
+</div></sc-for></div></sc-if>
+</sc-if>
+<!-- Submissions: one record per submission with its line items (unless Exclude line items is on). -->
+<sc-if value="{{sec.isSubs}}" hint-placeholder-val="{{false}}">
+<sc-for list="{{sec.subs}}" as="sb" hint-placeholder-count="2"><div class="sm-rec">
+<h3>{{sb.vendor}} <span class="sm-sub-id">Submission {{sb.id}}</span></h3>
+<dl class="sm-dl"><sc-for list="{{sb.fields}}" as="f" hint-placeholder-count="5"><dt>{{f.label}}</dt><dd>{{f.value}}</dd></sc-for></dl>
+<sc-if value="{{sb.showLines}}" hint-placeholder-val="{{true}}">
+<table class="sm-rpt" aria-label="{{sb.linesAria}}"><thead><tr><th scope="col" style="width: 48px">#</th><th scope="col">Description</th><th scope="col" style="width: 96px">UOM</th><th scope="col" data-right="true" style="width: 88px">Qty</th><th scope="col" data-right="true" style="width: 128px">Unit price</th><th scope="col" data-right="true" style="width: 144px">Extended</th></tr></thead>
+<tbody><sc-for list="{{sb.lines}}" as="ln" hint-placeholder-count="4"><tr><td class="sm-num">{{ln.num}}</td><td>{{ln.desc}}</td><td>{{ln.uom}}</td><td class="sm-num" data-right="true">{{ln.qty}}</td><td class="sm-num" data-right="true">{{ln.unit}}</td><td class="sm-num" data-right="true">{{ln.ext}}</td></tr></sc-for></tbody>
+<tfoot><tr><td></td><td colspan="4">Total ({{sb.lineCount}} line items)</td><td class="sm-num" data-right="true">{{sb.total}}</td></tr></tfoot></table>
+</sc-if>
+</div></sc-for>
+</sc-if>
+<!-- Q&A: every question with its answer. -->
+<sc-if value="{{sec.isQa}}" hint-placeholder-val="{{false}}">
+<sc-for list="{{sec.qa}}" as="q" hint-placeholder-count="2"><div class="sm-rec">
+<h3>{{q.num}}. {{q.question}}</h3>
+<p class="sm-rec-note">{{q.asked}}</p>
+<p class="sm-qa-a"><b>Answer:</b> {{q.answer}}</p>
+<p class="sm-rec-note">{{q.answered}}</p>
+</div></sc-for>
+</sc-if>
+</div>
+</sc-if>
+</section>
+</sc-for>
+<sc-if value="{{showTop}}" hint-placeholder-val="{{false}}"><div class="sm-top-wrap"><div><x-import component-from-global-scope="PlanetbidsGravity.ButtonIcon" icon="arrow-up" variant="secondary" size="md" aria-label="Back to top" title="Back to top" on-click="{{toTop}}"></x-import></div></div></sc-if>
+</div>
+<!-- On this page (sticky outline, scroll-spy). Gravity has no anchor-navigation component: composed (gap). -->
+<sc-if value="{{wide}}" hint-placeholder-val="{{true}}">
+<nav class="sm-toc" aria-label="On this page">
+<h2>On this page</h2>
+<p class="sm-toc-cap" id="sm-toc-cap">Choose the sections to show and print.</p>
+<ol><sc-for list="{{toc}}" as="t" hint-placeholder-count="7"><li><div class="sm-toc-row"><a href="{{t.href}}" aria-current="{{t.current}}" data-off="{{t.offAttr}}" onClick="{{t.go}}"><span>{{t.label}}</span><span class="sm-toc-n">{{t.count}}</span></a><span class="sm-toc-sw"><x-import component-from-global-scope="PlanetbidsGravity.Toggle" size="sm" variant="normal" show-text-labels="{{yes}}" text-labels="{{onOffLabels}}" checked="{{t.printOn}}" on-change="{{t.printToggle}}" aria-label="{{t.printAria}}" aria-describedby="sm-toc-cap"></x-import></span></div>
+<sc-if value="{{t.hasOpts}}" hint-placeholder-val="{{false}}"><ol><sc-for list="{{t.opts}}" as="po" hint-placeholder-count="1"><li class="sm-toc-opt" data-disabled="{{po.disabledAttr}}" data-off="{{po.offAttr}}"><span id="{{po.id}}">{{po.label}}</span><span class="sm-toc-sw"><x-import component-from-global-scope="PlanetbidsGravity.Toggle" size="sm" variant="normal" show-text-labels="{{yes}}" text-labels="{{onOffLabels}}" checked="{{po.checked}}" disabled="{{po.disabled}}" on-change="{{po.toggle}}" aria-labelledby="{{po.id}}"></x-import></span></li></sc-for></ol></sc-if>
+</li></sc-for></ol>
+</nav>
+</sc-if>
+</div>
+</main>
+</div>
+<!-- Print Summary dialog (Kenyon 12/03/2026: opened by the Tool Bar Print button only when the On this page outline is hidden, i.e. narrow main content; otherwise Print uses the outline toggles). Choose Sections to Print. Gravity Modal; checkboxes in outline order with nested options; Select All / Select None (left), Cancel + Preview (right). -->
+<sc-if value="{{printOpen}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Modal" is-open="{{yes}}" on-close="{{closePrint}}" display-close-icon="{{yes}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Header" title="Print Summary" subtitle="Choose sections to print"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Body">
+<fieldset style="margin: 0; padding: 0; border: 0; display: flex; flex-direction: column; gap: var(--Space-S)">
+<legend style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Sections to print</legend>
+<sc-for list="{{printItems}}" as="pi" hint-placeholder-count="7">
+<x-import component-from-global-scope="PlanetbidsGravity.Checkbox" label="{{pi.label}}" checked="{{pi.checked}}" on-change="{{pi.toggle}}"></x-import>
+<sc-for list="{{pi.opts}}" as="po" hint-placeholder-count="0"><div style="padding-left: var(--Space-XL)"><x-import component-from-global-scope="PlanetbidsGravity.Checkbox" label="{{po.label}}" checked="{{po.checked}}" disabled="{{po.disabled}}" on-change="{{po.toggle}}"></x-import></div></sc-for>
+</sc-for>
+</fieldset>
+<p class="sm-findnote">Printed copies include vendor contact details and bid amounts, and are recorded in Activity.</p>
+</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Footer">
+<div style="display: flex; gap: var(--Space-S); margin-right: auto"><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="tertiary" size="md" on-click="{{selectAll}}">Select All</x-import><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="tertiary" size="md" on-click="{{selectNone}}">Select None</x-import></div>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="secondary" size="md" on-click="{{closePrint}}">Cancel</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="primary" size="md" disabled="{{printNone}}" on-click="{{preview}}">Preview</x-import>
+</x-import>
+</x-import>
+</sc-if>
+<div aria-live="polite" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">{{liveMsg}}</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"navOverlayInitial":{"editor":null},"printOpen":{"editor":"boolean","default":false,"section":"States"},"find":{"editor":"text","default":"","section":"States"},"$preview":{"width":1440,"height":960}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    const p = props || {};
+    this.state = { navOpen: this._navPrefRead() !== 'hidden', navOverlay: !!p.navOverlayInitial, w: 1440, editing: false, liveMsg: '',
+      collapsed: {}, all: {}, active: 'details', showTop: false, find: p.find || '', findIdx: 0, findCount: 0,
+      printOpen: !!p.printOpen, printSel: null, printing: false };
+  }
+  // ---- Summary data: neutral placeholders, consistent with the other pages (Sample Vendor A-E, Sample Vendor 1001..., [Department]). Large sets are generated to show length. ----
+  _data() {
+    if (this._d) return this._d;
+    const money = (n) => '$' + Number(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    const base = [['Base Bid', 'Three (3) person crew, tree work', 'Hour', 2000], ['Equipment & Crew', 'Stump removal', 'Hour', 400], ['Equipment & Crew', 'Bucket truck, minimum seventy (70) feet reach', 'Hour', 600], ['Equipment & Crew', 'Grapple truck', 'Hour', 300], ['Equipment & Crew', 'Additional laborer', 'Hour', 1500], ['Equipment & Crew', 'Additional climber', 'Hour', 800]];
+    const uoms = ['Each', 'Hour', 'Day', 'Lot', 'Ton', 'Linear foot'];
+    const lines = base.concat(Array.from({ length: 82 }, (_, i) => [i < 40 ? 'Materials' : 'Optional Services', 'Sample line item ' + (i + 7), uoms[i % uoms.length], ((i * 37) % 900) + 10]))
+      .map((l, i) => ({ num: i + 1, sec: l[0], desc: l[1], uom: l[2], qty: l[3] }));
+    const notified = Array.from({ length: 236 }, (_, i) => { const n = String(i + 1).padStart(3, '0'); const certs = [['MBE', 'DBE'], [], ['SBE'], ['WBE', 'DVBE', 'SBE'], ['DBE']]; return { name: 'Sample Vendor ' + n, email: 'vendor' + n + '@example.com', date: '11/02/2026 ' + (9 + (i % 3)) + ':' + String((i * 7) % 60).padStart(2, '0') + ' AM', code: ['38000', '38500', '00500'][i % 3],
+      // Print detail (Kenyon 12/03/2026): neutral placeholders for the vendor ID, address, contact and certification codes. [PII: vendor contact details; printed copies are logged.]
+      id: String(20000 + i), addr: '[Street address]', city: '[City], [State] [Zip]', country: 'United States', contact: 'Contact ' + n, phone: '(555) 010-' + String(1000 + i).slice(-4), fax: '', certs: certs[i % certs.length].join(', '), types: certs[i % certs.length].join(', ') || 'None' }; });
+    const pb = [['Sample Vendor 1002', 'Contact Two', 'Bidder', 'Local', 'Did not attend', '11/02/2026'], ['Sample Vendor 1020', 'Contact Twenty', 'Bidder', 'Local', 'Attended', '11/03/2026'], ['Sample Vendor 1001', 'Contact One', 'Undecided', 'Local', 'Attended', '11/05/2026'], ['Sample Vendor 1004', 'Contact Four', 'Non-Bidder', 'Non-local', 'Did not attend', '11/06/2026'], ['Sample Vendor 1011', 'Contact Eleven', 'Non-Bidder, no communications', 'Non-local', 'Did not attend', '11/09/2026']];
+    const subs = [[10001, 'Sample Vendor A', 1500000, 1, 'Electronic', '10/28/2026 12:06 PM', 'Yes'], [10002, 'Sample Vendor B', 1650000, 2, 'Electronic', '10/28/2026 1:42 PM', 'No decision'], [10003, 'Sample Vendor C', 1725000, 3, 'Paper', '10/28/2026 2:59 PM', 'No'], [10004, 'Sample Vendor D', 1800000, 4, 'Electronic', '10/29/2026 9:30 AM', 'No decision'], [10005, 'Sample Vendor E', 1950000, 5, 'Electronic', '10/29/2026 11:04 AM', 'Withdrawn']];
+    const addenda = [['Addendum 1', 'Q and A responses', '11/05/2026 4:40 PM', '4 of 5'], ['Addendum 2', 'Revised Bid Form and site walk clarification', '11/12/2026 10:15 AM', '2 of 5']];
+    const emails = [['11/14/2026 9:00 AM', 'Addenda Reminder', 'Reminder: please acknowledge all addenda', '2 recipients'], ['11/12/2026 10:15 AM', 'Addenda Notice', 'Addendum 2 issued', '5 recipients'], ['11/05/2026 4:40 PM', 'Addenda Notice', 'Addendum 1 issued', '5 recipients'], ['11/02/2026 12:00 PM', 'Bid Notification', 'New solicitation: Sample Water Services RFQ', '236 recipients']];
+    // Line items per submission (Kenyon 12/03/2026): unit prices are placeholders spread so each submission's lines add up exactly to its amount
+    // (line 7, qty 10, takes the remainder; other unit prices are rounded to $0.10 so the remainder divides evenly). [Sensitive: bid amounts.]
+    const subLines = {};
+    subs.forEach((sb, si) => { const amt = Math.round(sb[2] * 100); let sum = 0; const W = lines.reduce((a, l, li) => a + ((li * (si + 3)) % 7 + 1), 0);
+      const out = lines.map((l, li) => { if (l.num === 7) return null; const share = amt * (((li * (si + 3)) % 7 + 1) / W); const unit = Math.max(10, Math.round(share / l.qty / 10) * 10); const ext = unit * l.qty; sum += ext; return { num: l.num, desc: l.desc, uom: l.uom, qty: l.qty, unit, ext }; });
+      const l7 = lines[6]; const ext7 = amt - sum; out[6] = { num: l7.num, desc: l7.desc, uom: l7.uom, qty: l7.qty, unit: ext7 / l7.qty, ext: ext7 };
+      subLines[sb[0]] = out; });
+    // Q&A (Kenyon 12/03/2026): neutral placeholders; answers released in Addendum 1 (consistent with the Addenda list).
+    const qa = [1, 2, 3, 4, 5, 6].map((n) => ({ num: 'Q' + n, question: '[Question ' + n + ']', vendor: ['Sample Vendor B', 'Sample Vendor A', 'Sample Vendor D', 'Sample Vendor C', 'Sample Vendor B', 'Sample Vendor E'][n - 1], asked: '11/0' + (n + 2) + '/2026', answer: '[Answer ' + n + ']' }));
+    this._d = { money, lines, notified, pb, subs, addenda, emails, subLines, qa };
+    return this._d;
+  }
+  _sections() {
+    const d = this._data();
+    const v = (label, value) => ({ label, value: value == null || value === '' ? 'Not set' : value, empty: value == null || value === '' ? 'true' : 'false' });
+    return [
+      { key: 'details', label: 'Solicitation Details', kind: 'details', groups: [
+        { key: 'ident', label: 'Identification', rows: [v('Title', 'Sample Water Services RFQ'), v('Invitation #', 'RFQ-00-000'), v('Reference ID', ''), v('Solicitation type', '[Sol Type]'), v('Stage', 'Award Pending'), v('Link to solicitation', '[Public solicitation URL]')] },
+        { key: 'dates', label: 'Dates', rows: [v('Posting date', '11/02/2026 12:00 PM PT'), v('Pre-bid meeting', '11/09/2026 10:00 AM PT'), v('Questions due', '11/10/2026 5:00 PM PT'), v('Submissions due', '11/18/2026 2:00 PM PT'), v('Award date', '')] },
+        { key: 'reqs', label: 'Bidding Requirements', rows: [v('Submission format', 'Electronic & Paper'), v('Vendor response', 'Line items'), v('Required attachments', 'Bid Form (required)\nInsurance certificate (required)\nGeneral attachment'), v('Bid bond', '10% of bid amount'), v('License requirements', '')] },
+        { key: 'award', label: 'Award Terms', rows: [v('Type of award', 'Split'), v('Estimated award value', ''), v('Offer valid', '90 days'), v('Start/delivery date', ''), v('Project duration', ''), v('Liquidated damages', ''), v('Target bid amount', '')] },
+        { key: 'cats', label: 'Categories', rows: [v('Categories', '00000013 - Electrical Wiring and Accessories\n00000014 - Plumbing Fixtures and Supplies\n00000015 - Construction Tools and Machinery\n00000017 - Office Furniture and Equipment\n+ 20 more')] },
+        { key: 'contact', label: 'Department and Contact', rows: [v('Department', '[Department]'), v('Contact', '[Contact name]'), v('Email', 'contact@example.com'), v('Phone', '(555) 010-0100'), v('Address', '[Street address]\n[City], CA [Zip]'), v('County', '[County]')] },
+        { key: 'restrict', label: 'Restrictions and Special Notices', rows: [v('Restriction', 'None'), v('Restricted to', ''), v('Prevailing wage', 'No'), v('Cooperative bid', 'No'), v('Piggy-backable', 'No'), v('Special notices', '[Notice 1]\n[Notice 2]\n[Notice 3]')] },
+        { key: 'desc', label: 'Scope of Services', prose: '[Scope of services]' }
+      ] },
+      { key: 'lines', label: 'Line Items', kind: 'rpt', count: d.lines.length, cols: [['#', 48, 'num'], ['Section', 180], ['Description'], ['UOM', 110], ['Qty', 96, 'num', true]], rows: d.lines.map((l) => [l.num, l.sec, l.desc, l.uom, l.qty.toLocaleString('en-US')]), idCol: 2 },
+      { key: 'notified', label: 'Notified Vendors', kind: 'nv', count: d.notified.length, print: [{ key: 'nv-compact', label: 'Compact' }] },
+      { key: 'pb', label: 'Prospective Bidders', kind: 'rpt', count: d.pb.length, cols: [['Vendor'], ['Contact', 180], ['Status', 220], ['Type', 110], ['Pre-Bid Meeting', 150], ['Date Added', 120, 'num']], rows: d.pb, idCol: 0 },
+      { key: 'addenda', label: 'Addenda', kind: 'rpt', count: d.addenda.length, cols: [['Addendum', 140], ['Title'], ['Released', 190, 'num'], ['Acknowledged', 130, 'num', true]], rows: d.addenda, idCol: 0 },
+      { key: 'subs', label: 'Submissions', kind: 'subs', count: d.subs.length, print: [{ key: 'sub-exli', label: 'Exclude line items' }] },
+      { key: 'qa', label: 'Q&A', kind: 'qa', count: d.qa.length },
+      { key: 'email', label: 'Email History', kind: 'rpt', count: d.emails.length, cols: [['Sent', 190, 'num'], ['Type', 170], ['Subject'], ['Recipients', 130, 'num', true]], rows: d.emails, idCol: 2 }
+    ];
+  }
+  _scrollTo(anchor) { const main = this._main; const el = main && main.querySelector('#' + anchor); if (!main || !el) return; const top = el.getBoundingClientRect().top - main.getBoundingClientRect().top + main.scrollTop - 4; main.scrollTo({ top, behavior: this._reduce() ? 'auto' : 'smooth' }); }
+  _reduce() { return typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; }
+  _spy() { const main = this._main; if (!main) return; const mt = main.getBoundingClientRect().top; let cur = 'details';
+    main.querySelectorAll('.sm-sec').forEach((el) => { if (el.getBoundingClientRect().top - mt <= 80) cur = el.getAttribute('data-sec'); });
+    const top = main.scrollTop > main.clientHeight; if (cur !== this.state.active || top !== this.state.showTop) this.setState({ active: cur, showTop: top }); }
+  // Find in summary: the CSS Custom Highlight API marks matches without changing the DOM. Searching expands every section and shows all rows so nothing is missed.
+  _findRun() {
+    const q = String(this.state.find || '').trim().toLowerCase(); const doc = this._doc;
+    if (typeof CSS === 'undefined' || !CSS.highlights || typeof Highlight === 'undefined' || !doc) return;
+    if (!q) { CSS.highlights.delete('sm-find'); CSS.highlights.delete('sm-find-cur'); this._ranges = []; if (this.state.findCount) this.setState({ findCount: 0, findIdx: 0 }); return; }
+    const ranges = []; const w = document.createTreeWalker(doc, NodeFilter.SHOW_TEXT, { acceptNode: (n) => (n.parentElement && n.parentElement.closest('.sm-jump, .sm-print-only, button, select') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT) });
+    let n; while ((n = w.nextNode())) { const t = n.nodeValue.toLowerCase(); let k = t.indexOf(q); while (k >= 0) { const r = new Range(); r.setStart(n, k); r.setEnd(n, k + q.length); ranges.push(r); k = t.indexOf(q, k + q.length); } }
+    this._ranges = ranges; CSS.highlights.set('sm-find', new Highlight(...ranges));
+    const idx = Math.min(this.state.findIdx, Math.max(0, ranges.length - 1));
+    if (ranges[idx]) CSS.highlights.set('sm-find-cur', new Highlight(ranges[idx])); else CSS.highlights.delete('sm-find-cur');
+    if (ranges.length !== this.state.findCount || idx !== this.state.findIdx) this.setState({ findCount: ranges.length, findIdx: idx });
+  }
+  _findGo(step) { const rs = this._ranges || []; if (!rs.length) return; const idx = (this.state.findIdx + step + rs.length) % rs.length; this.setState({ findIdx: idx, liveMsg: 'Match ' + (idx + 1) + ' of ' + rs.length });
+    const r = rs[idx]; const main = this._main; if (r && main) { const top = r.getBoundingClientRect().top - main.getBoundingClientRect().top + main.scrollTop - main.clientHeight / 3; main.scrollTo({ top, behavior: this._reduce() ? 'auto' : 'smooth' }); } }
+  componentDidUpdate() { this._findRun(); }
+  // ---- Responsive shell (Header, Title Bar, Tool Bar, Side Nav). Identical block on every Solicitation detail page. ----
+  // Tiers: Widescreen >=1440, Desktop 1024-1439, Tablet 768-1023, Phone <768 (Gravity Responsive Standards).
+  componentDidMount() {
+    this._navSync();
+    setTimeout(() => this._findRun(), 0);
+    if (typeof window !== 'undefined') { this._afterPrint = () => this.setState({ printing: false }); try { window.addEventListener('afterprint', this._afterPrint); } catch (e) {} }
+    if (this._root && typeof ResizeObserver !== 'undefined') {
+      this._ro = new ResizeObserver((entries) => {
+        const w = Math.round(entries[0].contentRect.width);
+        if (!w) return;
+        if (!this._measured) { this._measured = true; this.setState({ w }); return; }
+        const prevDesk = this._deskTier(this._tierOf(this.state.w));
+        const nowDesk = this._deskTier(this._tierOf(w));
+        // Crossing Desktop -> Tablet hides the Side Nav; Tablet -> Desktop applies the remembered Desktop choice (navOpen).
+        if (prevDesk !== nowDesk) this.setState({ w, navOverlay: false });
+        else if (w !== this.state.w) this.setState({ w });
+      });
+      this._ro.observe(this._root);
+    }
+  }
+    // Side Nav show/hide (Desktop) persists across every Solicitation Details page for the whole session (Kenyon 11/16/2026).
+  // Stored in sessionStorage and in window.name (survives same-tab page loads even where sessionStorage is blocked), and broadcast so
+  // pages already open in other frames (canvas artboards) follow the change. Tablet/Phone overlay state is not persisted (hidden by default).
+  _navPrefRead() { try { const v = sessionStorage.getItem('pb-sol-sidenav'); if (v) return v; } catch (e) {} try { const m = /pbSolNav=(shown|hidden)/.exec(window.name || ''); if (m) return m[1]; } catch (e) {} return null; }
+  _navPrefWrite(v) { try { sessionStorage.setItem('pb-sol-sidenav', v); } catch (e) {} try { window.name = (window.name || '').replace(/pbSolNav=(shown|hidden);?/g, '') + 'pbSolNav=' + v + ';'; } catch (e) {} try { if (this._navBc) this._navBc.postMessage(v); } catch (e) {} }
+  _navSync() {
+    const v = this._navPrefRead(); if (v && (v !== 'hidden') !== this.state.navOpen) this.setState({ navOpen: v !== 'hidden' });
+    if (!this._navBc && typeof BroadcastChannel !== 'undefined') { try { this._navBc = new BroadcastChannel('pb-sol-sidenav'); this._navBc.onmessage = (ev) => { if (ev && (ev.data === 'shown' || ev.data === 'hidden')) this.setState({ navOpen: ev.data === 'shown' }); }; } catch (e) {} }
+    if (!this._navFocus) { this._navFocus = () => { const x = this._navPrefRead(); if (x && (x === 'shown') !== this.state.navOpen) this.setState({ navOpen: x === 'shown' }); }; try { window.addEventListener('focus', this._navFocus); window.addEventListener('pageshow', this._navFocus); } catch (e) {} }
+  }
+  componentWillUnmount() { if (this._navBc) { try { this._navBc.close(); } catch (e) {} } if (this._navFocus) { try { window.removeEventListener('focus', this._navFocus); window.removeEventListener('pageshow', this._navFocus); } catch (e) {} } if (this._ro) this._ro.disconnect(); }
+  _tierOf(w) { return w >= 1440 ? 'widescreen' : w >= 1024 ? 'desktop' : w >= 768 ? 'tablet' : 'phone'; }
+  _deskTier(t) { return t === 'widescreen' || t === 'desktop'; }
+  _q(sel) { return this._root ? this._root.querySelector(sel) : null; }
+  _toggleNav() {
+    if (this._deskTier(this._tierOf(this.state.w))) {
+      // Desktop show/hide is remembered for the session.
+      const open = !this.state.navOpen;
+      this._navPrefWrite(open ? 'shown' : 'hidden');
+      this.setState({ navOpen: open, liveMsg: open ? 'Side navigation shown' : 'Side navigation hidden' });
+    } else if (this.state.navOverlay) {
+      this._closeOverlay(true);
+    } else {
+      this.setState({ navOverlay: true, liveMsg: 'Side navigation opened' });
+      setTimeout(() => { const el = this._q('#solicitation-side-nav a[aria-selected="true"]') || this._q('#solicitation-side-nav a'); if (el) el.focus(); }, 0);
+    }
+  }
+  _closeOverlay(returnFocus) {
+    if (!this.state.navOverlay) return;
+    this.setState({ navOverlay: false, liveMsg: 'Side navigation closed' });
+    if (returnFocus) setTimeout(() => { const t = this._q('[aria-controls="solicitation-side-nav"]'); if (t) t.focus(); }, 0);
+  }
+  _overlayKey(e) {
+    if (this._deskTier(this._tierOf(this.state.w)) || !this.state.navOverlay) return;
+    if (e.key === 'Escape') { e.preventDefault(); this._closeOverlay(true); return; }
+    if (e.key === 'Tab') {
+      // Modal overlay: keep focus inside the Side Nav while it is open.
+      const f = Array.from(e.currentTarget.querySelectorAll('a[href]:not([tabindex="-1"]), button:not([disabled]), [tabindex="0"]'));
+      if (!f.length) { e.preventDefault(); return; }
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  }
+  shellVals() {
+    const tier = this._tierOf(this.state.w || 1440);
+    const desk = this._deskTier(tier);
+    const open = desk ? this.state.navOpen : !!this.state.navOverlay;
+    if (!this._rootRef) this._rootRef = (el) => { this._root = el; };
+    return {
+      tier, rootRef: this._rootRef,
+      navOpen: open, navMode: desk ? 'desk' : 'overlay', navOpenAttr: open ? 'true' : 'false',
+      mainInert: !desk && open ? '' : undefined,
+      mainPad: tier === 'phone' ? 'var(--Space-L)' : 'var(--Space-XL)',
+      toggleNav: () => this._toggleNav(),
+      closeNav: () => this._closeOverlay(false),
+      scrimClose: () => this._closeOverlay(true),
+      overlayKey: (e) => this._overlayKey(e)
+    };
+  }
+  renderVals() {
+    const s = this.state; const { navOpen, editing, liveMsg } = s;
+    const sh = this.shellVals();
+    if (!this._mainRef) { this._mainRef = (el) => { this._main = el; }; this._docRef = (el) => { this._doc = el; }; }
+    const finding = !!String(s.find || '').trim();
+    const mainW = (s.w || 1440) - (sh.navMode === 'desk' && navOpen ? 260 : 0);
+    const narrow = mainW < 1100 || sh.tier === 'tablet' || sh.tier === 'phone';
+    const sel = s.printSel || {};
+    const raw = this._sections(); const d = this._data(); const m = d.money;
+    // Section On/Off and print options (shared by On this page, the section headings and the narrow-screen Print dialog).
+    const psel = s.printSel || Object.fromEntries(raw.flatMap((x) => [[x.key, true], ...(x.print || []).map((o) => [o.key, false])]));
+    const labelOf = (k) => { const x = raw.find((y) => y.key === k); if (x) return x.label; const o = raw.flatMap((y) => y.print || []).find((y) => y.key === k); return o ? o.label : k; };
+    const setP = (k, on) => this.setState({ printSel: { ...psel, [k]: on }, collapsed: on ? { ...this.state.collapsed, [k]: false } : this.state.collapsed, liveMsg: labelOf(k) + (on ? ' on' : ' off, will not print') });
+    const onOff = (c) => (c && typeof c === 'object' && 'target' in c ? !!c.target.checked : !!c);
+    const cell = (sec, r) => r.map((val, ci) => { const c = sec.cols[ci] || []; return { v: String(val), right: c[3] ? 'true' : 'false', cls: [ci === sec.idCol ? 'sm-id' : '', c[2] === 'num' ? 'sm-num' : ''].join(' ').trim() }; });
+    const secs = raw.map((sec) => {
+      const on = !!psel[sec.key];
+      const open = on && (finding || s.printing || !s.collapsed[sec.key]);
+      const toggle = () => { if (!on) return; this.setState({ collapsed: { ...this.state.collapsed, [sec.key]: !this.state.collapsed[sec.key] }, liveMsg: sec.label + (open ? ' collapsed' : ' expanded') }); };
+      const base = { key: sec.key, label: sec.label, anchor: 'sm-' + sec.key, hId: 'sm-h-' + sec.key, bodyId: 'sm-b-' + sec.key, open,
+        on, off: !on, offAttr: on ? 'false' : 'true', setOn: (c) => setP(sec.key, onOff(c)), onAria: 'Show and print ' + sec.label,
+        countText: sec.count != null ? '(' + sec.count.toLocaleString('en-US') + ')' : '', count: sec.count,
+        chev: open ? 'chevron-down' : 'chevron-right', expanded: open ? 'true' : 'false', toggleLabel: (open ? 'Collapse ' : 'Expand ') + sec.label,
+        toggle, headToggle: (e) => { if (e && e.target && e.target.closest && e.target.closest('button, .sm-sec-sw')) return; toggle(); },
+        printAttr: on ? 'on' : 'off', print: sec.print || [], hasOpts: !!(sec.print || []).length,
+        opts: (sec.print || []).map((o) => ({ id: 'sm-so-' + o.key, label: o.label, checked: !!psel[o.key], disabled: !on, disabledAttr: on ? 'false' : 'true', toggle: (c) => setP(o.key, onOff(c)) })),
+        groups: [], isRpt: false, cols: [], rows: [], isNv: false, nvSum: [], nvCompact: false, nvFull: false, nvRows: [], isSubs: false, subs: [], isQa: false, qa: [] };
+      if (sec.kind === 'details') base.groups = sec.groups.map((g) => ({ ...g, anchor: 'sm-g-' + g.key, isProse: !!g.prose, isDl: !g.prose, text: g.prose || '', rows: g.rows || [] }));
+      if (sec.kind === 'rpt') { base.isRpt = true; base.cols = sec.cols.map(([label, w, kind, right]) => ({ label, right: right ? 'true' : 'false', style: w ? 'width: ' + w + 'px' : '' })); base.rows = open ? sec.rows.map((r) => ({ cells: cell(sec, r) })) : []; }
+      if (sec.kind === 'nv') { const compact = !!psel['nv-compact']; const n = d.notified.length.toLocaleString('en-US');
+        base.isNv = true; base.nvCompact = open && compact; base.nvFull = open && !compact;
+        base.nvSum = [{ label: '[Agency] Vendor List', value: n + ' vendors notified' }, { label: '11/02/2026 12:00 PM PT', value: n + ' vendors notified' }, { label: 'Using criteria', value: 'Category:\n38000\n38500\n00500' }];
+        base.nvRows = open ? d.notified.map((x) => ({ name: x.name, id: x.id, addr: x.addr, city: x.city, country: x.country, contact: x.contact, phone: x.phone, fax: x.fax || '', email: x.email, types: x.types })) : []; }
+      if (sec.kind === 'subs') { const lines = !psel['sub-exli']; base.isSubs = true;
+        base.subs = open ? d.subs.map((x) => { const ls = d.subLines[x[0]] || []; return { id: String(x[0]), vendor: x[1], showLines: lines, linesAria: 'Line items, ' + x[1], lineCount: ls.length,
+          fields: [{ label: 'Amount', value: m(x[2]) }, { label: 'Rank', value: String(x[3]) }, { label: 'Format', value: x[4] }, { label: 'Submitted', value: x[5] }, { label: 'Responsive', value: x[6] }],
+          lines: lines ? ls.map((l) => ({ num: String(l.num), desc: l.desc, uom: l.uom, qty: l.qty.toLocaleString('en-US'), unit: m(l.unit / 100), ext: m(l.ext / 100) })) : [],
+          total: m(ls.reduce((a, l) => a + l.ext, 0) / 100) }; }) : []; }
+      if (sec.kind === 'qa') { base.isQa = true; base.qa = open ? d.qa.map((q) => ({ num: q.num, question: q.question, asked: 'Submitted by ' + q.vendor + ' on ' + q.asked, answer: q.answer, answered: 'Released in Addendum 1 on 11/05/2026 4:40 PM' })) : []; }
+      return base;
+    });
+    const toc = secs.map((x) => ({ key: x.key, label: x.label, count: x.count != null ? x.count.toLocaleString('en-US') : '', countText: x.count != null ? ' ' + x.countText : '', href: '#' + x.anchor, current: s.active === x.key ? 'true' : undefined,
+      go: (e) => { if (e && e.preventDefault) e.preventDefault(); this._scrollTo(x.anchor); this.setState({ active: x.key }); },
+      printOn: x.on, printToggle: x.setOn, printAria: x.onAria, offAttr: x.offAttr,
+      hasOpts: x.print.length > 0, opts: x.print.map((o) => ({ id: 'sm-po-' + o.key, label: o.label, checked: !!psel[o.key], disabled: !x.on, disabledAttr: x.on ? 'false' : 'true', offAttr: psel[o.key] ? 'false' : 'true', toggle: (c) => setP(o.key, onOff(c)) })) }));
+    // Collapse All / Expand All (fix 12/03/2026): judge by what is actually open (off sections are always collapsed and must not count),
+    // and read state at click time (the Tool Bar overflow menu can hold an older onClick).
+    const anyOpen = secs.some((x) => x.open);
+    const setAll = () => { const st = this.state; const ps = st.printSel || psel; const shown = raw.filter((x) => ps[x.key]);
+      const openNow = shown.some((x) => !(st.collapsed || {})[x.key]); const c = { ...(st.collapsed || {}) }; shown.forEach((x) => { c[x.key] = openNow; });
+      this.setState({ collapsed: c, liveMsg: openNow ? 'All sections collapsed' : 'All sections expanded' }); };
+    const printItems = secs.map((x) => ({ label: x.label, checked: x.on, toggle: x.setOn, opts: x.print.map((o) => ({ label: o.label, checked: !!psel[o.key], disabled: !psel[x.key], toggle: (c) => setP(o.key, onOff(c)) })) }));
+    // [Production: log every print in Activity with the user, time and sections.]
+    const doPrint = () => { this.setState({ printOpen: false, printSel: psel, printing: true, liveMsg: 'Opening print preview' }); setTimeout(() => { try { window.print(); } catch (e) {} }, 300); };
+    const now = new Date(); const fmt = (o) => new Intl.DateTimeFormat('en-US', o).format(now);
+    return {
+      navOpen, editing, liveMsg, yes: true,
+      // ◐ Deviation (Kenyon 11/27/2026): Summary uses Surface/L3 (not the Read Only Surface/L0) because it is a document page with no cards.
+      surface: 'var(--Surface-L3)', modeAttr: 'read',
+      ...sh,
+      mainRef: this._mainRef, docRef: this._docRef, onScroll: () => this._spy(),
+      narrow, wide: !narrow, narrowAttr: narrow ? 'true' : 'false', activeSec: s.active,
+      jumpSelect: (e) => { const k = e && e.target ? e.target.value : e; this.setState({ active: k }); this._scrollTo('sm-' + k); },
+      // Page content follows the On this page toggles (Kenyon 12/03/2026): off sections are hidden on the page and in print.
+      secs, toc, onOffLabels: { offLabel: 'Off', onLabel: 'On' }, showTop: s.showTop, toTop: () => { if (this._main) this._main.scrollTo({ top: 0, behavior: this._reduce() ? 'auto' : 'smooth' }); },
+      printedAt: fmt({ month: '2-digit', day: '2-digit', year: 'numeric' }) + ' ' + fmt({ hour: 'numeric', minute: '2-digit', timeZoneName: 'short' }),
+      findSearch: { label: 'Find in summary', placeholder: 'Find in summary...', value: s.find, onChange: (v) => this.setState({ find: v || '', findIdx: 0 }) },
+      tbTools: [
+        ...(finding ? [
+          { key: 'findcount', type: 'text', label: s.findCount ? (s.findIdx + 1) + ' of ' + s.findCount : 'No matches' },
+          { key: 'findprev', type: 'button', label: 'Previous', icon: 'chevron-up', keep: 9, disabled: !s.findCount, ariaLabel: 'Previous match', onClick: () => this._findGo(-1) },
+          { key: 'findnext', type: 'button', label: 'Next', icon: 'chevron-down', keep: 9, disabled: !s.findCount, ariaLabel: 'Next match', onClick: () => this._findGo(1) }
+        ] : []),
+        { key: 'print', type: 'button', label: 'Print', icon: 'printer', keep: 8, disabled: !narrow && !secs.some((x) => psel[x.key]), ariaLabel: narrow ? 'Print (choose sections)' : 'Print selected sections',
+          onClick: () => { if (narrow) { this.setState({ printOpen: true, liveMsg: 'Print Summary dialog opened' }); return; } doPrint(); } },
+        { key: 'collapse', type: 'button', label: anyOpen ? 'Collapse All' : 'Expand All', icon: anyOpen ? 'chevrons-up' : 'chevrons-down', keep: 6,
+          disabled: finding || !secs.some((x) => x.on), ariaLabel: finding ? (anyOpen ? 'Collapse All (unavailable while finding)' : 'Expand All (unavailable while finding)') : undefined, onClick: setAll }
+      ],
+      // Print moved from the Title Bar to the Tool Bar (Kenyon 12/03/2026). Wide: prints the sections switched on in On this page. Narrow (outline hidden): opens the Print Summary dialog.
+      titleOutputs: [],
+      printOpen: !!s.printOpen, printItems, printNone: !secs.some((x) => psel[x.key]),
+      selectAll: () => this.setState({ printSel: { ...psel, ...Object.fromEntries(secs.map((x) => [x.key, true])) } }),
+      selectNone: () => this.setState({ printSel: { ...psel, ...Object.fromEntries(secs.map((x) => [x.key, false])) } }),
+      closePrint: () => this.setState({ printOpen: false, liveMsg: 'Print canceled' }),
+      // Preview: the browser print preview of the print stylesheet (chosen sections, all rows). [Production: log the print in Activity with the user, time and sections.]
+      preview: doPrint,
+      pageInert: s.printOpen ? '' : undefined
+    };
+  }
+}
+</script>
+</body>
+</html>

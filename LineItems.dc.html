@@ -1,0 +1,665 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--Text-Primary:#1a1a1a;--Text-Secondary:#404040;--Text-Tertiary:#666666;--Text-Subtle:#808080;--Text-Primary-Inverse:#e5e5e5;--Text-Secondary-Inverse:#d1d1d1;--Text-Tertiary-Inverse:#bfbfbf;--Text-Selected:#1b3b62;--Text-Disabled:#595959;--Text-Disabled-Read-Only:#404040;--Text-Brand:#2f5c96;--Text-Brand-Subtle:#1b3b62;--Text-Link:#3355ff;--Text-Link-Hover:#2945ce;--Text-Link-Pressed:#1f349d;--Text-Required:#ba1515;--Text-Attention:#daa20b;--Text-Warning:#954e08;--Text-Negative:#ba1515;--Text-Negative-Hover:#7a1f1f;--Text-Negative-Pressed:#491717;--Text-Positive:#007c29;--Text-Primary-Static:#1a1a1a;--Text-Secondary-Static:#333333;--Text-Tertiary-Static:#666666;--Text-Primary-Inverse-Static:#e5e5e5;--Text-Secondary-Inverse-Static:#dbdbdb;--Text-Tertiary-Inverse-Static:#cccccc;--Text-Canvas-Palette-Neutral-1:#757575;--Text-Canvas-Palette-Neutral-2:#4d4d4d;--Text-Canvas-Palette-Neutral-3:#333333;--Text-Canvas-Palette-Neutral-4:#191919;--Text-Canvas-Palette-Red-1:#ee0000;--Text-Canvas-Palette-Red-2:#b50505;--Text-Canvas-Palette-Red-3:#670505;--Text-Canvas-Palette-Red-4:#2c0808;--Text-Canvas-Palette-Orange-1:#b26000;--Text-Canvas-Palette-Orange-2:#763f00;--Text-Canvas-Palette-Orange-3:#4d2900;--Text-Canvas-Palette-Orange-4:#1a0e00;--Text-Canvas-Palette-Yellow-1:#767a00;--Text-Canvas-Palette-Yellow-2:#595c00;--Text-Canvas-Palette-Yellow-3:#3b3d00;--Text-Canvas-Palette-Yellow-4:#191a00;--Text-Canvas-Palette-Green-1:#258733;--Text-Canvas-Palette-Green-2:#1f702a;--Text-Canvas-Palette-Green-3:#14481b;--Text-Canvas-Palette-Green-4:#0b280f;--Text-Canvas-Palette-Blue-1:#1f44ff;--Text-Canvas-Palette-Blue-2:#0024d9;--Text-Canvas-Palette-Blue-3:#001892;--Text-Canvas-Palette-Blue-4:#000a3c;--Text-Canvas-Palette-Purple-1:#b028ff;--Text-Canvas-Palette-Purple-2:#8300cf;--Text-Canvas-Palette-Purple-3:#510080;--Text-Canvas-Palette-Purple-4:#1c002c;--Background-Primary:#ffffff;--Background-Hover:#e5e5e5;--Background-Pressed:#dbdbdb;--Background-Neutral:#dbdbdb;--Background-Neutral-Hover:#d1d1d1;--Background-Neutral-Pressed:#b3b3b3;--Background-Selected:#d9e4fc;--Background-Focus:#ecf1fc;--Background-Subtle:#e5e5e5;--Background-Very-Subtle:#f0f0f0;--Background-Subtlest:#fafafa;--Background-Inverse:#1a1a1a;--Background-Disabled:#dbdbdb;--Background-Table-Row:#ffffff;--Background-Table-Row-Alt:#f5f5f5;--Background-Brand:#2f5c96;--Background-Brand-Alt:#445872;--Background-Brand-Hover:#1b3b62;--Background-Brand-Pressed:#153254;--Background-Brand-Subtle:#b9d0ff;--Background-Brand-Subtlest:#ecf1fc;--Background-Brand-Subtle-Hover:#d9e4fc;--Background-Brand-Subtle-Pressed:#b9d0ff;--Background-Brand-Very-Subtle:#d9e4fc;--Background-Info:#5a76ff;--Background-Info-Subtle:#d0d8ff;--Background-Attention:#ffbd0a;--Background-Attention-Hover:#daa20b;--Background-Attention-Pressed:#a17a12;--Background-Attention-Subtle:#fef2d0;--Background-Attention-Very-Subtle:#fef8e6;--Background-Attention-Subtlest:#fffbf2;--Background-Warning:#f27f0d;--Background-Warning-Hover:#c4670b;--Background-Warning-Pressed:#954e08;--Background-Warning-Subtle:#fce1c7;--Background-Warning-Very-Subtle:#fff4e9;--Background-Warning-Subtlest:#fff8f2;--Background-Negative:#ba1515;--Background-Negative-Hover:#7a1f1f;--Background-Negative-Pressed:#491717;--Background-Negative-Subtle:#f9caca;--Background-Negative-Very-Subtle:#fbeaea;--Background-Negative-Subtlest:#fdfafa;--Background-Positive:#009933;--Background-Positive-Subtle:#c4e7d0;--Background-Positive-Very-Subtle:#e0f1e6;--Background-Positive-Subtlest:#f4f9f6;--Background-Positive-Chip:#3cb665;--Background-Mono:#1a1a1a;--Background-Mono-Hover:#333333;--Background-Mono-Pressed:#4c4c4c;--Background-Inverse-Static:#1a1a1a;--Background-System-Static:#000000;--Background-Comment-Important:#f07272;--Background-Comment:#f7b06a;--Background-Project-Intake:#fce1c7;--Background-Project-Initial-Sourcing:#f9c998;--Background-Project-Solicitation:#ecf1fc;--Background-Project-Tendering:#d9e4fc;--Background-Project-Evaluation:#b9d0ff;--Background-Project-Contracting:#e0f1e6;--Background-Project-Fullfillment:#a7dcb9;--Background-Project-Payments:#70c98e;--Background-Heatmap-Red-L10:#ff6161;--Background-Heatmap-Red-L9:#ff7c7c;--Background-Heatmap-Red-L8:#ff9595;--Background-Heatmap-Red-L7:#ffa4a4;--Background-Heatmap-Red-L6:#ffb3b3;--Background-Heatmap-Red-L5:#ffc3c3;--Background-Heatmap-Red-L4:#ffd2d2;--Background-Heatmap-Red-L3:#ffe1e1;--Background-Heatmap-Red-L2:#fff0f0;--Background-Heatmap-Red-L1:#fff5f5;--Background-Heatmap-Orange-L10:#f3811c;--Background-Heatmap-Orange-L9:#f59038;--Background-Heatmap-Orange-L8:#f6a055;--Background-Heatmap-Orange-L7:#f8b071;--Background-Heatmap-Orange-L6:#f9bf8c;--Background-Heatmap-Orange-L5:#facda5;--Background-Heatmap-Orange-L4:#fcdabd;--Background-Heatmap-Orange-L3:#fde6d3;--Background-Heatmap-Orange-L2:#fef0e4;--Background-Heatmap-Orange-L1:#fef7f1;--Background-Heatmap-Yellow-L10:#fdbd00;--Background-Heatmap-Yellow-L9:#fdc41a;--Background-Heatmap-Yellow-L8:#fdca33;--Background-Heatmap-Yellow-L7:#fed14d;--Background-Heatmap-Yellow-L6:#fed766;--Background-Heatmap-Yellow-L5:#fede80;--Background-Heatmap-Yellow-L4:#fee599;--Background-Heatmap-Yellow-L3:#feebb3;--Background-Heatmap-Yellow-L2:#fff2cc;--Background-Heatmap-Yellow-L1:#fff8e6;--Background-Heatmap-Green-L10:#009933;--Background-Heatmap-Green-L9:#18a447;--Background-Heatmap-Green-L8:#30af5a;--Background-Heatmap-Green-L7:#48b96e;--Background-Heatmap-Green-L6:#60c481;--Background-Heatmap-Green-L5:#78cf95;--Background-Heatmap-Green-L4:#90daa8;--Background-Heatmap-Green-L3:#a8e5bc;--Background-Heatmap-Green-L2:#c0f0d0;--Background-Heatmap-Green-L1:#d8fae3;--Background-Heatmap-Blue-L10:#77b2ff;--Background-Heatmap-Blue-L9:#86bbff;--Background-Heatmap-Blue-L8:#95c3ff;--Background-Heatmap-Blue-L7:#a4ccff;--Background-Heatmap-Blue-L6:#b3d4ff;--Background-Heatmap-Blue-L5:#c3ddff;--Background-Heatmap-Blue-L4:#d2e5ff;--Background-Heatmap-Blue-L3:#e1eeff;--Background-Heatmap-Blue-L2:#f0f6ff;--Background-Heatmap-Blue-L1:#f5f9ff;--Background-Heatmap-Purple-L10:#9471ff;--Background-Heatmap-Purple-L9:#9e81ff;--Background-Heatmap-Purple-L8:#a78fff;--Background-Heatmap-Purple-L7:#b19eff;--Background-Heatmap-Purple-L6:#bcacff;--Background-Heatmap-Purple-L5:#c6baff;--Background-Heatmap-Purple-L4:#d1c8ff;--Background-Heatmap-Purple-L3:#ddd5ff;--Background-Heatmap-Purple-L2:#e8e3ff;--Background-Heatmap-Purple-L1:#f4f0ff;--Icon-Primary:#1a1a1a;--Icon-Secondary:#404040;--Icon-Tertiary:#666666;--Icon-Subtle:#808080;--Icon-Inverse:#e5e5e5;--Icon-Selected:#1b3b62;--Icon-Disabled:#666666;--Icon-Link:#3355ff;--Icon-Link-Hover:#2945ce;--Icon-Link-Pressed:#1f349d;--Icon-Brand:#2f5c96;--Icon-Brand-2:#1b3b62;--Icon-Neutral:#1a1a1a;--Icon-Neutral-Secondary:#333333;--Icon-Neutral-Tertiary:#4c4c4c;--Icon-Info:#3355ff;--Icon-Warning:#954e08;--Icon-Attention:#daa20b;--Icon-Negative:#ba1515;--Icon-Positive:#007c29;--Icon-Primary-Static:#1a1a1a;--Icon-Inverse-Static:#e5e5e5;--Border-Primary:#b3b3b3;--Icon-Rating:#2f5c96;--Icon-VL-Brand:#2b5926;--Icon-PB-Brand:#0a1c33;--Border-Subtle:#dbdbdb;--Border-Very-Subtle:#e5e5e5;--Border-Subtlest:#f0f0f0;--Border-Focus:#3355ff;--Border-Inverse:#ffffff;--Border-Selected:#3355ff;--Border-Disabled:#cccccc;--Border-Brand:#2f5c96;--Border-Info:#3355ff;--Border-Attention:#bd8e0f;--Border-Warning:#954e08;--Border-Negative:#e61a1a;--Border-Positive:#009933;--Border-Project-Intake:#c4670b;--Border-Project-Initial-Sourcing:#c4670b;--Border-Project-Solicitation:#1b3b62;--Border-Project-Tendering:#1b3b62;--Border-Project-Evaluation:#1b3b62;--Border-Project-Contracting:#14632e;--Border-Project-Fulfillment:#14632e;--Border-Project-Payments:#14632e;--Surface-L0:#ebebeb;--Surface-L1:#f0f0f0;--Surface-L2:#f5f5f5;--Surface-L3:#fafafa;--Surface-L4:#fafafa;--Surface-L5:#fafafa;--Surface-L6:#fafafa;--Surface-Edit-Mode:#d0d6e3;--Overlay-30:#ffffff4d;--Border-Mono:#1a1a1a;--Overlay-30-Static:#ffffff4d;--Overlay-30-Inverse:#0000004d;--Overlay-30-Inverse-Static:#0000004d;--Overlay-70:#ffffffb3;--Overlay-70-Static:#ffffffb3;--Overlay-70-Inverse:#000000b3;--Overlay-70-Inverse-Static:#000000b3;--Border-Comment-Important:#f07272;--Border-Comment:#f7b06a;--Brand-PB-Primary-Navy:#0a1c33;--Brand-PB-Primary-Blue:#0066ff;--Brand-PB-Primary-Light:#d6e0e5;--Brand-PB-Logo-Planet-Text:#ffffff;--Brand-PB-Logo-Planet-Background:#0a1c33;--Brand-PB-Logo-Bids-Background:#0066ff;--Brand-PB-Logo-Bids-Text:#ffffff;--Brand-VL-Primary-Navy:#141e2f;--Brand-VL-Primary-Blue:#5bb9eb;--Brand-VL-Primary-Green:#73c82c;--Brand-VL-Primary-Light:#797a7b;--Brand-VL-Logo-Text-Primary:#141e2f;--Brand-VL-Logo-Text-Secondary:#797a7b;--Brand-VL-Accessible-Background:#2b5926;--Brand-VL-Accessible-Text:#377b00;--Neutral-0:#ffffff;--Neutral-10:#fafafa;--Neutral-20:#f5f5f5;--Neutral-30:#f0f0f0;--Neutral-40:#ebebeb;--Neutral-50:#e5e5e5;--Neutral-75:#e0e0e0;--Neutral-100:#dbdbdb;--Neutral-125:#d6d6d6;--Neutral-150:#d1d1d1;--Neutral-200:#cccccc;--Neutral-250:#bfbfbf;--Neutral-300:#b3b3b3;--Neutral-350:#a6a6a6;--Neutral-400:#999999;--Neutral-450:#8c8c8c;--Neutral-500:#808080;--Neutral-550:#737373;--Neutral-600:#666666;--Neutral-650:#595959;--Neutral-700:#4c4c4c;--Neutral-750:#404040;--Neutral-800:#333333;--Neutral-850:#262626;--Neutral-900:#1a1a1a;--Neutral-950:#0d0d0d;--Neutral-975:#050505;--Neutral-1000:#000000;--Neutral-0--30:#ffffff4d;--Neutral-0--70:#ffffffb3;--Neutral-1000--30:#0000004d;--Neutral-1000--70:#000000b3;--Brand-50:#f3f7ff;--Brand-100:#ecf1fc;--Brand-150:#d9e4fc;--Brand-200:#b9d0ff;--Brand-250:#76a0f5;--Brand-300:#78a5ed;--Brand-400:#4380cd;--Brand-500:#2f5c96;--Brand-600:#1b3b62;--Brand-700:#153254;--Brand-800:#112945;--Brand-PB-Secondary-Yellow-25:#fffbf2;--Brand-850:#0e233c;--Brand-PB-Secondary-Blue-50:#ecf8fe;--Brand-900:#0b1a2b;--Brand-PB-Secondary-Yellow-50:#fef8e6;--Brand-950:#091523;--Brand-975:#050d16;--Brand-1000:#02080f;--Brand-PB-Secondary-Yellow-100:#fef2d0;--Brand-PB-Secondary-Blue-100:#d9f1fc;--Brand-PB-Secondary-Green-50:#f1faef;--Brand-Gravity-Black:#1c1c1c;--Brand-Gravity-Gray:#7d7d7d;--Brand-PB-Secondary-Green-100:#ddf3d9;--Brand-PB-Secondary-Green-200:#bbe7b4;--Brand-PB-Secondary-Green-300:#9adb8e;--Brand-PB-Secondary-Green-400:#7ad06a;--Brand-PB-Secondary-Green-500:#4ac43d;--Brand-PB-Secondary-Green-600:#3e9735;--Brand-PB-Secondary-Green-700:#398131;--Brand-PB-Secondary-Green-750:#377b00;--Brand-PB-Secondary-Green-800:#2b5926;--Brand-PB-Secondary-Green-850:#23471f;--Brand-PB-Secondary-Green-900:#152b12;--Brand-PB-Secondary-Green-950:#0e1d0c;--Brand-PB-Secondary-Green-1000:#070e06;--Brand-PB-Secondary-Yellow-200:#fde5a1;--Brand-PB-Secondary-Yellow-300:#fcd774;--Brand-PB-Secondary-Yellow-400:#fbca4b;--Brand-PB-Secondary-Yellow-500:#ffbd0a;--Brand-PB-Secondary-Yellow-600:#daa20b;--Brand-PB-Secondary-Yellow-650:#bd8e0f;--Brand-PB-Secondary-Yellow-700:#a17a12;--Brand-PB-Secondary-Yellow-750:#866713;--Brand-PB-Secondary-Yellow-800:#6b520f;--Brand-PB-Secondary-Yellow-850:#503e0b;--Brand-PB-Secondary-Yellow-900:#362908;--Brand-PB-Secondary-Yellow-950:#241b05;--Brand-PB-Secondary-Yellow-1000:#120e03;--Brand-PB-Secondary-Blue-200:#b3e3f9;--Brand-PB-Secondary-Blue-300:#8dd5f6;--Brand-PB-Secondary-Blue-400:#6ac8f3;--Brand-PB-Secondary-Blue-500:#33baf2;--Brand-PB-Secondary-Blue-600:#20a7df;--Brand-PB-Secondary-Blue-700:#1986b2;--Brand-PB-Secondary-Blue-750:#16759c;--Brand-PB-Secondary-Blue-800:#0f668a;--Brand-PB-Secondary-Blue-850:#0d5573;--Brand-PB-Secondary-Blue-900:#063447;--Brand-PB-Secondary-Blue-950:#05222e;--Brand-PB-Secondary-Blue-1000:#041016;--Brand-PB-Accessible-Background:#0a1c33;--Purple-100:#dcd0ff;--Purple-200:#bea9ff;--Purple-300:#a181ff;--Purple-400:#835aff;--Purple-500:#6633ff;--Purple-600:#5229ce;--Purple-700:#3f1f9d;--Purple-800:#2b166c;--Purple-900:#180c3b;--Blue-25:#eef1ff;--Blue-50:#e2e7ff;--Blue-100:#d0d8ff;--Blue-200:#a9b7ff;--Blue-300:#8196ff;--Blue-400:#5a76ff;--Blue-500:#3355ff;--Blue-600:#2945ce;--Blue-700:#1f349d;--Blue-800:#16246c;--Green-25:#f4f9f6;--Blue-900:#0c133b;--Green-50:#e0f1e6;--Green-100:#c4e7d0;--Green-150:#a7dcb9;--Green-200:#8ad1a2;--Green-250:#70c98e;--Green-300:#62c081;--Green-400:#31ad5a;--Green-500:#009933;--Green-600:#007c29;--Green-700:#14632e;--Green-800:#10361d;--Green-900:#091b0f;--Orange-25:#fff8f2;--Green-1000:#0a140d;--Orange-50:#fff4e9;--Orange-100:#fce1c7;--Orange-200:#f9c998;--Orange-300:#f7b06a;--Orange-400:#f4983b;--Orange-500:#f27f0d;--Orange-600:#c4670b;--Orange-700:#954e08;--Orange-800:#673606;--Red-25:#fdfafa;--Orange-900:#381d03;--Red-50:#fbeaea;--Red-100:#f9caca;--Red-200:#f49e9e;--Red-300:#f07272;--Red-400:#fb4949;--Red-500:#e61a1a;--Red-600:#ba1515;--Red-700:#7a1f1f;--Red-800:#491717;--Red-900:#290d0d;--Red-1000:#1d0f0f;--Orange-950:#211101;--Effects-Focus:#3355ff;--Effects-Shadow:#0909091a;--Border-Width-None:0px;--Border-Width-XS:0.5px;--Border-Width-S:1px;--Border-Width-M:1.5px;--Desktop-1920px:1920px;--Desktop-1440px:1440px;--Tablet-1024px:1024px;--Tablet-768px:768px;--Mobile-393px:393px;--Size-XS:10px;--Size-S:12px;--Size-M:14px;--Size-L:16px;--Size-XL:18px;--Size-2XL:20px;--Size-3XL:24px;--Size-4XL:28px;--Size-5XL:32px;--Size-6XL:40px;--Size-7XL:48px;--Size-8XL:56px;--Size-9XL:64px;--Size-10XL:72px;--Heading-5XL-Regular-Size:72px;--Heading-5XL-Light-Size:72px;--Heading-5XL-Semi-Bold-Size:72px;--Heading-3XL-Light-Size:56px;--Heading-3XL-Regular-Size:56px;--Heading-3XL-Semi-Bold-Size:56px;--Heading-4XL-Light-Size:64px;--Heading-4XL-Regular-Size:64px;--Heading-4XL-Semi-Bold-Size:64px;--Heading-2XL-Light-Size:48px;--Heading-2XL-Regular-Size:48px;--Heading-2XL-Semi-Bold-Size:48px;--Heading-XL-Light-Size:40px;--Heading-XL-Regular-Size:40px;--Heading-XL-Semi-Bold-Size:40px;--Heading-S-Light-Size:20px;--Heading-S-Regular-Size:20px;--Heading-S-Semi-Bold-Size:20px;--Heading-M-Light-Size:24px;--Heading-M-Regular-Size:24px;--Heading-M-Semi-Bold-Size:24px;--Heading-L-Regular-Size:32px;--Heading-L-Light-Size:32px;--Heading-L-Semi-Bold-Size:32px;--Heading-XS-Light-Size:16px;--Heading-XS-Regular-Size:16px;--Heading-XS-Semi-Bold-Size:16px;--Link-M-Semi-Bold-Size:14px;--Link-L-Semi-Bold-Size:16px;--Link-S-Semi-Bold-Size:12px;--Label-M-Semi-Bold-Size:14px;--Label-L-Semi-Bold-Size:16px;--Label-S-Semi-Bold-Size:12px;--Heading-2XS-Light-Size:14px;--Heading-2XS-Semi-Bold-Size:14px;--Heading-2XS-Regular-Size:14px;--Space-None:0px;--Border-Radius-None:0px;--Border-Radius-XS:4px;--Border-Radius-S:8px;--Border-Radius-M:12px;--Border-Radius-L:16px;--Border-Radius-XL:24px;--Border-Radius-2XL:32px;--Border-Radius-3XL:40px;--Border-Radius-4XL:48px;--Border-Radius-5XL:56px;--Border-Radius-6XL:64px;--Border-Radius-Pill:999px;--Border-Width-L:2px;--Border-Width-XL:4px;--Border-Width-2XL:8px;--Breakpoint-Width:1440px;--Family-Main:Ubuntu;--Family-Secondary:Noto Sans Mono;--Weight-Light:300;--Weight-Regular:400;--Weight-Semi-Bold:500;--Weight-Bold:700;--Heading-5XL-Light-Weight:300;--Heading-5XL-Regular-Weight:400;--Heading-5XL-Semi-Bold-Weight:500;--Heading-4XL-Light-Weight:300;--Heading-3XL-Light-Weight:300;--Heading-3XL-Regular-Weight:400;--Heading-3XL-Semi-Bold-Weight:500;--Heading-4XL-Regular-Weight:400;--Heading-4XL-Semi-Bold-Weight:500;--Heading-2XL-Light-Weight:300;--Heading-2XL-Regular-Weight:400;--Heading-2XL-Semi-Bold-Weight:500;--Heading-XL-Light-Weight:300;--Heading-XL-Regular-Weight:400;--Heading-XL-Semi-Bold-Weight:500;--Heading-L-Light-Weight:300;--Heading-M-Light-Weight:300;--Heading-S-Light-Weight:300;--Heading-S-Regular-Weight:400;--Heading-S-Semi-Bold-Weight:500;--Heading-M-Regular-Weight:400;--Heading-M-Semi-Bold-Weight:500;--Heading-L-Regular-Weight:400;--Heading-L-Semi-Bold-Weight:500;--Heading-XS-Light-Weight:300;--Heading-XS-Regular-Weight:400;--Heading-XS-Semi-Bold-Weight:500;--Text-2XL-Regular-Weight:400;--Text-XL-Regular-Weight:400;--Text-L-Regular-Weight:400;--Text-M-Regular-Weight:400;--Text-S-Regular-Weight:400;--Text-2XL-Semi-Bold-Weight:500;--Text-XL-Semi-Bold-Weight:500;--Text-L-Semi-Bold-Weight:500;--Text-M-Semi-Bold-Weight:500;--Text-S-Semi-Bold-Weight:500;--Link-L-Semi-Bold-Weight:500;--Link-M-Semi-Bold-Weight:500;--Link-S-Semi-Bold-Weight:500;--Label-L-Semi-Bold-Weight:500;--Label-M-Semi-Bold-Weight:500;--Label-S-Semi-Bold-Weight:500;--Heading-2XS-Light-Weight:300;--Heading-2XS-Regular-Weight:400;--Heading-2XS-Semi-Bold-Weight:500;--Text-XS-Regular-Weight:400;--Text-XS-Semi-Bold-Weight:500;--Line-Height-XS:12px;--Line-Height-S:16px;--Line-Height-M:20px;--Line-Height-L:24px;--Line-Height-XL:26px;--Line-Height-2XL:28px;--Line-Height-3XL:32px;--Line-Height-4XL:36px;--Line-Height-5XL:40px;--Line-Height-6XL:48px;--Line-Height-7XL:56px;--Line-Height-8XL:64px;--Line-Height-9XL:72px;--Line-Height-10XL:80px;--Heading-5XL-Regular-Line-Height:80px;--Heading-5XL-Light-Line-Height:80px;--Heading-5XL-Semi-Bold-Line-Height:80px;--Heading-3XL-Light-Line-Height:64px;--Heading-3XL-Regular-Line-Height:64px;--Heading-3XL-Semi-Bold-Line-Height:64px;--Heading-4XL-Light-Line-Height:72px;--Heading-4XL-Regular-Line-Height:72px;--Heading-4XL-Semi-Bold-Line-Height:72px;--Heading-2XL-Light-Line-Height:56px;--Heading-2XL-Regular-Line-Height:56px;--Heading-2XL-Semi-Bold-Line-Height:56px;--Heading-XL-Light-Line-Height:48px;--Heading-XL-Regular-Line-Height:48px;--Heading-XL-Semi-Bold-Line-Height:48px;--Heading-S-Light-Line-Height:28px;--Heading-S-Regular-Line-Height:28px;--Heading-S-Semi-Bold-Line-Height:28px;--Heading-M-Light-Line-Height:32px;--Heading-M-Regular-Line-Height:32px;--Heading-M-Semi-Bold-Line-Height:32px;--Heading-L-Regular-Line-Height:40px;--Heading-L-Light-Line-Height:40px;--Heading-L-Semi-Bold-Line-Height:40px;--Heading-XS-Light-Line-Height:24px;--Heading-XS-Regular-Line-Height:24px;--Heading-XS-Semi-Bold-Line-Height:24px;--Text-2XL-Regular-Line-Height:32px;--Text-XL-Regular-Line-Height:28px;--Text-L-Regular-Line-Height:24px;--Text-M-Regular-Line-Height:20px;--Text-S-Regular-Line-Height:16px;--Text-2XL-Semi-Bold-Line-Height:32px;--Text-XL-Semi-Bold-Line-Height:28px;--Text-L-Semi-Bold-Line-Height:24px;--Text-M-Semi-Bold-Line-Height:20px;--Text-S-Semi-Bold-Line-Height:16px;--Link-M-Semi-Bold-Line-Height:20px;--Link-L-Semi-Bold-Line-Height:24px;--Link-S-Semi-Bold-Line-Height:16px;--Label-M-Semi-Bold-Line-Height:20px;--Label-L-Semi-Bold-Line-Height:24px;--Label-S-Semi-Bold-Line-Height:16px;--Heading-2XS-Light-Line-Height:20px;--Heading-2XS-Semi-Bold-Line-Height:20px;--Heading-2XS-Regular-Line-Height:20px;--Letter-Spacing-XS:-1px;--Letter-Spacing-S:-0.5px;--Letter-Spacing-None:0px;--Heading-5XL-Regular-Letter-Spacing:-1px;--Heading-5XL-Light-Letter-Spacing:-1px;--Heading-5XL-Semi-Bold-Letter-Spacing:-1px;--Heading-3XL-Light-Letter-Spacing:-1px;--Heading-3XL-Regular-Letter-Spacing:-1px;--Heading-3XL-Semi-Bold-Letter-Spacing:-1px;--Heading-4XL-Light-Letter-Spacing:-1px;--Heading-4XL-Regular-Letter-Spacing:-1px;--Heading-4XL-Semi-Bold-Letter-Spacing:-1px;--Heading-2XL-Light-Letter-Spacing:-1px;--Heading-2XL-Regular-Letter-Spacing:-1px;--Heading-2XL-Semi-Bold-Letter-Spacing:-1px;--Heading-XL-Light-Letter-Spacing:-1px;--Heading-XL-Regular-Letter-Spacing:-1px;--Heading-XL-Semi-Bold-Letter-Spacing:-1px;--Heading-S-Light-Letter-Spacing:-0.5px;--Heading-S-Regular-Letter-Spacing:-0.5px;--Heading-S-Semi-Bold-Letter-Spacing:-0.5px;--Heading-M-Light-Letter-Spacing:-0.5px;--Heading-M-Regular-Letter-Spacing:-0.5px;--Heading-M-Semi-Bold-Letter-Spacing:-0.5px;--Heading-L-Regular-Letter-Spacing:-1px;--Heading-L-Light-Letter-Spacing:-1px;--Heading-L-Semi-Bold-Letter-Spacing:-1px;--Heading-XS-Light-Letter-Spacing:-0.5px;--Heading-XS-Regular-Letter-Spacing:-0.5px;--Heading-XS-Semi-Bold-Letter-Spacing:-0.5px;--Text-2XL-Regular-Letter-Spacing:0px;--Text-XL-Regular-Letter-Spacing:0px;--Text-L-Regular-Letter-Spacing:0px;--Text-M-Regular-Letter-Spacing:0px;--Text-S-Regular-Letter-Spacing:0px;--Text-2XL-Semi-Bold-Letter-Spacing:0px;--Text-XL-Semi-Bold-Letter-Spacing:0px;--Text-L-Semi-Bold-Letter-Spacing:0px;--Text-M-Semi-Bold-Letter-Spacing:0px;--Text-S-Semi-Bold-Letter-Spacing:0px;--Link-M-Semi-Bold-Letter-Spacing:0px;--Link-L-Semi-Bold-Letter-Spacing:0px;--Link-S-Semi-Bold-Letter-Spacing:0px;--Label-M-Semi-Bold-Letter-Spacing:0px;--Label-L-Semi-Bold-Letter-Spacing:0px;--Label-S-Semi-Bold-Letter-Spacing:0px;--Heading-2XS-Light-Letter-Spacing:0px;--Heading-2XS-Semi-Bold-Letter-Spacing:0px;--Heading-2XS-Regular-Letter-Spacing:0px;--Text-XS-Regular-Letter-Spacing:0px;--Text-XS-Semi-Bold-Letter-Spacing:-0.5px;--Text-2XL-Regular-Size:24px;--Text-XL-Regular-Size:20px;--Text-L-Regular-Size:16px;--Text-M-Regular-Size:14px;--Text-S-Regular-Size:12px;--Text-2XL-Semi-Bold-Size:24px;--Text-XL-Semi-Bold-Size:20px;--Text-L-Semi-Bold-Size:16px;--Text-M-Semi-Bold-Size:14px;--Text-S-Semi-Bold-Size:12px;--Text-XS-Regular-Size:10px;--Text-XS-Semi-Bold-Size:10px;--font-ubuntu:Ubuntu;--font-messina:Noto Sans Mono;--font-source-code-pro:Source Code Pro;--font-roboto:Roboto;}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Solicitation Line Items</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/planetbidsgravity/tokens.css">
+<link rel="stylesheet" href="ds/planetbidsgravity/components/bundle.css">
+<script src="ds/planetbidsgravity/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+/* Body font (11/16/2026): portaled Gravity Modals render under <body>, outside the page root, so they inherit the body font; without this they fell back to the browser serif. */
+body{font-family:Ubuntu,sans-serif;color:var(--Text-Primary)}
+[class*="gravity-modal-module__body"]{overflow-x:hidden}
+/* Gravity Modal in the canvas preview (11/16/2026): the Modal portals to <body> with position:fixed, which the canvas preview does not resolve to the artboard. Positioned against the body instead (the body is the artboard, 100vh), it renders the same in the preview and in Play. */
+body{position:relative;min-height:100vh}
+[class*="gravity-modal-module__overlay"]{position:absolute!important}
+[class*="gravity-modal-module__modal"]{position:absolute!important}
+body{margin:0;background:var(--Surface-L0)}
+a{color:var(--Text-Link)}a:hover{color:var(--Text-Link-Hover)}
+/* Responsive shell: Side Nav pushes content at Desktop+ (hide = width 0) and is a modal overlay below the composite header at Tablet/Phone. 300ms ease-in-out; immediate with reduced motion. */
+.shell-sidenav{flex:0 0 auto;display:flex;width:260px;overflow:hidden;transition:width 300ms ease-in-out}
+.shell-sidenav[data-mode="desk"][data-open="false"]{width:0;visibility:hidden;transition:width 300ms ease-in-out,visibility 0s linear 300ms}
+.shell-sidenav[data-mode="overlay"]{position:absolute;top:0;bottom:0;left:0;z-index:20;transform:translateX(-100%);visibility:hidden;box-shadow:0 0 6px 0 var(--Effects-Shadow),0 10px 16px 0 var(--Effects-Shadow);transition:transform 300ms ease-in-out,visibility 0s linear 300ms}
+.shell-sidenav[data-mode="overlay"][data-open="true"]{transform:none;visibility:visible;transition:transform 300ms ease-in-out,visibility 0s}
+.shell-scrim{display:none}
+.shell-scrim[data-mode="overlay"]{display:block;position:absolute;inset:0;z-index:15;background:var(--Overlay-30-Inverse);opacity:0;pointer-events:none;transition:opacity 300ms ease-in-out}
+.shell-scrim[data-mode="overlay"][data-open="true"]{opacity:1;pointer-events:auto}
+@media (prefers-reduced-motion: reduce){.shell-sidenav,.shell-scrim{transition:none!important}}
+
+/* ---- Line Items Table (Figma Line Items 2.0 › ES-505 › Line Items Table). Gravity Table compound; the page has no card: the table IS the page content.
+   Fixed table headers (rule, Kenyon 10/28/2026): the Gravity Table.Wrapper (overflow:auto; sticky header cells) is the ONLY scroll container, sized to the
+   space it has; it scrolls both ways (tables are the one element allowed to scroll horizontally). Main content itself does not scroll on this page. */
+.li-table-box{flex:1 1 auto;min-height:0;min-width:0;display:flex;flex-direction:column;overflow:hidden;background:transparent}
+/* Table pages (Kenyon 11/16/2026): only the table rows are filled; everything else (the space below the last row, the wrapper) shows the page background (Surface/L0, or Surface/Edit Mode in Edit Mode). */
+.li-table-box [data-testid="gravity-table-wrapper"]{background-color:transparent!important}
+.li-table-box tbody tr:not([aria-selected="true"]){background-color:var(--Background-Primary)}
+/* Panel list tables sit inside padded panel bodies, so they keep the bordered box. The page table is edge to edge: no border or radius (the Side Nav and Tool Bar already draw the edges). */
+.li-panel .li-table-box{border:1px solid var(--Border-Subtle);border-radius:var(--Border-Radius-S)}
+.li-table-box>[data-testid="gravity-table-wrapper"]{flex:1 1 auto;min-height:0}
+[data-testid="gravity-table-wrapper"] thead th{position:sticky!important;top:0!important;z-index:3;background-color:var(--Background-Subtlest)}
+/* Column widths are BORDER-BOX (Kenyon 11/20/2026): a header cell's width includes its padding, so a fixed column is exactly as wide as set (content-box added 24px). */
+[data-testid="gravity-table-wrapper"] thead th{box-sizing:border-box}
+[data-testid="gravity-table-wrapper"]:focus-visible{outline:2px solid var(--Border-Focus);outline-offset:2px}
+.li-table-box table{table-layout:fixed}
+/* Section rows (Row Group Header in Figma): composed from Table.Row + one Table.Cell spanning every column. Level 2 = sub-section (e.g. Main Bids / Alternates). */
+td:has(>.li-group-name),td:has(.li-group-name){background:var(--Background-Subtlest)}
+.li-group-name{margin:0;font-size:var(--Heading-XS-Semi-Bold-Size);line-height:var(--Heading-XS-Semi-Bold-Line-Height);font-weight:500;color:var(--Text-Primary)}
+.li-group-name[data-level="2"]{padding-left:var(--Space-XL);font-size:var(--Label-L-Semi-Bold-Size);line-height:var(--Label-L-Semi-Bold-Line-Height);color:var(--Text-Secondary)}
+.li-num{text-align:right;font-variant-numeric:tabular-nums}
+.li-vendor{color:var(--Text-Tertiary);font-style:italic}
+
+/* ---- Modal Panels (Columns, Formulas): STAND-IN for Gravity Panel (exists in Gravity/Storybook, not in this prototype's bundle; same stand-in as the
+   Distribution & Admin Vendor Search Panel). Panel Standards: modal, right edge, top of screen covering the Header, scrim, width 50% max 600px (90% below
+   1024px), Panel Header 72px (56px at Tablet/Phone), toolbar row, scrollable body, footer. 300ms ease-in-out slide; immediate with reduced motion. */
+.li-overlay{position:absolute;inset:0;z-index:40;overflow:hidden;visibility:hidden;pointer-events:none;transition:visibility 0s linear 300ms}
+.li-overlay[data-open="true"]{visibility:visible;pointer-events:auto;transition:visibility 0s}
+.li-scrim{position:absolute;inset:0;background:var(--Overlay-30-Inverse);opacity:0;transition:opacity 300ms ease-in-out}
+.li-overlay[data-open="true"] .li-scrim{opacity:1}
+/* Panel elevation per Figma Panel component (Kenyon 12/01/2026): body Surface/L2; header, footer and inner cards Surface/L3 */
+.li-panel{position:absolute;top:0;right:0;bottom:0;width:min(50%,600px);display:flex;flex-direction:column;background:var(--Surface-L2);box-shadow:0 0 6px 0 var(--Effects-Shadow),0 10px 16px 0 var(--Effects-Shadow);transform:translateX(100%);transition:transform 300ms ease-in-out;font-family:Ubuntu,sans-serif;color:var(--Text-Primary)}
+[data-tier="tablet"] .li-panel,[data-tier="phone"] .li-panel{width:90%}
+.li-overlay[data-open="true"] .li-panel{transform:none}
+@media (prefers-reduced-motion: reduce){.li-overlay,.li-scrim,.li-panel{transition:none!important}}
+.li-panel-head{background:var(--Surface-L3);flex:0 0 auto;height:72px;box-sizing:border-box;padding:0 var(--Space-M) 0 var(--Space-L);display:flex;align-items:center;gap:var(--Space-S);border-bottom:1px solid var(--Border-Subtle)}
+[data-tier="tablet"] .li-panel-head,[data-tier="phone"] .li-panel-head{height:56px}
+.li-panel-head h2{margin:0;font-size:var(--Heading-S-Semi-Bold-Size);line-height:var(--Heading-S-Semi-Bold-Line-Height);font-weight:500}
+.li-panel-head p{margin:0;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary)}
+.li-panel-tools{flex:0 0 auto;border-bottom:1px solid var(--Border-Subtle)}
+.li-panel-body{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;gap:var(--Space-XL);padding:var(--Space-L)}
+.li-panel-body[data-scroll="form"]{overflow-y:auto;overflow-x:hidden}
+.li-panel-body[data-scroll="table"]{overflow:hidden}
+.li-panel-foot{background:var(--Surface-L3);flex:0 0 auto;box-sizing:border-box;padding:var(--Space-M) var(--Space-L);display:flex;align-items:center;gap:var(--Space-S);border-top:1px solid var(--Border-Subtle)}
+.li-cell{box-sizing:border-box;height:48px;display:flex;align-items:center}
+.li-cell[data-divider="left"]{border-left:1px solid var(--Border-Subtle)}
+.li-cell[data-divider="right"]{border-right:1px solid var(--Border-Subtle)}
+.li-text-cell{padding:0 var(--Space-L);white-space:nowrap;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary)}
+.li-actions{display:flex;align-items:center;justify-content:flex-end;gap:var(--Space-XS)}
+.li-section-h{margin:0;font-size:var(--Label-L-Semi-Bold-Size);line-height:var(--Label-L-Semi-Bold-Line-Height);font-weight:500;color:var(--Text-Primary)}
+.li-help{margin:0;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary)}
+.li-chips{display:flex;flex-wrap:wrap;gap:var(--Space-S)}
+/* Menus above panels (Kenyon 12/01/2026): Gravity Select / Dropdown / DatePicker menus portal to <body> with no z-index, so they opened BEHIND the modal Panel overlay (z-index 40) and looked broken. Lift every popper above the panels. */
+[data-radix-popper-content-wrapper]{z-index:100!important;position:absolute!important}
+</style>
+</helmet>
+<div ref="{{rootRef}}" data-mode="{{modeAttr}}" data-tier="{{tier}}" style="position: relative; height: 100vh; overflow: hidden; display: flex; flex-direction: column; font-family: Ubuntu, sans-serif; color: var(--Text-Primary); background: {{surface}}">
+<!-- Everything behind an open Panel is inert (modal surface covers the whole viewport, Header included; Gravity Modal Surfaces rule). -->
+<div inert="{{pageInert}}" style="display: contents">
+<dc-import name="ShellHeader" tier="{{tier}}" screen-name="Solicitations" hint-size="100%,65px"></dc-import>
+<dc-import name="ShellTitleBar" editing="{{editing}}" tier="{{tier}}" section="Line Items" show-import="{{yes}}" import-label="Import Line Items" on-import="{{importLines}}" hint-size="100%,72px"></dc-import>
+<!-- Tool Bar: the Figma Action Bar is translated into Tool Bar page tools (edit-only: hidden in Read Only). Export is NOT repeated here: the Title Bar's Export (Solicitation) is the one Export (Kenyon 11/04/2026). -->
+<dc-import name="ShellToolBar" tier="{{tier}}" nav-open="{{navOpen}}" editing="{{editing}}" tools="{{toolbarTools}}" on-toggle-nav="{{toggleNav}}" on-edit="{{startEdit}}" on-cancel="{{cancelEdit}}" on-save="{{saveEdit}}" hint-size="100%,48px"></dc-import>
+<div style="position: relative; flex: 1 1 auto; min-height: 0; display: flex; flex-wrap: nowrap; align-items: stretch; overflow: hidden">
+<!-- Side Nav: in-flow at Desktop+, modal overlay (with scrim) at Tablet/Phone. Closes on toggle, Esc, scrim, or selecting an item. -->
+<div class="shell-sidenav" data-mode="{{navMode}}" data-open="{{navOpenAttr}}" onKeyDown="{{overlayKey}}">
+<dc-import name="ShellSideNav" active="line-items" on-select="{{closeNav}}" hint-size="260px,760px"></dc-import>
+</div>
+<div class="shell-scrim" data-mode="{{navMode}}" data-open="{{navOpenAttr}}" onClick="{{scrimClose}}" aria-hidden="true"></div>
+<!-- Main content = Line Items Table only. Main does not scroll; the table wrapper does (fixed headers rule). -->
+<main inert="{{mainInert}}" id="tabpanel-line-items" role="tabpanel" aria-labelledby="sidebar-tab-line-items" style="flex: 1 1 auto; min-width: 0; min-height: 0; overflow: hidden; box-sizing: border-box; padding: {{mainPad}}; display: flex; flex-direction: column">
+<div class="li-table-box">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Wrapper" tabindex="0" role="region" aria-label="Line items table, scrollable">
+<x-import component-from-global-scope="PlanetbidsGravity.Table" aria-label="Line items" dc-props="{{tableProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Header">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Row">
+<!-- Row selection (edit-only function: hidden in Read Only). Select all toggles every line item. -->
+<sc-if value="{{editing}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Head" dc-props="{{hw.sel}}"><x-import component-from-global-scope="PlanetbidsGravity.Checkbox" aria-label="Select all line items" checked="{{allSelected}}" on-change="{{toggleAll}}"></x-import></x-import>
+</sc-if>
+<sc-for list="{{tableCols}}" as="c" hint-placeholder-count="7">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Head" align="{{c.headAlign}}" dc-props="{{c.headProps}}">{{c.name}}</x-import>
+</sc-for>
+</x-import>
+</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Body">
+<sc-for list="{{tableRows}}" as="r" hint-placeholder-count="12">
+<sc-if value="{{r.isGroup}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Row">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell" col-span="{{colCount}}"><p class="li-group-name" data-level="{{r.level}}" role="heading" aria-level="{{r.ariaLevel}}">{{r.name}}</p></x-import>
+</x-import>
+</sc-if>
+<sc-if value="{{r.isItem}}" hint-placeholder-val="{{true}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Row" selected="{{r.selected}}">
+<sc-if value="{{editing}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><x-import component-from-global-scope="PlanetbidsGravity.Checkbox" aria-label="{{r.selectLabel}}" checked="{{r.selected}}" on-change="{{r.toggle}}"></x-import></x-import>
+</sc-if>
+<sc-for list="{{r.cells}}" as="cell" hint-placeholder-count="7">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell" align="{{cell.align}}">
+<sc-if value="{{cell.isYesNo}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Checkbox" aria-label="{{cell.aria}}" checked="{{cell.checked}}" disabled="{{readOnly}}" on-change="{{cell.toggle}}"></x-import></sc-if>
+<sc-if value="{{cell.isVendor}}" hint-placeholder-val="{{false}}"><span class="li-vendor">Editable by vendor</span></sc-if>
+<sc-if value="{{cell.isText}}" hint-placeholder-val="{{true}}"><span class="{{cell.cls}}">{{cell.text}}</span></sc-if>
+</x-import>
+</sc-for>
+</x-import>
+</sc-if>
+</sc-for>
+<sc-if value="{{noRows}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.EmptyState" col-span="{{colCount}}">No line items yet. Choose Edit, then Add Row or Add Section.</x-import>
+</sc-if>
+</x-import>
+</x-import>
+</x-import>
+</div>
+</main>
+</div>
+</div>
+
+<!-- ===================== COLUMNS / FORMULAS PANEL (stand-in for Gravity Panel; modal) =====================
+     One panel element, two contents (Columns, Formulas), each with a list view and an edit view (Figma ES-507 / ES-508).
+     Apply = apply to the draft (the table updates live); nothing is saved until Save on the page. Cancel on the page discards all of it (Kenyon 11/04/2026). -->
+<div class="li-overlay" data-open="{{panelOpenAttr}}">
+<div class="li-scrim" aria-hidden="true" onClick="{{panelScrim}}"></div>
+<div class="li-panel" id="li-panel" role="dialog" aria-modal="true" aria-labelledby="li-panel-title" aria-describedby="li-panel-sub" onKeyDown="{{panelKey}}" inert="{{panelInert}}">
+<div class="li-panel-head">
+<div style="flex: 1 1 auto; min-width: 0">
+<h2 id="li-panel-title">{{pTitle}}</h2>
+<p id="li-panel-sub">{{pSub}}</p>
+</div>
+<x-import component-from-global-scope="PlanetbidsGravity.ButtonIcon" id="li-panel-close" icon="x" variant="tertiary-mono" size="md" aria-label="{{pCloseLabel}}" title="{{pCloseLabel}}" on-click="{{panelClose}}"></x-import>
+</div>
+
+<!-- Panel tool bar (Figma: Tool Bar, Use Case = Detail Panel). List view: count text + Add. Edit view: Back (left), Cancel + Apply (right). -->
+<div class="li-panel-tools">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar" aria-label="{{pToolsLabel}}" role="group">
+<sc-if value="{{pIsList}}" hint-placeholder-val="{{true}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item"><div class="li-cell li-text-cell">{{pCountText}}</div></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Filler"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item"><div class="li-cell" data-divider="left" id="li-add-btn"><x-import component-from-global-scope="PlanetbidsGravity.ToolbarButton" variant="tertiary" size="lg" on-click="{{pAdd}}">{{pAddLabel}} <x-import component-from-global-scope="PlanetbidsGravity.Icon" name="plus" size="md" aria-hidden="true"></x-import></x-import></div></x-import>
+</sc-if>
+<sc-if value="{{pIsEdit}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item"><div class="li-cell" data-divider="right"><x-import component-from-global-scope="PlanetbidsGravity.ToolbarButton" variant="tertiary" size="lg" on-click="{{pBack}}"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="arrow-left" size="md" aria-hidden="true"></x-import> {{pBackLabel}}</x-import></div></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Filler"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item"><div class="li-cell" data-divider="left"><x-import component-from-global-scope="PlanetbidsGravity.ToolbarButton" variant="tertiary" size="lg" on-click="{{pBack}}">Cancel <x-import component-from-global-scope="PlanetbidsGravity.Icon" name="rotate-ccw" size="md" aria-hidden="true"></x-import></x-import></div></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item"><x-import component-from-global-scope="PlanetbidsGravity.ToolbarButton" variant="primary" size="lg" disabled="{{pApplyDisabled}}" on-click="{{pApply}}">Apply <x-import component-from-global-scope="PlanetbidsGravity.Icon" name="check" size="md" aria-hidden="true"></x-import></x-import></x-import>
+</sc-if>
+</x-import>
+</div>
+
+<!-- LIST VIEW: Name + Actions table (fixed header; the table wrapper is the scroll container). Columns also carry Move up / Move down: the non-drag reorder (WCAG 2.2 SC 2.5.7). -->
+<sc-if value="{{pIsList}}" hint-placeholder-val="{{true}}">
+<div class="li-panel-body" data-scroll="table">
+<div class="li-table-box">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Wrapper" tabindex="0" role="region" aria-label="{{pTableLabelScroll}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table" aria-label="{{pTableLabel}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Header">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Row">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Head">Name</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Head" align="right" dc-props="{{pActionsProps}}">Actions</x-import>
+</x-import>
+</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Body">
+<sc-for list="{{pItems}}" as="it" hint-placeholder-count="7">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Row">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell">{{it.name}}</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell" align="right">
+<div class="li-actions" data-item="{{it.key}}">
+<sc-if value="{{it.canMove}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.ButtonIcon" icon="chevron-up" variant="tertiary-mono" size="sm" aria-label="{{it.upLabel}}" title="{{it.upLabel}}" disabled="{{it.isFirst}}" on-click="{{it.up}}"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.ButtonIcon" icon="chevron-down" variant="tertiary-mono" size="sm" aria-label="{{it.downLabel}}" title="{{it.downLabel}}" disabled="{{it.isLast}}" on-click="{{it.down}}"></x-import>
+</sc-if>
+<x-import component-from-global-scope="PlanetbidsGravity.ButtonIcon" icon="edit" variant="tertiary-mono" size="sm" aria-label="{{it.editLabel}}" title="{{it.editLabel}}" on-click="{{it.edit}}"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.ButtonIcon" icon="trash-2" variant="tertiary-mono" size="sm" aria-label="{{it.deleteLabel}}" title="{{it.deleteLabel}}" on-click="{{it.remove}}"></x-import>
+</div>
+</x-import>
+</x-import>
+</sc-for>
+<sc-if value="{{pEmpty}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.EmptyState" col-span="{{two}}">{{pEmptyText}}</x-import>
+</sc-if>
+</x-import>
+</x-import>
+</x-import>
+</div>
+</div>
+</sc-if>
+
+<!-- EDIT VIEW: Columns (ES-507) -->
+<sc-if value="{{pIsColumnEdit}}" hint-placeholder-val="{{false}}">
+<div class="li-panel-body" data-scroll="form">
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Name" required="{{yes}}" value="{{cf.name}}" on-change="{{cf.setName}}" autocomplete="off"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Select" label="Type" options="{{typeOptions}}" option-label-key="label" option-value-key="value" value="{{cf.type}}" on-change="{{cf.setType}}" use-portal="{{yes}}"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Select" label="Formula" options="{{formulaOptions}}" option-label-key="label" option-value-key="value" value="{{cf.formula}}" on-change="{{cf.setFormula}}" use-portal="{{yes}}"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Checkbox" label="Editable by vendor" checked="{{cf.vendor}}" on-change="{{cf.setVendor}}"></x-import>
+</div>
+</sc-if>
+
+<!-- EDIT VIEW: Formulas (ES-508). Single column at the 600px Panel width (Figma's two 364px columns stack). -->
+<sc-if value="{{pIsFormulaEdit}}" hint-placeholder-val="{{false}}">
+<div class="li-panel-body" data-scroll="form">
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Name" required="{{yes}}" value="{{ff.name}}" on-change="{{ff.setName}}" autocomplete="off"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Field" required="{{yes}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Field.Label">Expression</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Field.Textarea" id="li-expr" value="{{ff.expr}}" on-change="{{ff.setExpr}}" rows="{{three}}"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Field.HelpText"></x-import>
+</x-import>
+<section aria-labelledby="li-ops-h" style="display: flex; flex-direction: column; gap: var(--Space-S)">
+<h3 id="li-ops-h" class="li-section-h">Formula Operators and Columns</h3>
+<p class="li-help">Build your formula by adding operators and columns, or type in the expression.</p>
+<div class="li-chips" role="group" aria-label="Operators">
+<sc-for list="{{opChips}}" as="o" hint-placeholder-count="5"><x-import component-from-global-scope="PlanetbidsGravity.ButtonChip" size="xs" aria-label="{{o.aria}}" on-click="{{o.add}}">{{o.label}}</x-import></sc-for>
+</div>
+<div class="li-chips" role="group" aria-label="Columns">
+<sc-for list="{{colChips}}" as="o" hint-placeholder-count="7"><x-import component-from-global-scope="PlanetbidsGravity.ButtonChip" size="xs" aria-label="{{o.aria}}" on-click="{{o.add}}">{{o.label}}</x-import></sc-for>
+</div>
+</section>
+<section aria-labelledby="li-quick-h" style="display: flex; flex-direction: column; gap: var(--Space-S)">
+<h3 id="li-quick-h" class="li-section-h">Quick Formulas</h3>
+<p class="li-help">Start from a common or saved formula and build on it.</p>
+<div class="li-chips" role="group" aria-label="Quick formulas">
+<sc-for list="{{quickChips}}" as="o" hint-placeholder-count="4"><x-import component-from-global-scope="PlanetbidsGravity.ButtonChip" size="xs" aria-label="{{o.aria}}" on-click="{{o.add}}">{{o.label}}</x-import></sc-for>
+</div>
+</section>
+</div>
+</sc-if>
+
+<!-- Panel Footer (edit views, existing item only): Delete is the destructive action, leftmost (Footer Button Placement). Apply / Cancel live in the panel tool bar, as designed. -->
+<sc-if value="{{pShowFooter}}" hint-placeholder-val="{{false}}">
+<div class="li-panel-foot">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="negative-outline" size="md" on-click="{{pDelete}}">{{pDeleteLabel}} <x-import component-from-global-scope="PlanetbidsGravity.Icon" name="trash-2" size="sm" aria-hidden="true"></x-import></x-import>
+</div>
+</sc-if>
+</div>
+</div>
+
+<!-- Dirty Navigation Modal (Gravity Modal): leaving an edit view (X, Esc, scrim, Back, Cancel) with changes not yet applied. Stacks above the Panel. -->
+<sc-if value="{{dirtyOpen}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Modal" is-open="{{yes}}" on-close="{{dirtyStay}}" display-close-icon="{{yes}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Header" title="Unsaved Changes" subtitle="{{pTitle}}"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Body"><p style="margin: 0; font-size: var(--Text-L-Regular-Size); line-height: var(--Text-L-Regular-Line-Height); color: var(--Text-Primary)">{{dirtyText}}</p></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Footer">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="negative-outline" size="md" on-click="{{dirtyDiscard}}">Discard Changes</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="primary" size="md" on-click="{{dirtyStay}}">Keep Editing</x-import>
+</x-import>
+</x-import>
+</sc-if>
+
+<div aria-live="polite" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">{{liveMsg}}</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;navOverlayInitial&quot;:{&quot;editor&quot;:null},&quot;startEditing&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;States&quot;},&quot;sampleSelection&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;States&quot;},&quot;panel&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;&quot;,&quot;options&quot;:[&quot;&quot;,&quot;columns&quot;,&quot;columnEdit&quot;,&quot;formulas&quot;,&quot;formulaEdit&quot;],&quot;section&quot;:&quot;States&quot;},&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:960}}">
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    const p = props || {};
+    const d = this._sample();
+    let sel = {};
+    if (p.sampleSelection) ['r3', 'r4', 'r5'].forEach((k) => { sel[k] = true; });
+    let panel = null, view = 'list', cf = null, ff = null;
+    if (p.panel === 'columns' || p.panel === 'columnEdit') { panel = 'columns'; }
+    if (p.panel === 'formulas' || p.panel === 'formulaEdit') { panel = 'formulas'; }
+    if (p.panel === 'columnEdit') { view = 'edit'; cf = this._colForm(d.columns[0]); }
+    if (p.panel === 'formulaEdit') { view = 'edit'; ff = this._fxForm(d.formulas[0]); }
+    this.state = {
+      navOpen: this._navPrefRead() !== 'hidden', navOverlay: !!p.navOverlayInitial, w: 1440, liveMsg: '',
+      editing: !!(p.startEditing || p.sampleSelection || panel), d, sel,
+      panel, view, cf, ff, dirtyOpen: false, nextId: 100
+    };
+    this._snapshot = d;
+  }
+  // Sample data from the Figma Line Items Table (Line Items 2.0 › ES-505). Neutral placeholders; no real agency data.
+  // Item codes, UOM and the Yes/No values are not in the design: UOM shows a placeholder, Yes/No defaults are sample values.
+  _sample() {
+    const item = (id, desc, qty) => ({ id, desc, noBid: false, totals: true, uom: '[UOM]', qty });
+    return {
+      // Authored columns (Columns panel lists these 7; "Showing 7 columns"). type: placeholder data types except Text (only "Text" is in the design).
+      columns: [
+        { key: 'desc', name: 'Description', type: 'text', formula: 'none', vendor: false, width: 420 },
+        { key: 'noBid', name: 'Allow No Bid?', type: 'yesno', formula: 'none', vendor: false, width: 150 },
+        { key: 'totals', name: 'Include for Totals?', type: 'yesno', formula: 'none', vendor: false, width: 180 },
+        { key: 'uom', name: 'UOM', type: 'text', formula: 'none', vendor: false, width: 120 },
+        { key: 'qty', name: 'Quantity', type: 'number', formula: 'none', vendor: false, width: 120 },
+        { key: 'unit', name: 'Unit Cost', type: 'currency', formula: 'none', vendor: true, width: 180 },
+        { key: 'ext', name: 'Extended Total', type: 'currency', formula: 'f1', vendor: false, width: 180 }
+      ],
+      formulas: [
+        { key: 'f1', name: 'Extended Total', expr: 'Unit Cost * Quantity' },
+        { key: 'f2', name: 'Contingency/Markup', expr: '[Expression]' },
+        { key: 'f3', name: 'Grand Total/Section Subtotal', expr: '[Expression]' },
+        { key: 'f4', name: 'Total with Contingency', expr: '[Expression]' },
+        { key: 'f5', name: 'Custom Formula 1', expr: '[Expression]' },
+        { key: 'f6', name: 'Custom Formula 2', expr: '[Expression]' },
+        { key: 'f7', name: 'Custom Formula 3', expr: '[Expression]' }
+      ],
+      // Sections (Row Group Header). Level-2 sub-sections nest one level (Library Workstations › Main Bids / Alternates). Ungrouped rows sit last.
+      sections: [
+        { id: 's1', name: 'Classroom AV Equipment', rows: [item('r1', 'Projector, 4000 lumen, laser', 40), item('r2', 'Motorized projection screen, 120"', 40), item('r3', 'HDMI distribution system, 4-port', 40), item('r4', 'Wall control panel', 40), item('r5', 'Installation labor, per room', 40)] },
+        { id: 's2', name: 'Library Workstations', rows: [], subs: [
+          { id: 's2a', name: 'Main Bids', rows: [item('r6', 'Workstation, standard config', 60), item('r7', 'Monitor, 24", standard', 60)] },
+          { id: 's2b', name: 'Alternates', rows: [item('r8', 'Workstation, premium config', 60), item('r9', 'Monitor, 27", premium', 60)] }
+        ] },
+        { id: 's0', name: '', rows: [item('r10', 'Network rack, 42U', 8), item('r11', 'UPS battery backup, 1500VA', 25), item('r12', 'Cable management kit', 50)] }
+      ]
+    };
+  }
+  _colForm(c) { return c ? { key: c.key, name: c.name, type: c.type, formula: c.formula, vendor: !!c.vendor, orig: JSON.stringify([c.name, c.type, c.formula, !!c.vendor]) } : { key: null, name: '', type: 'text', formula: 'none', vendor: false, orig: JSON.stringify(['', 'text', 'none', false]) }; }
+  _fxForm(f) { return f ? { key: f.key, name: f.name, expr: f.expr, orig: JSON.stringify([f.name, f.expr]) } : { key: null, name: '', expr: '', orig: JSON.stringify(['', '']) }; }
+  _dirty() {
+    const s = this.state;
+    if (s.view !== 'edit') return false;
+    if (s.panel === 'columns' && s.cf) return JSON.stringify([s.cf.name, s.cf.type, s.cf.formula, !!s.cf.vendor]) !== s.cf.orig;
+    if (s.panel === 'formulas' && s.ff) return JSON.stringify([s.ff.name, s.ff.expr]) !== s.ff.orig;
+    return false;
+  }
+  _setD(patch, msg) { this.setState({ d: { ...this.state.d, ...patch }, ...(msg ? { liveMsg: msg } : {}) }); }
+  _allRows(d) { const out = []; (d || this.state.d).sections.forEach((s) => { s.rows.forEach((r) => out.push(r)); (s.subs || []).forEach((x) => x.rows.forEach((r) => out.push(r))); }); return out; }
+  _mapRows(fn) {
+    const d = this.state.d;
+    return d.sections.map((s) => ({ ...s, rows: fn(s.rows), subs: s.subs ? s.subs.map((x) => ({ ...x, rows: fn(x.rows) })) : undefined }));
+  }
+  _focus(sel, delay) { setTimeout(() => { const el = this._q(sel); if (el) el.focus({ preventScroll: true }); }, delay || 0); }
+  _reduce() { return typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; }
+
+  // ---- Panels ----
+  _openPanel(kind) {
+    this._panelOpener = kind;
+    const name = kind === 'columns' ? 'Columns' : 'Formulas';
+    this.setState({ panel: kind, view: 'list', cf: null, ff: null, dirtyOpen: false, liveMsg: name + ' panel opened' });
+    this._focus('#li-panel-close button, #li-panel-close', this._reduce() ? 0 : 300);
+  }
+  _closePanel(force) {
+    if (!force && this._dirty()) { this._pendingAfterDiscard = 'close'; this.setState({ dirtyOpen: true, liveMsg: 'Unsaved changes. Choose Discard Changes or Keep Editing.' }); return; }
+    const name = this.state.panel === 'columns' ? 'Columns' : 'Formulas';
+    const opener = this._panelOpener;
+    this.setState({ panel: null, view: 'list', cf: null, ff: null, dirtyOpen: false, liveMsg: name + ' panel closed' });
+    this._focus('[data-tool="' + (opener === 'columns' ? 'cols' : 'fx') + '"] button', 0);
+  }
+  _backToList(force) {
+    if (!force && this._dirty()) { this._pendingAfterDiscard = 'back'; this.setState({ dirtyOpen: true, liveMsg: 'Unsaved changes. Choose Discard Changes or Keep Editing.' }); return; }
+    this.setState({ view: 'list', cf: null, ff: null, dirtyOpen: false, liveMsg: (this.state.panel === 'columns' ? 'Columns' : 'Formulas') + ' list' });
+    this._focus('#li-add-btn button', 0);
+  }
+  _editItem(item) {
+    if (this.state.panel === 'columns') this.setState({ view: 'edit', cf: this._colForm(item), liveMsg: item ? 'Editing column ' + item.name : 'New column' });
+    else this.setState({ view: 'edit', ff: this._fxForm(item), liveMsg: item ? 'Editing formula ' + item.name : 'New formula' });
+    this._focus('#li-panel input', 0);
+  }
+  _apply() {
+    const s = this.state;
+    if (s.panel === 'columns') {
+      const f = s.cf; if (!f.name.trim()) return;
+      let cols = s.d.columns.slice();
+      if (f.key) cols = cols.map((c) => (c.key === f.key ? { ...c, name: f.name.trim(), type: f.type, formula: f.formula, vendor: f.vendor } : c));
+      else { const key = 'c' + s.nextId; cols.push({ key, name: f.name.trim(), type: f.type, formula: f.formula, vendor: f.vendor, width: 160 }); this.setState({ nextId: s.nextId + 1 }); }
+      this.setState({ d: { ...s.d, columns: cols }, view: 'list', cf: null, liveMsg: 'Column ' + f.name.trim() + ' applied. Saved when you choose Save.' });
+    } else {
+      const f = s.ff; if (!f.name.trim() || !f.expr.trim()) return;
+      let fx = s.d.formulas.slice();
+      if (f.key) fx = fx.map((x) => (x.key === f.key ? { ...x, name: f.name.trim(), expr: f.expr.trim() } : x));
+      else { fx.push({ key: 'f' + s.nextId, name: f.name.trim(), expr: f.expr.trim() }); this.setState({ nextId: s.nextId + 1 }); }
+      this.setState({ d: { ...s.d, formulas: fx }, view: 'list', ff: null, liveMsg: 'Formula ' + f.name.trim() + ' applied. Saved when you choose Save.' });
+    }
+    this._focus('#li-add-btn button', 0);
+  }
+  _remove(key) {
+    const s = this.state;
+    if (s.panel === 'columns') {
+      const c = s.d.columns.find((x) => x.key === key);
+      this.setState({ d: { ...s.d, columns: s.d.columns.filter((x) => x.key !== key) }, view: 'list', cf: null, liveMsg: 'Column ' + (c ? c.name : '') + ' deleted from the draft' });
+    } else {
+      const f = s.d.formulas.find((x) => x.key === key);
+      this.setState({ d: { ...s.d, formulas: s.d.formulas.filter((x) => x.key !== key) }, view: 'list', ff: null, liveMsg: 'Formula ' + (f ? f.name : '') + ' deleted from the draft' });
+    }
+    this._focus('#li-add-btn button', 0);
+  }
+  _move(key, dir) {
+    const cols = this.state.d.columns.slice(); const i = cols.findIndex((c) => c.key === key); const j = i + dir;
+    if (i < 0 || j < 0 || j >= cols.length) return;
+    const [c] = cols.splice(i, 1); cols.splice(j, 0, c);
+    this._setD({ columns: cols }, c.name + ' moved to position ' + (j + 1) + ' of ' + cols.length);
+    this._focus('[data-item="' + key + '"] [aria-label^="Move ' + (dir < 0 ? 'up' : 'down') + '"] button, [data-item="' + key + '"] button[aria-label^="Move ' + (dir < 0 ? 'up' : 'down') + '"]', 0);
+  }
+  _panelKey(e) {
+    if (this.state.dirtyOpen) return;
+    if (e.key === 'Escape') { e.preventDefault(); this._closePanel(false); return; }
+    if (e.key === 'Tab') {
+      // Modal Panel: focus is trapped inside it.
+      const f = Array.from(e.currentTarget.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), textarea:not([disabled]), [tabindex="0"]')).filter((el) => el.offsetParent !== null);
+      if (!f.length) { e.preventDefault(); return; }
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  }
+
+  // ---- Responsive shell (Header, Title Bar, Tool Bar, Side Nav). Identical block on every Solicitation detail page. ----
+  // Tiers: Widescreen >=1440, Desktop 1024-1439, Tablet 768-1023, Phone <768 (Gravity Responsive Standards).
+  componentDidMount() {
+    this._navSync();
+    if (this._root && typeof ResizeObserver !== 'undefined') {
+      this._ro = new ResizeObserver((entries) => {
+        const w = Math.round(entries[0].contentRect.width);
+        if (!w) return;
+        if (!this._measured) { this._measured = true; this.setState({ w }); return; }
+        const prevDesk = this._deskTier(this._tierOf(this.state.w));
+        const nowDesk = this._deskTier(this._tierOf(w));
+        // Crossing Desktop -> Tablet hides the Side Nav; Tablet -> Desktop applies the remembered Desktop choice (navOpen).
+        if (prevDesk !== nowDesk) this.setState({ w, navOverlay: false });
+        else if (w !== this.state.w) this.setState({ w });
+      });
+      this._ro.observe(this._root);
+    }
+  }
+    // Side Nav show/hide (Desktop) persists across every Solicitation Details page for the whole session (Kenyon 11/16/2026).
+  // Stored in sessionStorage and in window.name (survives same-tab page loads even where sessionStorage is blocked), and broadcast so
+  // pages already open in other frames (canvas artboards) follow the change. Tablet/Phone overlay state is not persisted (hidden by default).
+  _navPrefRead() { try { const v = sessionStorage.getItem('pb-sol-sidenav'); if (v) return v; } catch (e) {} try { const m = /pbSolNav=(shown|hidden)/.exec(window.name || ''); if (m) return m[1]; } catch (e) {} return null; }
+  _navPrefWrite(v) { try { sessionStorage.setItem('pb-sol-sidenav', v); } catch (e) {} try { window.name = (window.name || '').replace(/pbSolNav=(shown|hidden);?/g, '') + 'pbSolNav=' + v + ';'; } catch (e) {} try { if (this._navBc) this._navBc.postMessage(v); } catch (e) {} }
+  _navSync() {
+    const v = this._navPrefRead(); if (v && (v !== 'hidden') !== this.state.navOpen) this.setState({ navOpen: v !== 'hidden' });
+    if (!this._navBc && typeof BroadcastChannel !== 'undefined') { try { this._navBc = new BroadcastChannel('pb-sol-sidenav'); this._navBc.onmessage = (ev) => { if (ev && (ev.data === 'shown' || ev.data === 'hidden')) this.setState({ navOpen: ev.data === 'shown' }); }; } catch (e) {} }
+    if (!this._navFocus) { this._navFocus = () => { const x = this._navPrefRead(); if (x && (x === 'shown') !== this.state.navOpen) this.setState({ navOpen: x === 'shown' }); }; try { window.addEventListener('focus', this._navFocus); window.addEventListener('pageshow', this._navFocus); } catch (e) {} }
+  }
+  componentWillUnmount() { if (this._navBc) { try { this._navBc.close(); } catch (e) {} } if (this._navFocus) { try { window.removeEventListener('focus', this._navFocus); window.removeEventListener('pageshow', this._navFocus); } catch (e) {} } if (this._ro) this._ro.disconnect(); }
+  _tierOf(w) { return w >= 1440 ? 'widescreen' : w >= 1024 ? 'desktop' : w >= 768 ? 'tablet' : 'phone'; }
+  _deskTier(t) { return t === 'widescreen' || t === 'desktop'; }
+  _q(sel) { return this._root ? this._root.querySelector(sel) : null; }
+  _toggleNav() {
+    if (this._deskTier(this._tierOf(this.state.w))) {
+      // Desktop show/hide is remembered for the session.
+      const open = !this.state.navOpen;
+      this._navPrefWrite(open ? 'shown' : 'hidden');
+      this.setState({ navOpen: open, liveMsg: open ? 'Side navigation shown' : 'Side navigation hidden' });
+    } else if (this.state.navOverlay) {
+      this._closeOverlay(true);
+    } else {
+      this.setState({ navOverlay: true, liveMsg: 'Side navigation opened' });
+      setTimeout(() => { const el = this._q('#solicitation-side-nav a[aria-selected="true"]') || this._q('#solicitation-side-nav a'); if (el) el.focus(); }, 0);
+    }
+  }
+  _closeOverlay(returnFocus) {
+    if (!this.state.navOverlay) return;
+    this.setState({ navOverlay: false, liveMsg: 'Side navigation closed' });
+    if (returnFocus) setTimeout(() => { const t = this._q('[aria-controls="solicitation-side-nav"]'); if (t) t.focus(); }, 0);
+  }
+  _overlayKey(e) {
+    if (this._deskTier(this._tierOf(this.state.w)) || !this.state.navOverlay) return;
+    if (e.key === 'Escape') { e.preventDefault(); this._closeOverlay(true); return; }
+    if (e.key === 'Tab') {
+      // Modal overlay: keep focus inside the Side Nav while it is open.
+      const f = Array.from(e.currentTarget.querySelectorAll('a[href]:not([tabindex="-1"]), button:not([disabled]), [tabindex="0"]'));
+      if (!f.length) { e.preventDefault(); return; }
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  }
+  shellVals() {
+    const tier = this._tierOf(this.state.w || 1440);
+    const desk = this._deskTier(tier);
+    const open = desk ? this.state.navOpen : !!this.state.navOverlay;
+    if (!this._rootRef) this._rootRef = (el) => { this._root = el; };
+    return {
+      tier, rootRef: this._rootRef,
+      navOpen: open, navMode: desk ? 'desk' : 'overlay', navOpenAttr: open ? 'true' : 'false',
+      mainInert: !desk && open ? '' : undefined,
+      mainPad: tier === 'phone' ? 'var(--Space-L)' : 'var(--Space-XL)',
+      toggleNav: () => this._toggleNav(),
+      closeNav: () => this._closeOverlay(false),
+      scrimClose: () => this._closeOverlay(true),
+      overlayKey: (e) => this._overlayKey(e)
+    };
+  }
+
+  renderVals() {
+    const s = this.state;
+    const { editing, d, sel } = s;
+    const val = (e) => (e && e.target ? e.target.value : (e && typeof e === 'object' && 'value' in e ? e.value : e));
+    const onOff = (c) => (c && typeof c === 'object' && 'target' in c ? !!c.target.checked : !!c);
+    const money = '$0.00';
+
+    // ---- Table ----
+    const cols = d.columns;
+    // Column sizing rule (Kenyon 11/16/2026): Description is the variable column (no set width; fills the remaining width, min 420px via the table min-width); every other column is fixed and never stretches.
+    const tableCols = cols.map((c) => ({ ...c, width: c.key === 'desc' ? 'auto' : (c.width || 160) + 'px', headProps: c.key === 'desc' ? {} : { style: { width: (c.width || 160) + 'px' } }, headAlign: c.type === 'number' || c.type === 'currency' ? 'right' : c.type === 'yesno' ? 'center' : undefined }));
+    const tableMin = cols.reduce((n, c) => n + (c.width || 160), editing ? 56 : 0);
+    const cellsFor = (r) => cols.map((c) => {
+      const align = c.type === 'number' || c.type === 'currency' ? 'right' : c.type === 'yesno' ? 'center' : undefined;
+      if (c.type === 'yesno') {
+        const v = c.key in r ? !!r[c.key] : false;
+        return { isYesNo: true, isVendor: false, isText: false, align, checked: v, aria: c.name + ': ' + r.desc,
+          toggle: (x) => this._setD({ sections: this._mapRows((rows) => rows.map((y) => (y.id === r.id ? { ...y, [c.key]: onOff(x) } : y))) }) };
+      }
+      if (c.vendor) return { isYesNo: false, isVendor: true, isText: false, align };
+      let text = r[c.key];
+      if (c.type === 'currency') text = money;
+      if (c.key === 'qty') text = String(r.qty);
+      if (text === undefined || text === null || text === '') text = '';
+      return { isYesNo: false, isVendor: false, isText: true, align, text, cls: align === 'right' ? 'li-num' : '' };
+    });
+    const rowOf = (r) => ({ isGroup: false, isItem: true, id: r.id, selected: !!sel[r.id], selectLabel: 'Select ' + r.desc, cells: cellsFor(r),
+      toggle: (x) => { const next = { ...this.state.sel, [r.id]: onOff(x) }; if (!next[r.id]) delete next[r.id]; this.setState({ sel: next }); } });
+    const tableRows = [];
+    d.sections.forEach((sec) => {
+      if (sec.name) tableRows.push({ isGroup: true, isItem: false, level: '1', ariaLevel: '3', name: sec.name });
+      sec.rows.forEach((r) => tableRows.push(rowOf(r)));
+      (sec.subs || []).forEach((x) => { tableRows.push({ isGroup: true, isItem: false, level: '2', ariaLevel: '4', name: x.name }); x.rows.forEach((r) => tableRows.push(rowOf(r))); });
+    });
+    const all = this._allRows();
+    const selCount = all.filter((r) => sel[r.id]).length;
+
+    // ---- Tool Bar page tools (Figma Action Bar). Edit-only functions: none of these exist in Read Only (registry rule; Kenyon 11/04/2026). ----
+    const t = (key, label, icon, keep, onClick, extra) => ({ key, type: 'button', label, icon, keep, onClick, ...(extra || {}) });
+    // Edit Columns, Edit Formulas, Add Section and Add Row are text-only (no icon), Kenyon 11/04/2026.
+    const toolbarTools = !editing ? [] : [
+      t('cols', 'Edit Columns', null, 4.5, () => this._openPanel('columns'), { haspopup: 'dialog', controls: 'li-panel', expanded: s.panel === 'columns' }),
+      t('fx', 'Edit Formulas', null, 4, () => this._openPanel('formulas'), { haspopup: 'dialog', controls: 'li-panel', expanded: s.panel === 'formulas' }),
+      t('addsec', 'Add Section', null, 3, () => {
+        const id = 's' + this.state.nextId, rid = 'r' + (this.state.nextId + 1);
+        this.setState({ d: { ...this.state.d, sections: [...this.state.d.sections, { id, name: '[New section]', rows: [{ id: rid, desc: '[New line item]', noBid: false, totals: true, uom: '[UOM]', qty: 0 }] }] }, nextId: this.state.nextId + 2, liveMsg: 'Section added' });
+      }),
+      t('addrow', 'Add Row', null, 7, () => {
+        const rid = 'r' + this.state.nextId; const secs = this.state.d.sections.slice(); const last = secs[secs.length - 1];
+        secs[secs.length - 1] = { ...last, rows: [...last.rows, { id: rid, desc: '[New line item]', noBid: false, totals: true, uom: '[UOM]', qty: 0 }] };
+        this.setState({ d: { ...this.state.d, sections: secs }, nextId: this.state.nextId + 1, liveMsg: 'Row added' });
+      }),
+      ...(selCount ? [
+        { key: 'selcount', type: 'text', label: selCount + (selCount === 1 ? ' row selected' : ' rows selected') },
+        t('group', 'Group', 'layers', 5, () => {
+          const picked = this._allRows().filter((r) => this.state.sel[r.id]);
+          const rest = this._mapRows((rows) => rows.filter((r) => !this.state.sel[r.id]));
+          const id = 's' + this.state.nextId;
+          this.setState({ d: { ...this.state.d, sections: [...rest, { id, name: '[New section]', rows: picked }] }, sel: {}, nextId: this.state.nextId + 1, liveMsg: picked.length + ' rows grouped into a new section' });
+        }),
+        t('delrows', 'Delete Rows', 'trash-2', 6, () => {
+          const n = this._allRows().filter((r) => this.state.sel[r.id]).length;
+          this.setState({ d: { ...this.state.d, sections: this._mapRows((rows) => rows.filter((r) => !this.state.sel[r.id])) }, sel: {}, liveMsg: n + ' rows deleted from the draft' });
+        })
+      ] : [])
+    ];
+
+    // ---- Panel ----
+    const isCols = s.panel === 'columns';
+    const list = isCols ? d.columns : d.formulas;
+    const pItems = list.map((it, i) => ({
+      key: it.key, name: it.name, canMove: isCols, isFirst: i === 0, isLast: i === list.length - 1,
+      upLabel: 'Move up ' + it.name, downLabel: 'Move down ' + it.name, editLabel: 'Edit ' + it.name, deleteLabel: 'Delete ' + it.name,
+      up: () => this._move(it.key, -1), down: () => this._move(it.key, 1), edit: () => this._editItem(it), remove: () => this._remove(it.key)
+    }));
+    const cf = s.cf || this._colForm(null), ff = s.ff || this._fxForm(null);
+    const exprAdd = (tok) => () => { const cur = (this.state.ff && this.state.ff.expr) || ''; const next = (cur && !/\s$/.test(cur) ? cur + ' ' : cur) + tok; this.setState({ ff: { ...this.state.ff, expr: next }, liveMsg: tok + ' added to the expression' }); };
+    const kind = isCols ? 'Column' : 'Formula';
+    const editName = s.view === 'edit' ? (isCols ? cf.name : ff.name) : '';
+    const editing2 = s.view === 'edit' && !!(isCols ? cf.key : ff.key);
+    const pTitle = isCols ? 'Columns' : 'Formulas';
+
+    return {
+      ...this.shellVals(),
+      // Table page (Kenyon 11/04/2026): zero margin. The table fills 100% of main content's width and height, edge to edge.
+      mainPad: '0',
+      // Import lives in the Title Bar on this page only (Kenyon 11/04/2026). Flow undefined: prototype no-op with announcement.
+      importLines: () => this.setState({ liveMsg: 'Import line items: file picker to be defined' }),
+      editing, readOnly: !editing, liveMsg: s.liveMsg, yes: true, two: 2, three: 3,
+      surface: editing ? 'var(--Surface-Edit-Mode)' : 'var(--Surface-L0)',
+      modeAttr: editing ? 'edit' : 'read',
+      tableCols, tableRows, hw: { sel: { style: { width: '56px' } } }, colCount: cols.length + (editing ? 1 : 0), noRows: all.length === 0,
+      tableProps: { style: { minWidth: tableMin + 'px' } },
+      allSelected: all.length > 0 && selCount === all.length,
+      toggleAll: (x) => { const on = onOff(x); const next = {}; if (on) this._allRows().forEach((r) => { next[r.id] = true; }); this.setState({ sel: next, liveMsg: on ? 'All line items selected' : 'Selection cleared' }); },
+      toolbarTools,
+
+      panelOpenAttr: s.panel ? 'true' : 'false',
+      pageInert: s.panel ? '' : undefined,
+      panelInert: s.dirtyOpen || !s.panel ? '' : undefined,
+      panelKey: (e) => this._panelKey(e),
+      panelScrim: () => this._closePanel(false),
+      panelClose: () => this._closePanel(false),
+      pTitle,
+      pSub: s.view === 'edit' ? (editing2 ? 'Edit ' + kind.toLowerCase() + ': ' + editName : 'New ' + kind.toLowerCase()) : (isCols ? 'Add, edit, reorder or delete line item columns' : 'Add, edit or delete line item formulas'),
+      pCloseLabel: 'Close ' + pTitle,
+      pToolsLabel: pTitle + ' tools',
+      pIsList: s.view !== 'edit', pIsEdit: s.view === 'edit',
+      pIsColumnEdit: s.view === 'edit' && isCols, pIsFormulaEdit: s.view === 'edit' && !isCols,
+      pCountText: 'Showing ' + list.length + ' ' + (isCols ? (list.length === 1 ? 'column' : 'columns') : (list.length === 1 ? 'formula' : 'formulas')),
+      pAddLabel: isCols ? 'Add Column' : 'Add Formula',
+      pAdd: () => this._editItem(null),
+      pBackLabel: isCols ? 'Back to Columns' : 'Back to Formulas',
+      pBack: () => this._backToList(false),
+      pApply: () => this._apply(),
+      pApplyDisabled: isCols ? !cf.name.trim() : !(ff.name.trim() && ff.expr.trim()),
+      pTableLabel: pTitle, pTableLabelScroll: pTitle + ' table, scrollable',
+      pActionsWidth: isCols ? '176px' : '112px',
+      pActionsProps: { style: { width: isCols ? '176px' : '112px' } },
+      pItems, pEmpty: list.length === 0, pEmptyText: isCols ? 'No columns yet. Choose Add Column.' : 'No formulas yet. Choose Add Formula.',
+      pShowFooter: editing2,
+      pDeleteLabel: 'Delete ' + kind,
+      pDelete: () => this._remove(isCols ? cf.key : ff.key),
+      typeOptions: [{ label: 'Text', value: 'text' }, { label: '[Yes/No]', value: 'yesno' }, { label: '[Number]', value: 'number' }, { label: '[Currency]', value: 'currency' }],
+      formulaOptions: [{ label: 'None', value: 'none' }, ...d.formulas.map((f) => ({ label: f.name, value: f.key }))],
+      cf: {
+        ...cf,
+        setName: (e) => this.setState({ cf: { ...this.state.cf, name: val(e) } }),
+        setType: (v) => this.setState({ cf: { ...this.state.cf, type: val(v) } }),
+        setFormula: (v) => this.setState({ cf: { ...this.state.cf, formula: val(v) } }),
+        setVendor: (x) => this.setState({ cf: { ...this.state.cf, vendor: onOff(x) } })
+      },
+      ff: {
+        ...ff,
+        setName: (e) => this.setState({ ff: { ...this.state.ff, name: val(e) } }),
+        setExpr: (e) => this.setState({ ff: { ...this.state.ff, expr: val(e) } })
+      },
+      opChips: ['+', '-', '*', '/', '( )'].map((o) => ({ label: o, aria: 'Add operator ' + (o === '( )' ? 'parentheses' : o), add: exprAdd(o === '( )' ? '( )' : o) })),
+      colChips: d.columns.map((c) => ({ label: c.name, aria: 'Add column ' + c.name, add: exprAdd(c.name) })),
+      quickChips: d.formulas.filter((f) => !s.ff || f.key !== s.ff.key).map((f) => ({ label: f.name, aria: 'Add formula ' + f.name, add: exprAdd(f.name) })),
+
+      dirtyOpen: s.dirtyOpen,
+      dirtyText: 'Your changes to ' + (editName || ('this ' + kind.toLowerCase())) + ' have not been applied. Discard them, or keep editing.',
+      dirtyStay: () => { this.setState({ dirtyOpen: false, liveMsg: 'Returned to editing' }); this._focus('#li-panel input', 0); },
+      dirtyDiscard: () => { const after = this._pendingAfterDiscard; this.setState({ dirtyOpen: false }); if (after === 'back') this._backToList(true); else this._closePanel(true); },
+
+      // Mode change: whole screen. Save keeps the draft (columns, formulas, rows); Cancel restores the snapshot taken on Edit. Both announce.
+      startEdit: () => { this._snapshot = this.state.d; this.setState({ editing: true, liveMsg: 'Edit Mode on' }); },
+      cancelEdit: () => this.setState({ editing: false, d: this._snapshot || this.state.d, sel: {}, liveMsg: 'Edit Mode off. Changes discarded.' }),
+      saveEdit: () => { this._snapshot = this.state.d; this.setState({ editing: false, sel: {}, liveMsg: 'Edit Mode off. Changes saved.' }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

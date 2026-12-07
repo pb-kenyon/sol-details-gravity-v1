@@ -1,0 +1,981 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--Text-Primary:#1a1a1a;--Text-Secondary:#404040;--Text-Tertiary:#666666;--Text-Subtle:#808080;--Text-Primary-Inverse:#e5e5e5;--Text-Secondary-Inverse:#d1d1d1;--Text-Tertiary-Inverse:#bfbfbf;--Text-Selected:#1b3b62;--Text-Disabled:#595959;--Text-Disabled-Read-Only:#404040;--Text-Brand:#2f5c96;--Text-Brand-Subtle:#1b3b62;--Text-Link:#3355ff;--Text-Link-Hover:#2945ce;--Text-Link-Pressed:#1f349d;--Text-Required:#ba1515;--Text-Attention:#daa20b;--Text-Warning:#954e08;--Text-Negative:#ba1515;--Text-Negative-Hover:#7a1f1f;--Text-Negative-Pressed:#491717;--Text-Positive:#007c29;--Text-Primary-Static:#1a1a1a;--Text-Secondary-Static:#333333;--Text-Tertiary-Static:#666666;--Text-Primary-Inverse-Static:#e5e5e5;--Text-Secondary-Inverse-Static:#dbdbdb;--Text-Tertiary-Inverse-Static:#cccccc;--Text-Canvas-Palette-Neutral-1:#757575;--Text-Canvas-Palette-Neutral-2:#4d4d4d;--Text-Canvas-Palette-Neutral-3:#333333;--Text-Canvas-Palette-Neutral-4:#191919;--Text-Canvas-Palette-Red-1:#ee0000;--Text-Canvas-Palette-Red-2:#b50505;--Text-Canvas-Palette-Red-3:#670505;--Text-Canvas-Palette-Red-4:#2c0808;--Text-Canvas-Palette-Orange-1:#b26000;--Text-Canvas-Palette-Orange-2:#763f00;--Text-Canvas-Palette-Orange-3:#4d2900;--Text-Canvas-Palette-Orange-4:#1a0e00;--Text-Canvas-Palette-Yellow-1:#767a00;--Text-Canvas-Palette-Yellow-2:#595c00;--Text-Canvas-Palette-Yellow-3:#3b3d00;--Text-Canvas-Palette-Yellow-4:#191a00;--Text-Canvas-Palette-Green-1:#258733;--Text-Canvas-Palette-Green-2:#1f702a;--Text-Canvas-Palette-Green-3:#14481b;--Text-Canvas-Palette-Green-4:#0b280f;--Text-Canvas-Palette-Blue-1:#1f44ff;--Text-Canvas-Palette-Blue-2:#0024d9;--Text-Canvas-Palette-Blue-3:#001892;--Text-Canvas-Palette-Blue-4:#000a3c;--Text-Canvas-Palette-Purple-1:#b028ff;--Text-Canvas-Palette-Purple-2:#8300cf;--Text-Canvas-Palette-Purple-3:#510080;--Text-Canvas-Palette-Purple-4:#1c002c;--Background-Primary:#ffffff;--Background-Hover:#e5e5e5;--Background-Pressed:#dbdbdb;--Background-Neutral:#dbdbdb;--Background-Neutral-Hover:#d1d1d1;--Background-Neutral-Pressed:#b3b3b3;--Background-Selected:#d9e4fc;--Background-Focus:#ecf1fc;--Background-Subtle:#e5e5e5;--Background-Very-Subtle:#f0f0f0;--Background-Subtlest:#fafafa;--Background-Inverse:#1a1a1a;--Background-Disabled:#dbdbdb;--Background-Table-Row:#ffffff;--Background-Table-Row-Alt:#f5f5f5;--Background-Brand:#2f5c96;--Background-Brand-Alt:#445872;--Background-Brand-Hover:#1b3b62;--Background-Brand-Pressed:#153254;--Background-Brand-Subtle:#b9d0ff;--Background-Brand-Subtlest:#ecf1fc;--Background-Brand-Subtle-Hover:#d9e4fc;--Background-Brand-Subtle-Pressed:#b9d0ff;--Background-Brand-Very-Subtle:#d9e4fc;--Background-Info:#5a76ff;--Background-Info-Subtle:#d0d8ff;--Background-Attention:#ffbd0a;--Background-Attention-Hover:#daa20b;--Background-Attention-Pressed:#a17a12;--Background-Attention-Subtle:#fef2d0;--Background-Attention-Very-Subtle:#fef8e6;--Background-Attention-Subtlest:#fffbf2;--Background-Warning:#f27f0d;--Background-Warning-Hover:#c4670b;--Background-Warning-Pressed:#954e08;--Background-Warning-Subtle:#fce1c7;--Background-Warning-Very-Subtle:#fff4e9;--Background-Warning-Subtlest:#fff8f2;--Background-Negative:#ba1515;--Background-Negative-Hover:#7a1f1f;--Background-Negative-Pressed:#491717;--Background-Negative-Subtle:#f9caca;--Background-Negative-Very-Subtle:#fbeaea;--Background-Negative-Subtlest:#fdfafa;--Background-Positive:#009933;--Background-Positive-Subtle:#c4e7d0;--Background-Positive-Very-Subtle:#e0f1e6;--Background-Positive-Subtlest:#f4f9f6;--Background-Positive-Chip:#3cb665;--Background-Mono:#1a1a1a;--Background-Mono-Hover:#333333;--Background-Mono-Pressed:#4c4c4c;--Background-Inverse-Static:#1a1a1a;--Background-System-Static:#000000;--Background-Comment-Important:#f07272;--Background-Comment:#f7b06a;--Background-Project-Intake:#fce1c7;--Background-Project-Initial-Sourcing:#f9c998;--Background-Project-Solicitation:#ecf1fc;--Background-Project-Tendering:#d9e4fc;--Background-Project-Evaluation:#b9d0ff;--Background-Project-Contracting:#e0f1e6;--Background-Project-Fullfillment:#a7dcb9;--Background-Project-Payments:#70c98e;--Background-Heatmap-Red-L10:#ff6161;--Background-Heatmap-Red-L9:#ff7c7c;--Background-Heatmap-Red-L8:#ff9595;--Background-Heatmap-Red-L7:#ffa4a4;--Background-Heatmap-Red-L6:#ffb3b3;--Background-Heatmap-Red-L5:#ffc3c3;--Background-Heatmap-Red-L4:#ffd2d2;--Background-Heatmap-Red-L3:#ffe1e1;--Background-Heatmap-Red-L2:#fff0f0;--Background-Heatmap-Red-L1:#fff5f5;--Background-Heatmap-Orange-L10:#f3811c;--Background-Heatmap-Orange-L9:#f59038;--Background-Heatmap-Orange-L8:#f6a055;--Background-Heatmap-Orange-L7:#f8b071;--Background-Heatmap-Orange-L6:#f9bf8c;--Background-Heatmap-Orange-L5:#facda5;--Background-Heatmap-Orange-L4:#fcdabd;--Background-Heatmap-Orange-L3:#fde6d3;--Background-Heatmap-Orange-L2:#fef0e4;--Background-Heatmap-Orange-L1:#fef7f1;--Background-Heatmap-Yellow-L10:#fdbd00;--Background-Heatmap-Yellow-L9:#fdc41a;--Background-Heatmap-Yellow-L8:#fdca33;--Background-Heatmap-Yellow-L7:#fed14d;--Background-Heatmap-Yellow-L6:#fed766;--Background-Heatmap-Yellow-L5:#fede80;--Background-Heatmap-Yellow-L4:#fee599;--Background-Heatmap-Yellow-L3:#feebb3;--Background-Heatmap-Yellow-L2:#fff2cc;--Background-Heatmap-Yellow-L1:#fff8e6;--Background-Heatmap-Green-L10:#009933;--Background-Heatmap-Green-L9:#18a447;--Background-Heatmap-Green-L8:#30af5a;--Background-Heatmap-Green-L7:#48b96e;--Background-Heatmap-Green-L6:#60c481;--Background-Heatmap-Green-L5:#78cf95;--Background-Heatmap-Green-L4:#90daa8;--Background-Heatmap-Green-L3:#a8e5bc;--Background-Heatmap-Green-L2:#c0f0d0;--Background-Heatmap-Green-L1:#d8fae3;--Background-Heatmap-Blue-L10:#77b2ff;--Background-Heatmap-Blue-L9:#86bbff;--Background-Heatmap-Blue-L8:#95c3ff;--Background-Heatmap-Blue-L7:#a4ccff;--Background-Heatmap-Blue-L6:#b3d4ff;--Background-Heatmap-Blue-L5:#c3ddff;--Background-Heatmap-Blue-L4:#d2e5ff;--Background-Heatmap-Blue-L3:#e1eeff;--Background-Heatmap-Blue-L2:#f0f6ff;--Background-Heatmap-Blue-L1:#f5f9ff;--Background-Heatmap-Purple-L10:#9471ff;--Background-Heatmap-Purple-L9:#9e81ff;--Background-Heatmap-Purple-L8:#a78fff;--Background-Heatmap-Purple-L7:#b19eff;--Background-Heatmap-Purple-L6:#bcacff;--Background-Heatmap-Purple-L5:#c6baff;--Background-Heatmap-Purple-L4:#d1c8ff;--Background-Heatmap-Purple-L3:#ddd5ff;--Background-Heatmap-Purple-L2:#e8e3ff;--Background-Heatmap-Purple-L1:#f4f0ff;--Icon-Primary:#1a1a1a;--Icon-Secondary:#404040;--Icon-Tertiary:#666666;--Icon-Subtle:#808080;--Icon-Inverse:#e5e5e5;--Icon-Selected:#1b3b62;--Icon-Disabled:#666666;--Icon-Link:#3355ff;--Icon-Link-Hover:#2945ce;--Icon-Link-Pressed:#1f349d;--Icon-Brand:#2f5c96;--Icon-Brand-2:#1b3b62;--Icon-Neutral:#1a1a1a;--Icon-Neutral-Secondary:#333333;--Icon-Neutral-Tertiary:#4c4c4c;--Icon-Info:#3355ff;--Icon-Warning:#954e08;--Icon-Attention:#daa20b;--Icon-Negative:#ba1515;--Icon-Positive:#007c29;--Icon-Primary-Static:#1a1a1a;--Icon-Inverse-Static:#e5e5e5;--Border-Primary:#b3b3b3;--Icon-Rating:#2f5c96;--Icon-VL-Brand:#2b5926;--Icon-PB-Brand:#0a1c33;--Border-Subtle:#dbdbdb;--Border-Very-Subtle:#e5e5e5;--Border-Subtlest:#f0f0f0;--Border-Focus:#3355ff;--Border-Inverse:#ffffff;--Border-Selected:#3355ff;--Border-Disabled:#cccccc;--Border-Brand:#2f5c96;--Border-Info:#3355ff;--Border-Attention:#bd8e0f;--Border-Warning:#954e08;--Border-Negative:#e61a1a;--Border-Positive:#009933;--Border-Project-Intake:#c4670b;--Border-Project-Initial-Sourcing:#c4670b;--Border-Project-Solicitation:#1b3b62;--Border-Project-Tendering:#1b3b62;--Border-Project-Evaluation:#1b3b62;--Border-Project-Contracting:#14632e;--Border-Project-Fulfillment:#14632e;--Border-Project-Payments:#14632e;--Surface-L0:#ebebeb;--Surface-L1:#f0f0f0;--Surface-L2:#f5f5f5;--Surface-L3:#fafafa;--Surface-L4:#fafafa;--Surface-L5:#fafafa;--Surface-L6:#fafafa;--Surface-Edit-Mode:#d0d6e3;--Overlay-30:#ffffff4d;--Border-Mono:#1a1a1a;--Overlay-30-Static:#ffffff4d;--Overlay-30-Inverse:#0000004d;--Overlay-30-Inverse-Static:#0000004d;--Overlay-70:#ffffffb3;--Overlay-70-Static:#ffffffb3;--Overlay-70-Inverse:#000000b3;--Overlay-70-Inverse-Static:#000000b3;--Border-Comment-Important:#f07272;--Border-Comment:#f7b06a;--Brand-PB-Primary-Navy:#0a1c33;--Brand-PB-Primary-Blue:#0066ff;--Brand-PB-Primary-Light:#d6e0e5;--Brand-PB-Logo-Planet-Text:#ffffff;--Brand-PB-Logo-Planet-Background:#0a1c33;--Brand-PB-Logo-Bids-Background:#0066ff;--Brand-PB-Logo-Bids-Text:#ffffff;--Brand-VL-Primary-Navy:#141e2f;--Brand-VL-Primary-Blue:#5bb9eb;--Brand-VL-Primary-Green:#73c82c;--Brand-VL-Primary-Light:#797a7b;--Brand-VL-Logo-Text-Primary:#141e2f;--Brand-VL-Logo-Text-Secondary:#797a7b;--Brand-VL-Accessible-Background:#2b5926;--Brand-VL-Accessible-Text:#377b00;--Neutral-0:#ffffff;--Neutral-10:#fafafa;--Neutral-20:#f5f5f5;--Neutral-30:#f0f0f0;--Neutral-40:#ebebeb;--Neutral-50:#e5e5e5;--Neutral-75:#e0e0e0;--Neutral-100:#dbdbdb;--Neutral-125:#d6d6d6;--Neutral-150:#d1d1d1;--Neutral-200:#cccccc;--Neutral-250:#bfbfbf;--Neutral-300:#b3b3b3;--Neutral-350:#a6a6a6;--Neutral-400:#999999;--Neutral-450:#8c8c8c;--Neutral-500:#808080;--Neutral-550:#737373;--Neutral-600:#666666;--Neutral-650:#595959;--Neutral-700:#4c4c4c;--Neutral-750:#404040;--Neutral-800:#333333;--Neutral-850:#262626;--Neutral-900:#1a1a1a;--Neutral-950:#0d0d0d;--Neutral-975:#050505;--Neutral-1000:#000000;--Neutral-0--30:#ffffff4d;--Neutral-0--70:#ffffffb3;--Neutral-1000--30:#0000004d;--Neutral-1000--70:#000000b3;--Brand-50:#f3f7ff;--Brand-100:#ecf1fc;--Brand-150:#d9e4fc;--Brand-200:#b9d0ff;--Brand-250:#76a0f5;--Brand-300:#78a5ed;--Brand-400:#4380cd;--Brand-500:#2f5c96;--Brand-600:#1b3b62;--Brand-700:#153254;--Brand-800:#112945;--Brand-PB-Secondary-Yellow-25:#fffbf2;--Brand-850:#0e233c;--Brand-PB-Secondary-Blue-50:#ecf8fe;--Brand-900:#0b1a2b;--Brand-PB-Secondary-Yellow-50:#fef8e6;--Brand-950:#091523;--Brand-975:#050d16;--Brand-1000:#02080f;--Brand-PB-Secondary-Yellow-100:#fef2d0;--Brand-PB-Secondary-Blue-100:#d9f1fc;--Brand-PB-Secondary-Green-50:#f1faef;--Brand-Gravity-Black:#1c1c1c;--Brand-Gravity-Gray:#7d7d7d;--Brand-PB-Secondary-Green-100:#ddf3d9;--Brand-PB-Secondary-Green-200:#bbe7b4;--Brand-PB-Secondary-Green-300:#9adb8e;--Brand-PB-Secondary-Green-400:#7ad06a;--Brand-PB-Secondary-Green-500:#4ac43d;--Brand-PB-Secondary-Green-600:#3e9735;--Brand-PB-Secondary-Green-700:#398131;--Brand-PB-Secondary-Green-750:#377b00;--Brand-PB-Secondary-Green-800:#2b5926;--Brand-PB-Secondary-Green-850:#23471f;--Brand-PB-Secondary-Green-900:#152b12;--Brand-PB-Secondary-Green-950:#0e1d0c;--Brand-PB-Secondary-Green-1000:#070e06;--Brand-PB-Secondary-Yellow-200:#fde5a1;--Brand-PB-Secondary-Yellow-300:#fcd774;--Brand-PB-Secondary-Yellow-400:#fbca4b;--Brand-PB-Secondary-Yellow-500:#ffbd0a;--Brand-PB-Secondary-Yellow-600:#daa20b;--Brand-PB-Secondary-Yellow-650:#bd8e0f;--Brand-PB-Secondary-Yellow-700:#a17a12;--Brand-PB-Secondary-Yellow-750:#866713;--Brand-PB-Secondary-Yellow-800:#6b520f;--Brand-PB-Secondary-Yellow-850:#503e0b;--Brand-PB-Secondary-Yellow-900:#362908;--Brand-PB-Secondary-Yellow-950:#241b05;--Brand-PB-Secondary-Yellow-1000:#120e03;--Brand-PB-Secondary-Blue-200:#b3e3f9;--Brand-PB-Secondary-Blue-300:#8dd5f6;--Brand-PB-Secondary-Blue-400:#6ac8f3;--Brand-PB-Secondary-Blue-500:#33baf2;--Brand-PB-Secondary-Blue-600:#20a7df;--Brand-PB-Secondary-Blue-700:#1986b2;--Brand-PB-Secondary-Blue-750:#16759c;--Brand-PB-Secondary-Blue-800:#0f668a;--Brand-PB-Secondary-Blue-850:#0d5573;--Brand-PB-Secondary-Blue-900:#063447;--Brand-PB-Secondary-Blue-950:#05222e;--Brand-PB-Secondary-Blue-1000:#041016;--Brand-PB-Accessible-Background:#0a1c33;--Purple-100:#dcd0ff;--Purple-200:#bea9ff;--Purple-300:#a181ff;--Purple-400:#835aff;--Purple-500:#6633ff;--Purple-600:#5229ce;--Purple-700:#3f1f9d;--Purple-800:#2b166c;--Purple-900:#180c3b;--Blue-25:#eef1ff;--Blue-50:#e2e7ff;--Blue-100:#d0d8ff;--Blue-200:#a9b7ff;--Blue-300:#8196ff;--Blue-400:#5a76ff;--Blue-500:#3355ff;--Blue-600:#2945ce;--Blue-700:#1f349d;--Blue-800:#16246c;--Green-25:#f4f9f6;--Blue-900:#0c133b;--Green-50:#e0f1e6;--Green-100:#c4e7d0;--Green-150:#a7dcb9;--Green-200:#8ad1a2;--Green-250:#70c98e;--Green-300:#62c081;--Green-400:#31ad5a;--Green-500:#009933;--Green-600:#007c29;--Green-700:#14632e;--Green-800:#10361d;--Green-900:#091b0f;--Orange-25:#fff8f2;--Green-1000:#0a140d;--Orange-50:#fff4e9;--Orange-100:#fce1c7;--Orange-200:#f9c998;--Orange-300:#f7b06a;--Orange-400:#f4983b;--Orange-500:#f27f0d;--Orange-600:#c4670b;--Orange-700:#954e08;--Orange-800:#673606;--Red-25:#fdfafa;--Orange-900:#381d03;--Red-50:#fbeaea;--Red-100:#f9caca;--Red-200:#f49e9e;--Red-300:#f07272;--Red-400:#fb4949;--Red-500:#e61a1a;--Red-600:#ba1515;--Red-700:#7a1f1f;--Red-800:#491717;--Red-900:#290d0d;--Red-1000:#1d0f0f;--Orange-950:#211101;--Effects-Focus:#3355ff;--Effects-Shadow:#0909091a;--Border-Width-None:0px;--Border-Width-XS:0.5px;--Border-Width-S:1px;--Border-Width-M:1.5px;--Desktop-1920px:1920px;--Desktop-1440px:1440px;--Tablet-1024px:1024px;--Tablet-768px:768px;--Mobile-393px:393px;--Size-XS:10px;--Size-S:12px;--Size-M:14px;--Size-L:16px;--Size-XL:18px;--Size-2XL:20px;--Size-3XL:24px;--Size-4XL:28px;--Size-5XL:32px;--Size-6XL:40px;--Size-7XL:48px;--Size-8XL:56px;--Size-9XL:64px;--Size-10XL:72px;--Heading-5XL-Regular-Size:72px;--Heading-5XL-Light-Size:72px;--Heading-5XL-Semi-Bold-Size:72px;--Heading-3XL-Light-Size:56px;--Heading-3XL-Regular-Size:56px;--Heading-3XL-Semi-Bold-Size:56px;--Heading-4XL-Light-Size:64px;--Heading-4XL-Regular-Size:64px;--Heading-4XL-Semi-Bold-Size:64px;--Heading-2XL-Light-Size:48px;--Heading-2XL-Regular-Size:48px;--Heading-2XL-Semi-Bold-Size:48px;--Heading-XL-Light-Size:40px;--Heading-XL-Regular-Size:40px;--Heading-XL-Semi-Bold-Size:40px;--Heading-S-Light-Size:20px;--Heading-S-Regular-Size:20px;--Heading-S-Semi-Bold-Size:20px;--Heading-M-Light-Size:24px;--Heading-M-Regular-Size:24px;--Heading-M-Semi-Bold-Size:24px;--Heading-L-Regular-Size:32px;--Heading-L-Light-Size:32px;--Heading-L-Semi-Bold-Size:32px;--Heading-XS-Light-Size:16px;--Heading-XS-Regular-Size:16px;--Heading-XS-Semi-Bold-Size:16px;--Link-M-Semi-Bold-Size:14px;--Link-L-Semi-Bold-Size:16px;--Link-S-Semi-Bold-Size:12px;--Label-M-Semi-Bold-Size:14px;--Label-L-Semi-Bold-Size:16px;--Label-S-Semi-Bold-Size:12px;--Heading-2XS-Light-Size:14px;--Heading-2XS-Semi-Bold-Size:14px;--Heading-2XS-Regular-Size:14px;--Space-None:0px;--Border-Radius-None:0px;--Border-Radius-XS:4px;--Border-Radius-S:8px;--Border-Radius-M:12px;--Border-Radius-L:16px;--Border-Radius-XL:24px;--Border-Radius-2XL:32px;--Border-Radius-3XL:40px;--Border-Radius-4XL:48px;--Border-Radius-5XL:56px;--Border-Radius-6XL:64px;--Border-Radius-Pill:999px;--Border-Width-L:2px;--Border-Width-XL:4px;--Border-Width-2XL:8px;--Breakpoint-Width:1440px;--Family-Main:Ubuntu;--Family-Secondary:Noto Sans Mono;--Weight-Light:300;--Weight-Regular:400;--Weight-Semi-Bold:500;--Weight-Bold:700;--Heading-5XL-Light-Weight:300;--Heading-5XL-Regular-Weight:400;--Heading-5XL-Semi-Bold-Weight:500;--Heading-4XL-Light-Weight:300;--Heading-3XL-Light-Weight:300;--Heading-3XL-Regular-Weight:400;--Heading-3XL-Semi-Bold-Weight:500;--Heading-4XL-Regular-Weight:400;--Heading-4XL-Semi-Bold-Weight:500;--Heading-2XL-Light-Weight:300;--Heading-2XL-Regular-Weight:400;--Heading-2XL-Semi-Bold-Weight:500;--Heading-XL-Light-Weight:300;--Heading-XL-Regular-Weight:400;--Heading-XL-Semi-Bold-Weight:500;--Heading-L-Light-Weight:300;--Heading-M-Light-Weight:300;--Heading-S-Light-Weight:300;--Heading-S-Regular-Weight:400;--Heading-S-Semi-Bold-Weight:500;--Heading-M-Regular-Weight:400;--Heading-M-Semi-Bold-Weight:500;--Heading-L-Regular-Weight:400;--Heading-L-Semi-Bold-Weight:500;--Heading-XS-Light-Weight:300;--Heading-XS-Regular-Weight:400;--Heading-XS-Semi-Bold-Weight:500;--Text-2XL-Regular-Weight:400;--Text-XL-Regular-Weight:400;--Text-L-Regular-Weight:400;--Text-M-Regular-Weight:400;--Text-S-Regular-Weight:400;--Text-2XL-Semi-Bold-Weight:500;--Text-XL-Semi-Bold-Weight:500;--Text-L-Semi-Bold-Weight:500;--Text-M-Semi-Bold-Weight:500;--Text-S-Semi-Bold-Weight:500;--Link-L-Semi-Bold-Weight:500;--Link-M-Semi-Bold-Weight:500;--Link-S-Semi-Bold-Weight:500;--Label-L-Semi-Bold-Weight:500;--Label-M-Semi-Bold-Weight:500;--Label-S-Semi-Bold-Weight:500;--Heading-2XS-Light-Weight:300;--Heading-2XS-Regular-Weight:400;--Heading-2XS-Semi-Bold-Weight:500;--Text-XS-Regular-Weight:400;--Text-XS-Semi-Bold-Weight:500;--Line-Height-XS:12px;--Line-Height-S:16px;--Line-Height-M:20px;--Line-Height-L:24px;--Line-Height-XL:26px;--Line-Height-2XL:28px;--Line-Height-3XL:32px;--Line-Height-4XL:36px;--Line-Height-5XL:40px;--Line-Height-6XL:48px;--Line-Height-7XL:56px;--Line-Height-8XL:64px;--Line-Height-9XL:72px;--Line-Height-10XL:80px;--Heading-5XL-Regular-Line-Height:80px;--Heading-5XL-Light-Line-Height:80px;--Heading-5XL-Semi-Bold-Line-Height:80px;--Heading-3XL-Light-Line-Height:64px;--Heading-3XL-Regular-Line-Height:64px;--Heading-3XL-Semi-Bold-Line-Height:64px;--Heading-4XL-Light-Line-Height:72px;--Heading-4XL-Regular-Line-Height:72px;--Heading-4XL-Semi-Bold-Line-Height:72px;--Heading-2XL-Light-Line-Height:56px;--Heading-2XL-Regular-Line-Height:56px;--Heading-2XL-Semi-Bold-Line-Height:56px;--Heading-XL-Light-Line-Height:48px;--Heading-XL-Regular-Line-Height:48px;--Heading-XL-Semi-Bold-Line-Height:48px;--Heading-S-Light-Line-Height:28px;--Heading-S-Regular-Line-Height:28px;--Heading-S-Semi-Bold-Line-Height:28px;--Heading-M-Light-Line-Height:32px;--Heading-M-Regular-Line-Height:32px;--Heading-M-Semi-Bold-Line-Height:32px;--Heading-L-Regular-Line-Height:40px;--Heading-L-Light-Line-Height:40px;--Heading-L-Semi-Bold-Line-Height:40px;--Heading-XS-Light-Line-Height:24px;--Heading-XS-Regular-Line-Height:24px;--Heading-XS-Semi-Bold-Line-Height:24px;--Text-2XL-Regular-Line-Height:32px;--Text-XL-Regular-Line-Height:28px;--Text-L-Regular-Line-Height:24px;--Text-M-Regular-Line-Height:20px;--Text-S-Regular-Line-Height:16px;--Text-2XL-Semi-Bold-Line-Height:32px;--Text-XL-Semi-Bold-Line-Height:28px;--Text-L-Semi-Bold-Line-Height:24px;--Text-M-Semi-Bold-Line-Height:20px;--Text-S-Semi-Bold-Line-Height:16px;--Link-M-Semi-Bold-Line-Height:20px;--Link-L-Semi-Bold-Line-Height:24px;--Link-S-Semi-Bold-Line-Height:16px;--Label-M-Semi-Bold-Line-Height:20px;--Label-L-Semi-Bold-Line-Height:24px;--Label-S-Semi-Bold-Line-Height:16px;--Heading-2XS-Light-Line-Height:20px;--Heading-2XS-Semi-Bold-Line-Height:20px;--Heading-2XS-Regular-Line-Height:20px;--Letter-Spacing-XS:-1px;--Letter-Spacing-S:-0.5px;--Letter-Spacing-None:0px;--Heading-5XL-Regular-Letter-Spacing:-1px;--Heading-5XL-Light-Letter-Spacing:-1px;--Heading-5XL-Semi-Bold-Letter-Spacing:-1px;--Heading-3XL-Light-Letter-Spacing:-1px;--Heading-3XL-Regular-Letter-Spacing:-1px;--Heading-3XL-Semi-Bold-Letter-Spacing:-1px;--Heading-4XL-Light-Letter-Spacing:-1px;--Heading-4XL-Regular-Letter-Spacing:-1px;--Heading-4XL-Semi-Bold-Letter-Spacing:-1px;--Heading-2XL-Light-Letter-Spacing:-1px;--Heading-2XL-Regular-Letter-Spacing:-1px;--Heading-2XL-Semi-Bold-Letter-Spacing:-1px;--Heading-XL-Light-Letter-Spacing:-1px;--Heading-XL-Regular-Letter-Spacing:-1px;--Heading-XL-Semi-Bold-Letter-Spacing:-1px;--Heading-S-Light-Letter-Spacing:-0.5px;--Heading-S-Regular-Letter-Spacing:-0.5px;--Heading-S-Semi-Bold-Letter-Spacing:-0.5px;--Heading-M-Light-Letter-Spacing:-0.5px;--Heading-M-Regular-Letter-Spacing:-0.5px;--Heading-M-Semi-Bold-Letter-Spacing:-0.5px;--Heading-L-Regular-Letter-Spacing:-1px;--Heading-L-Light-Letter-Spacing:-1px;--Heading-L-Semi-Bold-Letter-Spacing:-1px;--Heading-XS-Light-Letter-Spacing:-0.5px;--Heading-XS-Regular-Letter-Spacing:-0.5px;--Heading-XS-Semi-Bold-Letter-Spacing:-0.5px;--Text-2XL-Regular-Letter-Spacing:0px;--Text-XL-Regular-Letter-Spacing:0px;--Text-L-Regular-Letter-Spacing:0px;--Text-M-Regular-Letter-Spacing:0px;--Text-S-Regular-Letter-Spacing:0px;--Text-2XL-Semi-Bold-Letter-Spacing:0px;--Text-XL-Semi-Bold-Letter-Spacing:0px;--Text-L-Semi-Bold-Letter-Spacing:0px;--Text-M-Semi-Bold-Letter-Spacing:0px;--Text-S-Semi-Bold-Letter-Spacing:0px;--Link-M-Semi-Bold-Letter-Spacing:0px;--Link-L-Semi-Bold-Letter-Spacing:0px;--Link-S-Semi-Bold-Letter-Spacing:0px;--Label-M-Semi-Bold-Letter-Spacing:0px;--Label-L-Semi-Bold-Letter-Spacing:0px;--Label-S-Semi-Bold-Letter-Spacing:0px;--Heading-2XS-Light-Letter-Spacing:0px;--Heading-2XS-Semi-Bold-Letter-Spacing:0px;--Heading-2XS-Regular-Letter-Spacing:0px;--Text-XS-Regular-Letter-Spacing:0px;--Text-XS-Semi-Bold-Letter-Spacing:-0.5px;--Text-2XL-Regular-Size:24px;--Text-XL-Regular-Size:20px;--Text-L-Regular-Size:16px;--Text-M-Regular-Size:14px;--Text-S-Regular-Size:12px;--Text-2XL-Semi-Bold-Size:24px;--Text-XL-Semi-Bold-Size:20px;--Text-L-Semi-Bold-Size:16px;--Text-M-Semi-Bold-Size:14px;--Text-S-Semi-Bold-Size:12px;--Text-XS-Regular-Size:10px;--Text-XS-Semi-Bold-Size:10px;--font-ubuntu:Ubuntu;--font-messina:Noto Sans Mono;--font-source-code-pro:Source Code Pro;--font-roboto:Roboto;}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Solicitation Prospective Bidders</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/planetbidsgravity/tokens.css">
+<link rel="stylesheet" href="ds/planetbidsgravity/components/bundle.css">
+<script src="ds/planetbidsgravity/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+/* Body font (11/16/2026): portaled Gravity Modals render under <body>, outside the page root, so they inherit the body font; without this they fell back to the browser serif. */
+body{font-family:Ubuntu,sans-serif;color:var(--Text-Primary)}
+[class*="gravity-modal-module__body"]{overflow-x:hidden}
+/* Gravity Modal in the canvas preview (11/16/2026): the Modal portals to <body> with position:fixed, which the canvas preview does not resolve to the artboard. Positioned against the body instead (the body is the artboard, 100vh), it renders the same in the preview and in Play. */
+body{position:relative;min-height:100vh}
+[class*="gravity-modal-module__overlay"]{position:absolute!important}
+[class*="gravity-modal-module__modal"]{position:absolute!important}
+body{margin:0;background:var(--Surface-L0)}
+a{color:var(--Text-Link)}a:hover{color:var(--Text-Link-Hover)}
+/* Responsive shell: Side Nav pushes content at Desktop+ (hide = width 0) and is a modal overlay below the composite header at Tablet/Phone. 300ms ease-in-out; immediate with reduced motion. */
+.shell-sidenav{flex:0 0 auto;display:flex;width:260px;overflow:hidden;transition:width 300ms ease-in-out}
+.shell-sidenav[data-mode="desk"][data-open="false"]{width:0;visibility:hidden;transition:width 300ms ease-in-out,visibility 0s linear 300ms}
+.shell-sidenav[data-mode="overlay"]{position:absolute;top:0;bottom:0;left:0;z-index:20;transform:translateX(-100%);visibility:hidden;box-shadow:0 0 6px 0 var(--Effects-Shadow),0 10px 16px 0 var(--Effects-Shadow);transition:transform 300ms ease-in-out,visibility 0s linear 300ms}
+.shell-sidenav[data-mode="overlay"][data-open="true"]{transform:none;visibility:visible;transition:transform 300ms ease-in-out,visibility 0s}
+.shell-scrim{display:none}
+.shell-scrim[data-mode="overlay"]{display:block;position:absolute;inset:0;z-index:15;background:var(--Overlay-30-Inverse);opacity:0;pointer-events:none;transition:opacity 300ms ease-in-out}
+.shell-scrim[data-mode="overlay"][data-open="true"]{opacity:1;pointer-events:auto}
+@media (prefers-reduced-motion: reduce){.shell-sidenav,.shell-scrim{transition:none!important}}
+
+/* ---- Table page (Gravity Pattern Library 4: table in a record detail). Zero margin; the Table.Wrapper is the only scroll container (fixed headers). */
+.pb-table-box{flex:1 1 auto;min-height:0;min-width:0;display:flex;flex-direction:column;overflow:hidden;background:transparent}
+/* Table pages (Kenyon 11/16/2026): only the table rows are filled; everything else (the space below the last row, the wrapper) shows the page background (Surface/L0, or Surface/Edit Mode in Edit Mode). */
+.pb-table-box [data-testid="gravity-table-wrapper"]{background-color:transparent!important}
+.pb-table-box>[data-testid="gravity-table-wrapper"]{flex:1 1 auto;min-height:0}
+[data-testid="gravity-table-wrapper"] thead th{position:sticky!important;top:0!important;z-index:3;background-color:var(--Background-Subtlest)}
+/* Column widths are BORDER-BOX (Kenyon 11/20/2026): a header cell's width includes its padding, so a fixed column is exactly as wide as set (content-box added 24px). */
+[data-testid="gravity-table-wrapper"] thead th{box-sizing:border-box}
+/* ---- Tables (Kenyon 11/20/2026; every table except Line Items) ----
+   Alternating rows (Gravity Background/Table Row, Table Row Alt), set per row (data-alt): Gravity's own :nth-child zebra does not reach rows rendered by sc-for.
+   Hover on every row (Background/Hover). A selected row always keeps Background/Selected and shows no hover (clicking it does nothing).
+   ◐ override on Table.Row: zebra per row; selected outranks hover (library defect: its hover rule outranks its selected rule). */
+[data-testid="gravity-table-wrapper"] tbody tr[data-alt="false"],[data-testid="gravity-table-wrapper"] tbody tr[data-alt="false"]>*{background-color:var(--Background-Table-Row)!important}
+[data-testid="gravity-table-wrapper"] tbody tr[data-alt="true"],[data-testid="gravity-table-wrapper"] tbody tr[data-alt="true"]>*{background-color:var(--Background-Table-Row-Alt)!important}
+[data-testid="gravity-table-wrapper"] tbody tr[data-alt]:hover,[data-testid="gravity-table-wrapper"] tbody tr[data-alt]:hover>*{background-color:var(--Background-Hover)!important}
+[data-testid="gravity-table-wrapper"] tbody tr[data-alt][aria-selected="true"],[data-testid="gravity-table-wrapper"] tbody tr[data-alt][aria-selected="true"]>*,[data-testid="gravity-table-wrapper"] tbody tr[data-alt][aria-selected="true"]:hover,[data-testid="gravity-table-wrapper"] tbody tr[data-alt][aria-selected="true"]:hover>*{background-color:var(--Background-Selected)!important}
+[data-testid="gravity-table-wrapper"] tbody tr[aria-selected="true"]{cursor:default}
+
+[data-testid="gravity-table-wrapper"]:focus-visible{outline:2px solid var(--Border-Focus);outline-offset:-2px}
+.pb-table-box table{table-layout:fixed}
+/* Sort headers: same composition as Documents and Distribution & Admin › Related Records. */
+.pb-sort{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:var(--Space-S);width:100%;cursor:pointer}
+.pb-sort:focus-visible{outline:2px solid var(--Border-Focus);outline-offset:2px}
+.pb-sort-icon{display:inline-flex;margin-left:auto;transform:rotate(-90deg);color:var(--Icon-Secondary)}
+.pb-two{display:flex;flex-direction:column;min-width:0}
+.pb-two>*{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pb-sub{font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary)}
+/* Vendor name opens the bidder's detail Panel: a native button styled as a link (keyboard + screen reader). */
+.pb-open{all:unset;cursor:pointer;font-weight:500;color:var(--Text-Primary);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pb-open:hover{color:var(--Text-Primary)}
+.pb-open:focus-visible{outline:2px solid var(--Border-Focus);outline-offset:2px;border-radius:2px}
+.pb-num{font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* ---- Modal Panels: STAND-IN for Gravity Panel (not in this prototype's bundle; same stand-in as Distribution & Admin, Line Items and Documents).
+   Panel Standards: modal, right edge, top of screen covering the Header, scrim, 50% max 600px (90% below 1024px), Panel Header 72px (56px Tablet/Phone), scrollable body, footer. */
+.pb-overlay{position:absolute;inset:0;z-index:40;overflow:hidden;visibility:hidden;pointer-events:none;transition:visibility 0s linear 300ms}
+.pb-overlay[data-open="true"]{visibility:visible;pointer-events:auto;transition:visibility 0s}
+.pb-scrim{position:absolute;inset:0;background:var(--Overlay-30-Inverse);opacity:0;transition:opacity 300ms ease-in-out}
+.pb-overlay[data-open="true"] .pb-scrim{opacity:1}
+/* Panel elevation per Figma Panel component (Kenyon 12/01/2026): body Surface/L2; header, footer and inner cards Surface/L3 */
+.pb-panel{position:absolute;top:0;right:0;bottom:0;width:min(50%,600px);display:flex;flex-direction:column;background:var(--Surface-L2);box-shadow:0 0 6px 0 var(--Effects-Shadow),0 10px 16px 0 var(--Effects-Shadow);transform:translateX(100%);transition:transform 300ms ease-in-out;font-family:Ubuntu,sans-serif;color:var(--Text-Primary)}
+[data-tier="tablet"] .pb-panel,[data-tier="phone"] .pb-panel{width:90%}
+.pb-overlay[data-open="true"] .pb-panel{transform:none}
+@media (prefers-reduced-motion: reduce){.pb-overlay,.pb-scrim,.pb-panel{transition:none!important}}
+.pb-panel-head{background:var(--Surface-L3);flex:0 0 auto;height:72px;box-sizing:border-box;padding:0 var(--Space-M) 0 var(--Space-L);display:flex;align-items:center;gap:var(--Space-S);border-bottom:1px solid var(--Border-Subtle)}
+[data-tier="tablet"] .pb-panel-head,[data-tier="phone"] .pb-panel-head{height:56px}
+.pb-panel-head h2{margin:0;font-size:var(--Heading-S-Semi-Bold-Size);line-height:var(--Heading-S-Semi-Bold-Line-Height);font-weight:500}
+.pb-panel-head p{margin:0;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pb-panel-body{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;padding:var(--Space-L);display:flex;flex-direction:column;gap:var(--Space-XL)}
+.pb-panel-foot{background:var(--Surface-L3);flex:0 0 auto;box-sizing:border-box;padding:var(--Space-M) var(--Space-L);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--Space-S) var(--Space-L);border-top:1px solid var(--Border-Subtle)}
+.pb-foot-left,.pb-foot-right{display:flex;align-items:center;gap:var(--Space-S)}
+.pb-foot-right{margin-left:auto}
+.pb-status{font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary)}
+.pb-list{display:flex;flex-direction:column;gap:var(--Space-S);padding:2px}
+/* Vendor search: the search field and "Add a New Vendor" stay put; only the results list scrolls. */
+.pb-panel-body[data-scroll="list"]{overflow:hidden}
+.pb-panel-body[data-scroll="list"] .pb-list{flex:1 1 auto;min-height:0;overflow-y:auto}
+.pb-list>*{width:100%;box-sizing:border-box;flex-shrink:0}
+.pb-card{display:flex;flex-direction:column;min-width:0}
+.pb-card b{font-weight:500;font-size:var(--Text-L-Regular-Size);line-height:var(--Text-L-Regular-Line-Height);color:var(--Text-Primary)}
+.pb-card span{font-size:var(--Text-S-Regular-Size);line-height:var(--Text-S-Regular-Line-Height);color:var(--Text-Secondary)}
+/* Form sections: Stack containers only (no grid). Fields stack at 16px; paired fields wrap below 280px each. */
+.pb-section{display:flex;flex-direction:column;gap:var(--Space-L);min-width:0;margin:0;padding:0;border:0}
+.pb-section h3{margin:0;font-size:var(--Label-L-Semi-Bold-Size);line-height:var(--Label-L-Semi-Bold-Line-Height);font-weight:500;color:var(--Text-Secondary)}
+.pb-row{display:flex;flex-wrap:wrap;gap:var(--Space-L)}
+.pb-row>*{flex:1 1 200px;min-width:0}
+.pb-row>.pb-narrow{flex:0 1 120px}
+.pb-new-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--Space-S) var(--Space-L);padding-bottom:var(--Space-M);border-bottom:1px solid var(--Border-Subtle)}
+.pb-names{margin:0;padding-left:var(--Space-XL);display:flex;flex-direction:column;gap:var(--Space-XS);font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height)}
+.pb-sysmsg{margin:0;padding:var(--Space-M) var(--Space-L);border:1px solid var(--Border-Subtle);border-radius:var(--Border-Radius-S);background:var(--Background-Subtlest);font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Primary)}
+.pb-label{margin:0 0 var(--Space-XS);font-size:var(--Label-M-Semi-Bold-Size, 14px);font-weight:500;color:var(--Text-Secondary)}
+.pb-mini{width:100%;border-collapse:collapse;font-size:var(--Text-M-Regular-Size)}
+/* Row identifier column (Kenyon 11/25/2026): the primary user-friendly identifier (title or name) is Text/Primary, weight 500; link color only when the text goes somewhere other than the row. */
+.pb-trow{cursor:pointer}
+.pb-id{font-weight:500;color:var(--Text-Primary)}
+/* Secondary Tool Bar (bidder settings) (11/30/2026): same as the Documents Secondary Tool Bar. Surface/L3, 1px Border/Subtle below, Space/L side padding, height = table header row (--pb-head-h, 48px fallback). */
+.pb-settings{flex:0 0 auto;box-sizing:border-box;height:var(--pb-head-h, 48px);display:flex;align-items:center;padding:0 var(--Space-L);background:var(--Surface-L3);border-bottom:1px solid var(--Border-Subtle);overflow:hidden}
+.pb-set-pair{display:flex;align-items:center;gap:var(--Space-M);white-space:nowrap}
+/* Menus above panels (Kenyon 12/01/2026): Gravity Select / Dropdown / DatePicker menus portal to <body> with no z-index, so they opened BEHIND the modal Panel overlay (z-index 40) and looked broken. Lift every popper above the panels. */
+[data-radix-popper-content-wrapper]{z-index:100!important;position:absolute!important}
+/* ---- Prospective Bidder Details (Kenyon 12/04/2026, copied from Vendor Submission Details: child record, one scrolling page of cards). Card pages keep 24px (registry). */
+.sd-main{flex:1 1 auto;min-width:0;min-height:0;overflow-y:auto;overflow-x:hidden;box-sizing:border-box;padding:var(--Space-XL);display:flex;flex-direction:column;gap:var(--Space-XL)}
+[data-tier="phone"] .sd-main{padding:var(--Space-L)}
+/* Page-level alert (Kenyon 12/01/2026 standard): full-bleed strip at the top of the page, square corners, bleeding through the page padding. */
+.sd-pagealert{margin:calc(-1 * var(--Space-XL)) calc(-1 * var(--Space-XL)) 0}
+[data-tier="phone"] .sd-pagealert{margin:calc(-1 * var(--Space-L)) calc(-1 * var(--Space-L)) 0}
+.sd-pagealert [class*="gravity-alert-module__alert"]{width:100%;border-radius:0!important;border-bottom:1px solid var(--Border-Subtle)}
+.sd-grid{display:flex;flex-wrap:wrap;gap:var(--Space-XL);align-items:stretch}
+.sd-col{flex:1 1 360px;min-width:300px;display:flex}
+.sd-wide{flex:1 1 100%;min-width:300px;display:flex}
+.sd-dl{margin:0;padding:0 var(--Space-L) var(--Space-L);display:grid;grid-template-columns:minmax(120px,auto) 1fr;gap:var(--Space-S) var(--Space-L)}
+.sd-dl dt{font-size:var(--Text-M-Regular-Size);line-height:var(--Text-L-Regular-Line-Height);color:var(--Text-Secondary)}
+.sd-dl dd{margin:0;min-width:0;font-size:var(--Text-L-Regular-Size);line-height:var(--Text-L-Regular-Line-Height);color:var(--Text-Primary);overflow-wrap:anywhere;white-space:pre-line}
+.sd-ro-note{display:flex;align-items:center;gap:var(--Space-XS);padding:0 var(--Space-L) var(--Space-S);font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary)}
+.sd-form{padding:0 var(--Space-L) var(--Space-L);display:flex;flex-direction:column;gap:var(--Space-L)}
+.sd-row{display:flex;flex-wrap:wrap;gap:var(--Space-L)}
+.sd-row>*{flex:1 1 200px;min-width:0}
+.sd-head{display:flex;align-items:center;justify-content:space-between;gap:var(--Space-S);width:100%}
+.sd-att{padding:0 var(--Space-L) var(--Space-L);display:flex;flex-direction:column;gap:var(--Space-L)}
+.sd-att-box{overflow:hidden;border:1px solid var(--Border-Subtle);border-radius:var(--Border-Radius-S)}
+.sd-att-box table{table-layout:fixed}
+.sd-req{display:flex;flex-direction:column;min-width:0}
+.sd-req b{font-weight:500;color:var(--Text-Primary)}
+.sd-req span{font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary);white-space:normal}
+.sd-actions{display:flex;align-items:center;gap:var(--Space-XS)}
+.sd-h3{margin:0;font-size:var(--Label-L-Semi-Bold-Size);line-height:var(--Label-L-Semi-Bold-Line-Height);font-weight:500;color:var(--Text-Secondary)}
+.sd-sub{display:flex;flex-direction:column;gap:var(--Space-S);min-width:0}
+.sd-form .pb-section{gap:var(--Space-L)}
+/* Floating labels (registry rule, Kenyon 12/04/2026 reminder): the first field in every card gets 8px (Space-S) above it so its floating label is never clipped by Card.Content. */
+.sd-form{padding-top:var(--Space-S)}
+.sd-att{padding-top:var(--Space-S)}
+/* Horizontal radio groups (Kenyon 12/04/2026): space between options = 3x the radio-to-label space (Gravity label padding Space-S 8px) = 24px (Space-XL). */
+.pb-section [class*="gravity-radio-group-module__radioGroup"]{column-gap:var(--Space-XL)!important;gap:var(--Space-S) var(--Space-XL)!important;flex-wrap:wrap}
+</style>
+</helmet>
+<div ref="{{rootRef}}" data-mode="{{modeAttr}}" data-tier="{{tier}}" style="position: relative; height: 100vh; overflow: hidden; display: flex; flex-direction: column; font-family: Ubuntu, sans-serif; color: var(--Text-Primary); background: {{surface}}">
+<div inert="{{pageInert}}" style="display: contents">
+<dc-import name="ShellHeader" tier="{{tier}}" screen-name="Solicitations" hint-size="100%,65px"></dc-import>
+<!-- Title Bar outputs on this page only (Kenyon 11/16/2026, option a): Archive | Re-issue | Status Reasons Report | Export Bidders | Export. -->
+<sc-if value="{{isList}}" hint-placeholder-val="{{true}}"><dc-import name="ShellTitleBar" editing="{{editing}}" tier="{{tier}}" section="Prospective Bidders" outputs="{{titleOutputs}}" hint-size="100%,72px"></dc-import></sc-if>
+<!-- Prospective Bidder Details (Kenyon 12/04/2026; same model as Vendor Submission Details): title = vendor name, subtitle = VBID; the section link returns to the list. -->
+<sc-if value="{{isDetails}}" hint-placeholder-val="{{false}}"><dc-import name="ShellTitleBar" editing="{{detEditing}}" tier="{{tier}}" section="Prospective Bidders" title-text="{{detTitle}}" child-id="{{detSubtitle}}" on-section="{{backFromDetails}}" hint-size="100%,72px"></dc-import></sc-if>
+<!-- Tool Bar: public-site setting, then page tools. Read Only: Send Email. Edit Mode: [n selected · Update Status] · Add Bidder. Settings fold into "Bidder Settings" (Modal) when narrow. -->
+<sc-if value="{{isList}}" hint-placeholder-val="{{true}}"><dc-import name="ShellToolBar" tier="{{tier}}" nav-open="{{navOpen}}" editing="{{editing}}" tools="{{toolbarTools}}" search="{{toolbarSearch}}" filter="{{toolbarFilter}}" columns="{{toolbarColumns}}" on-toggle-nav="{{toggleNav}}" on-edit="{{startEdit}}" on-cancel="{{cancelEdit}}" on-save="{{saveEdit}}" hint-size="100%,48px"></dc-import></sc-if>
+<!-- Details Tool Bar: Back to Prospective Bidders · bidder status Chip | Edit, or Cancel + Save (no Remove Bidder: not a feature of this page, Kenyon 12/04/2026) (the record has its own Edit Mode, like Vendor Submission Details). -->
+<sc-if value="{{isDetails}}" hint-placeholder-val="{{false}}"><dc-import name="ShellToolBar" tier="{{tier}}" nav-open="{{navOpen}}" editing="{{detEditing}}" status="{{detStatus}}" back-label="Back to Prospective Bidders" on-back="{{backFromDetails}}" tools="{{detTools}}" on-toggle-nav="{{toggleNav}}" on-edit="{{detStartEdit}}" on-cancel="{{detCancel}}" on-save="{{detSave}}" hint-size="100%,48px"></dc-import></sc-if>
+<div style="position: relative; flex: 1 1 auto; min-height: 0; display: flex; flex-wrap: nowrap; align-items: stretch; overflow: hidden">
+<div class="shell-sidenav" data-mode="{{navMode}}" data-open="{{navOpenAttr}}" onKeyDown="{{overlayKey}}">
+<dc-import name="ShellSideNav" active="prospective-bidders" on-select="{{navSelect}}" hint-size="260px,760px"></dc-import>
+</div>
+<div class="shell-scrim" data-mode="{{navMode}}" data-open="{{navOpenAttr}}" onClick="{{scrimClose}}" aria-hidden="true"></div>
+<sc-if value="{{isList}}" hint-placeholder-val="{{true}}">
+<main inert="{{mainInert}}" id="tabpanel-prospective-bidders" role="tabpanel" aria-labelledby="sidebar-tab-prospective-bidders" style="flex: 1 1 auto; min-width: 0; min-height: 0; overflow: hidden; box-sizing: border-box; padding: 0; display: flex; flex-direction: column">
+<!-- Secondary Tool Bar (bidder settings) (Kenyon 11/30/2026; module rule: page-level settings of a table page sit in the Secondary Tool Bar above the table, never in the Tool Bar).
+     Same Gravity Toggle in both modes: disabled in Read Only, enabled in Edit Mode; staged with the page and saved with Save. Height = the table header row. -->
+<section class="pb-settings" aria-label="Bidder settings">
+<div class="pb-set-pair"><x-import component-from-global-scope="PlanetbidsGravity.Label" id="pb-pub-label">Show list on public site</x-import><x-import component-from-global-scope="PlanetbidsGravity.Toggle" size="sm" variant="normal" show-text-labels="{{yes}}" text-labels="{{ynLabels}}" checked="{{publicOn}}" on-change="{{setPublic}}" disabled="{{readOnly}}" aria-labelledby="pb-pub-label"></x-import></div>
+</section>
+<div class="pb-table-box">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Wrapper" tabindex="0" role="region" aria-label="Prospective bidders table, scrollable">
+<x-import component-from-global-scope="PlanetbidsGravity.Table" aria-label="Prospective bidders" dc-props="{{tableProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Header">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Row">
+<sc-if value="{{editing}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Head" dc-props="{{hw.sel}}"><x-import component-from-global-scope="PlanetbidsGravity.Checkbox" aria-label="Select all prospective bidders" checked="{{allSelected}}" on-change="{{toggleAll}}"></x-import></x-import>
+</sc-if>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Head" aria-sort="{{sortAria.vendor}}"><button type="button" class="pb-sort" onClick="{{sortBy.vendor}}">Vendor <span class="pb-sort-icon" aria-hidden="true"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="code" size="sm"></x-import></span></button></x-import>
+<sc-if value="{{show.contact}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Head">Contact</x-import></sc-if>
+<sc-if value="{{show.type}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" dc-props="{{hw.type}}" aria-sort="{{sortAria.type}}"><button type="button" class="pb-sort" onClick="{{sortBy.type}}">Type <span class="pb-sort-icon" aria-hidden="true"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="code" size="sm"></x-import></span></button></x-import></sc-if>
+<sc-if value="{{show.status}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" dc-props="{{hw.status}}" aria-sort="{{sortAria.status}}"><button type="button" class="pb-sort" onClick="{{sortBy.status}}">Status <span class="pb-sort-icon" aria-hidden="true"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="code" size="sm"></x-import></span></button></x-import></sc-if>
+<sc-if value="{{show.prebid}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" dc-props="{{hw.prebid}}" aria-sort="{{sortAria.prebid}}"><button type="button" class="pb-sort" onClick="{{sortBy.prebid}}">Pre-Bid Meeting <span class="pb-sort-icon" aria-hidden="true"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="code" size="sm"></x-import></span></button></x-import></sc-if>
+<sc-if value="{{show.date}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" dc-props="{{hw.date}}" aria-sort="{{sortAria.date}}"><button type="button" class="pb-sort" onClick="{{sortBy.date}}">Date Added <span class="pb-sort-icon" aria-hidden="true"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="code" size="sm"></x-import></span></button></x-import></sc-if>
+<sc-if value="{{show.vbid}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" dc-props="{{hw.vbid}}" aria-sort="{{sortAria.vbid}}"><button type="button" class="pb-sort" onClick="{{sortBy.vbid}}">VBID <span class="pb-sort-icon" aria-hidden="true"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="code" size="sm"></x-import></span></button></x-import></sc-if>
+</x-import>
+</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Body">
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="8">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Row" selected="{{r.selected}}" data-alt="{{r.alt}}" onClick="{{r.rowOpen}}" dc-props="{{gcls.pbRow}}">
+<sc-if value="{{editing}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><x-import component-from-global-scope="PlanetbidsGravity.Checkbox" aria-label="{{r.selectLabel}}" checked="{{r.selected}}" on-change="{{r.toggle}}"></x-import></x-import>
+</sc-if>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><div class="pb-two"><button type="button" class="pb-open" onClick="{{r.open}}" aria-haspopup="dialog" title="{{r.company}}">{{r.company}}</button><span class="pb-sub">{{r.cityState}}</span></div></x-import>
+<sc-if value="{{show.contact}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><div class="pb-two" title="{{r.email}}"><span>{{r.contact}}</span><span class="pb-sub pb-num">{{r.phone}}</span></div></x-import></sc-if>
+<sc-if value="{{show.type}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell">{{r.type}}</x-import></sc-if>
+<sc-if value="{{show.status}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><x-import component-from-global-scope="PlanetbidsGravity.Chip" dc-props="{{r.statusChip}}" aria-label="{{r.statusAria}}">{{r.status}}</x-import></x-import></sc-if>
+<sc-if value="{{show.prebid}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell">{{r.prebidText}}</x-import></sc-if>
+<sc-if value="{{show.date}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><span class="pb-num">{{r.dateAdded}}</span></x-import></sc-if>
+<sc-if value="{{show.vbid}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><span class="pb-num">{{r.vbid}}</span></x-import></sc-if>
+</x-import>
+</sc-for>
+<sc-if value="{{noRows}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.EmptyState" col-span="{{colCount}}">{{emptyText}}</x-import>
+</sc-if>
+</x-import>
+</x-import>
+</x-import>
+</div>
+</main>
+</sc-if>
+<!-- ===================== PROSPECTIVE BIDDER DETAILS (child record, full page; Kenyon 12/04/2026) =====================
+     Replaces the Detail panel. Same model as Vendor Submission Details: one scrolling page of cards (24px), its own Edit Mode (Edit / Cancel / Save in the Tool Bar),
+     Dirty Navigation Modal when leaving with unsaved edits. Card order (Kenyon): Participation, Company, Contact, Downloads, Addenda (Downloads and Addenda split into two cards 12/04/2026).
+     Participation is first because marking pre-bid meeting attendance is the most common agency edit on this record (Metabase, 24 months: 13,196 attendance marks vs 3,389 agency status changes). -->
+<sc-if value="{{isDetails}}" hint-placeholder-val="{{false}}">
+<main inert="{{mainInert}}" id="tabpanel-prospective-bidder-details" role="tabpanel" aria-labelledby="sidebar-tab-prospective-bidders" aria-label="{{detMainLabel}}" class="sd-main">
+<sc-if value="{{snapshotNote}}" hint-placeholder-val="{{false}}"><div class="sd-pagealert"><x-import component-from-global-scope="PlanetbidsGravity.Alert" variant="info" heading="Snapshot for this solicitation" text="Changes here apply only to this prospective bidder record. The vendor's own record is not changed." button-options="{{snapDismissBtn}}"></x-import></div></sc-if>
+<div class="sd-grid">
+<!-- 1. Participation: pre-bid meeting attendance, status, non-bidder comment, date and reason added. -->
+<div class="sd-col"><x-import component-from-global-scope="PlanetbidsGravity.Card" variant="surface-l3" radius="lg">
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Header"><x-import component-from-global-scope="PlanetbidsGravity.Card.Title">Participation</x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Content">
+<div class="sd-form"><div class="pb-section">
+<!-- Two options: radio group, no required marker (a radio group always has a value). Default: Did not attend. -->
+<fieldset class="pb-section" style="gap: var(--Space-XS); padding-bottom: 8px"><legend class="pb-label" style="padding-bottom: 4px">Pre-bid meeting</legend>
+<x-import component-from-global-scope="PlanetbidsGravity.RadioGroup" name="pb-d-prebid" direction="horizontal" items="{{prebidItems}}" value="{{f.prebid}}" on-change="{{on.prebid}}" disabled="{{fRO}}"></x-import>
+</fieldset>
+<x-import component-from-global-scope="PlanetbidsGravity.Select" label="Status" required="{{yes}}" options="{{statusOptions}}" option-label-key="label" option-value-key="value" value="{{f.status}}" on-select="{{on.status}}" read-only="{{fRO}}" use-portal="{{yes}}"></x-import>
+<sc-if value="{{fNonBidder}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Field" read-only="{{fRO}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Field.Label">Non-bidder comment</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Field.Textarea" value="{{f.comment}}" on-change="{{on.comment}}" rows="{{three}}" read-only="{{fRO}}"></x-import>
+</x-import>
+</sc-if>
+<div class="pb-row">
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Date added" read-only="{{fRO}}" value="{{f.dateAdded}}" on-change="{{on.dateAdded}}" placeholder="MM/DD/YYYY" inputmode="numeric" autocomplete="off"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Reason added" read-only="{{fRO}}" value="{{f.reason}}" on-change="{{on.reason}}" autocomplete="off"></x-import>
+</div>
+</div></div>
+</x-import>
+</x-import></div>
+<!-- 2. Company (this solicitation's snapshot of the vendor). -->
+<div class="sd-col"><x-import component-from-global-scope="PlanetbidsGravity.Card" variant="surface-l3" radius="lg">
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Header"><x-import component-from-global-scope="PlanetbidsGravity.Card.Title">Company</x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Content">
+<div class="sd-form"><div class="pb-section">
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Company name" required="{{yes}}" read-only="{{fRO}}" value="{{f.company}}" on-change="{{on.company}}" status="{{err.company}}" autocomplete="off"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Doing business as" read-only="{{fRO}}" value="{{f.dba}}" on-change="{{on.dba}}" autocomplete="off"></x-import>
+<sc-if value="{{isNew}}" hint-placeholder-val="{{false}}">
+<!-- FEI/SSN: sensitive. Masked on entry (password field), never shown in the table, encrypted at rest, restricted access. New vendors only. -->
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="FEI/SSN" required="{{yes}}" type="password" value="{{f.fein}}" on-change="{{on.fein}}" status="{{err.fein}}" inputmode="numeric" autocomplete="off" aria-describedby="pb-d-fein-help"></x-import>
+<p id="pb-d-fein-help" class="pb-status" style="margin: -12px 0 0">Stored encrypted and shown only to authorized users.</p>
+</sc-if>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Address" required="{{yes}}" read-only="{{fRO}}" value="{{f.address}}" on-change="{{on.address}}" status="{{err.address}}" autocomplete="off"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Address 2" read-only="{{fRO}}" value="{{f.address2}}" on-change="{{on.address2}}" autocomplete="off"></x-import>
+<div class="pb-row">
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="City" required="{{yes}}" read-only="{{fRO}}" value="{{f.city}}" on-change="{{on.city}}" status="{{err.city}}" autocomplete="off"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Select" label="State" options="{{stateOptions}}" option-label-key="label" option-value-key="value" value="{{f.state}}" on-select="{{on.state}}" read-only="{{fRO}}" use-portal="{{yes}}"></x-import>
+</div>
+<div class="pb-row">
+<x-import component-from-global-scope="PlanetbidsGravity.Select" label="Country" options="{{countryOptions}}" option-label-key="label" option-value-key="value" value="{{f.country}}" on-select="{{on.country}}" read-only="{{fRO}}" use-portal="{{yes}}"></x-import>
+<div class="pb-narrow"><x-import component-from-global-scope="PlanetbidsGravity.Input" label="Zip" required="{{yes}}" read-only="{{fRO}}" value="{{f.zip}}" on-change="{{on.zip}}" status="{{err.zip}}" inputmode="numeric" autocomplete="off"></x-import></div>
+</div>
+<x-import component-from-global-scope="PlanetbidsGravity.Select" label="Vendor type" options="{{typeOptions}}" option-label-key="label" option-value-key="value" value="{{f.type}}" on-select="{{on.type}}" read-only="{{fRO}}" use-portal="{{yes}}"></x-import>
+</div></div>
+</x-import>
+</x-import></div>
+<!-- 3. Contact -->
+<div class="sd-col"><x-import component-from-global-scope="PlanetbidsGravity.Card" variant="surface-l3" radius="lg">
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Header"><x-import component-from-global-scope="PlanetbidsGravity.Card.Title">Contact</x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Content">
+<div class="sd-form"><div class="pb-section">
+<sc-if value="{{hasContacts}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Select" label="Contact" options="{{contactOptions}}" option-label-key="label" option-value-key="value" value="{{f.contactKey}}" on-select="{{pickContact}}" read-only="{{fRO}}" use-portal="{{yes}}"></x-import>
+</sc-if>
+<div class="pb-row">
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="First name" required="{{yes}}" read-only="{{fRO}}" value="{{f.first}}" on-change="{{on.first}}" status="{{err.first}}" autocomplete="off"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Last name" required="{{yes}}" read-only="{{fRO}}" value="{{f.last}}" on-change="{{on.last}}" status="{{err.last}}" autocomplete="off"></x-import>
+</div>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Email" required="{{yes}}" type="email" read-only="{{fRO}}" value="{{f.email}}" on-change="{{on.email}}" status="{{err.email}}" inputmode="email" autocomplete="off"></x-import>
+<div class="pb-row">
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Phone" required="{{yes}}" read-only="{{fRO}}" value="{{f.phone}}" on-change="{{on.phone}}" status="{{err.phone}}" inputmode="tel" autocomplete="off"></x-import>
+<div class="pb-narrow"><x-import component-from-global-scope="PlanetbidsGravity.Input" label="Ext" read-only="{{fRO}}" value="{{f.ext}}" on-change="{{on.ext}}" inputmode="numeric" autocomplete="off"></x-import></div>
+</div>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Fax" read-only="{{fRO}}" value="{{f.fax}}" on-change="{{on.fax}}" inputmode="tel" autocomplete="off"></x-import>
+</div></div>
+</x-import>
+</x-import></div>
+<!-- 4. Downloads and 5. Addenda (Kenyon 12/04/2026: two separate cards): read-only history for this bidder. -->
+<div class="sd-col"><x-import component-from-global-scope="PlanetbidsGravity.Card" variant="surface-l3" radius="lg">
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Header"><x-import component-from-global-scope="PlanetbidsGravity.Card.Title">Downloads ({{dlCount}})</x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Content">
+<div class="sd-att">
+<sc-if value="{{detEditing}}" hint-placeholder-val="{{false}}"><p class="sd-ro-note" style="margin: 0"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="lock" size="sm" aria-hidden="true"></x-import>Recorded by the system. Not editable.</p></sc-if>
+<div class="sd-att-box"><x-import component-from-global-scope="PlanetbidsGravity.Table.Wrapper" tabindex="0" role="region" aria-label="Documents downloaded by this bidder"><x-import component-from-global-scope="PlanetbidsGravity.Table" aria-label="Downloads"><x-import component-from-global-scope="PlanetbidsGravity.Table.Header"><x-import component-from-global-scope="PlanetbidsGravity.Table.Row"><x-import component-from-global-scope="PlanetbidsGravity.Table.Head">Document</x-import><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" dc-props="{{whenCol}}">Downloaded</x-import></x-import></x-import><x-import component-from-global-scope="PlanetbidsGravity.Table.Body"><sc-for list="{{dDownloads}}" as="x" hint-placeholder-count="2"><x-import component-from-global-scope="PlanetbidsGravity.Table.Row" data-alt="{{x.alt}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><span class="pb-id">{{x.name}}</span></x-import><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><span class="pb-num">{{x.when}}</span></x-import></x-import></sc-for><sc-if value="{{dNoDownloads}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.EmptyState" col-span="{{two}}">No downloads yet.</x-import></sc-if></x-import></x-import></x-import></div>
+</div>
+</x-import>
+</x-import></div>
+<div class="sd-col"><x-import component-from-global-scope="PlanetbidsGravity.Card" variant="surface-l3" radius="lg">
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Header"><x-import component-from-global-scope="PlanetbidsGravity.Card.Title">Addenda ({{adCount}})</x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Content">
+<div class="sd-att">
+<sc-if value="{{detEditing}}" hint-placeholder-val="{{false}}"><p class="sd-ro-note" style="margin: 0"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="lock" size="sm" aria-hidden="true"></x-import>Recorded by the system. Not editable.</p></sc-if>
+<div class="sd-att-box"><x-import component-from-global-scope="PlanetbidsGravity.Table.Wrapper" tabindex="0" role="region" aria-label="Addenda acknowledged by this bidder"><x-import component-from-global-scope="PlanetbidsGravity.Table" aria-label="Addenda"><x-import component-from-global-scope="PlanetbidsGravity.Table.Header"><x-import component-from-global-scope="PlanetbidsGravity.Table.Row"><x-import component-from-global-scope="PlanetbidsGravity.Table.Head">Addendum</x-import><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" dc-props="{{whenCol}}">Acknowledged</x-import></x-import></x-import><x-import component-from-global-scope="PlanetbidsGravity.Table.Body"><sc-for list="{{dAddenda}}" as="x" hint-placeholder-count="2"><x-import component-from-global-scope="PlanetbidsGravity.Table.Row" data-alt="{{x.alt}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><span class="pb-id">{{x.name}}</span></x-import><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><span class="pb-num">{{x.when}}</span></x-import></x-import></sc-for><sc-if value="{{dNoAddenda}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.EmptyState" col-span="{{two}}">No addenda issued yet.</x-import></sc-if></x-import></x-import></x-import></div>
+</div>
+</x-import>
+</x-import></div>
+
+</div>
+</main>
+</sc-if>
+
+</div>
+</div>
+
+<!-- ===================== MODAL PANELS (stand-in for Gravity Panel) ===================== -->
+<div class="pb-overlay" data-open="{{panelOpenAttr}}">
+<div class="pb-scrim" aria-hidden="true" onClick="{{panelClose}}"></div>
+<div class="pb-panel" id="pb-panel" role="dialog" aria-modal="true" aria-labelledby="pb-panel-title" aria-describedby="pb-panel-sub" onKeyDown="{{panelKey}}" inert="{{panelInert}}">
+<div class="pb-panel-head">
+<div style="flex: 1 1 auto; min-width: 0">
+<h2 id="pb-panel-title">{{pTitle}}</h2>
+<p id="pb-panel-sub">{{pSub}}</p>
+</div>
+<x-import component-from-global-scope="PlanetbidsGravity.ButtonIcon" id="pb-panel-close" icon="x" variant="tertiary-mono" size="md" aria-label="{{pCloseLabel}}" title="{{pCloseLabel}}" on-click="{{panelClose}}"></x-import>
+</div>
+
+<!-- ADD, step 1: find a vendor in the vendor directory. Vendors already on this solicitation are disabled. -->
+<sc-if value="{{isSearch}}" hint-placeholder-val="{{false}}">
+<div class="pb-panel-body" data-scroll="list">
+<x-import component-from-global-scope="PlanetbidsGravity.SearchInput" variant="default" label="Search vendors by name" value="{{vq}}" on-change="{{setVq}}" on-clear="{{clearVq}}"></x-import>
+<!-- "Add a New Vendor" sits directly below the search, above the results, so a long list never pushes it off screen (comment 11/16/2026). -->
+<div class="pb-new-row">
+<span class="pb-status">Can't find the vendor?</span>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="secondary" size="md" on-click="{{startNew}}">Add a New Vendor <x-import component-from-global-scope="PlanetbidsGravity.Icon" name="plus" size="sm" aria-hidden="true"></x-import></x-import>
+</div>
+<div class="pb-list" role="radiogroup" aria-label="Vendors">
+<sc-for list="{{vResults}}" as="v" hint-placeholder-count="6">
+<x-import component-from-global-scope="PlanetbidsGravity.CardSelector" trigger-type="radio" trigger-position="center-left" name="pb-vendor" checked="{{v.checked}}" disabled="{{v.onList}}" on-change="{{v.pick}}" value="{{v.id}}" aria-label="{{v.aria}}">
+<div class="pb-card"><b>{{v.name}}</b><span>{{v.meta}}</span></div>
+</x-import>
+</sc-for>
+<sc-if value="{{vNone}}" hint-placeholder-val="{{false}}"><p class="pb-status" style="margin: 0">No vendors match "{{vq}}".</p></sc-if>
+</div>
+</div>
+<div class="pb-panel-foot">
+<div class="pb-foot-right">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="secondary" size="md" on-click="{{panelClose}}">Cancel</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="primary" size="md" disabled="{{vNoPick}}" on-click="{{toForm}}">Next</x-import>
+</div>
+</div>
+</sc-if>
+
+<!-- BIDDER FORM: Add step 2 (picked or new vendor). Existing bidders open Prospective Bidder Details (full page) instead of a panel (Kenyon 12/04/2026). -->
+<sc-if value="{{isFormView}}" hint-placeholder-val="{{true}}">
+<div class="pb-panel-body">
+
+<sc-if value="{{showForm}}" hint-placeholder-val="{{true}}">
+<sc-if value="{{snapshotPanel}}" hint-placeholder-val="{{false}}">
+<!-- Dismissible (comment 11/16/2026): Gravity Alert buttonOptions "Dismiss" (text button). Once dismissed it stays hidden for the session. -->
+<x-import component-from-global-scope="PlanetbidsGravity.Alert" variant="info" heading="Snapshot for this solicitation" text="Changes here apply only to this prospective bidder record. The vendor's own record is not changed." button-options="{{snapDismissBtn}}"></x-import>
+</sc-if>
+<sc-if value="{{dupOn}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Alert" variant="warning" heading="This vendor may already exist" text="{{dupText}}"></x-import>
+<div><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="secondary" size="md" on-click="{{useDup}}">Use Existing Vendor</x-import></div>
+</sc-if>
+<section class="pb-section" aria-labelledby="pb-h-co">
+<h3 id="pb-h-co">Company</h3>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Company name" required="{{yes}}" read-only="{{fRO}}" value="{{f.company}}" on-change="{{on.company}}" status="{{err.company}}" autocomplete="off"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Doing business as" read-only="{{fRO}}" value="{{f.dba}}" on-change="{{on.dba}}" autocomplete="off"></x-import>
+<sc-if value="{{isNew}}" hint-placeholder-val="{{false}}">
+<!-- FEI/SSN: sensitive. Masked on entry (password field), never shown in the table, encrypted at rest, restricted access. New vendors only. -->
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="FEI/SSN" required="{{yes}}" type="password" value="{{f.fein}}" on-change="{{on.fein}}" status="{{err.fein}}" inputmode="numeric" autocomplete="off" aria-describedby="pb-fein-help"></x-import>
+<p id="pb-fein-help" class="pb-status" style="margin: -12px 0 0">Stored encrypted and shown only to authorized users.</p>
+</sc-if>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Address" required="{{yes}}" read-only="{{fRO}}" value="{{f.address}}" on-change="{{on.address}}" status="{{err.address}}" autocomplete="off"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Address 2" read-only="{{fRO}}" value="{{f.address2}}" on-change="{{on.address2}}" autocomplete="off"></x-import>
+<div class="pb-row">
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="City" required="{{yes}}" read-only="{{fRO}}" value="{{f.city}}" on-change="{{on.city}}" status="{{err.city}}" autocomplete="off"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Select" label="State" options="{{stateOptions}}" option-label-key="label" option-value-key="value" value="{{f.state}}" on-select="{{on.state}}" read-only="{{fRO}}" use-portal="{{yes}}"></x-import>
+</div>
+<div class="pb-row">
+<x-import component-from-global-scope="PlanetbidsGravity.Select" label="Country" options="{{countryOptions}}" option-label-key="label" option-value-key="value" value="{{f.country}}" on-select="{{on.country}}" read-only="{{fRO}}" use-portal="{{yes}}"></x-import>
+<div class="pb-narrow"><x-import component-from-global-scope="PlanetbidsGravity.Input" label="Zip" required="{{yes}}" read-only="{{fRO}}" value="{{f.zip}}" on-change="{{on.zip}}" status="{{err.zip}}" inputmode="numeric" autocomplete="off"></x-import></div>
+</div>
+<x-import component-from-global-scope="PlanetbidsGravity.Select" label="Vendor type" options="{{typeOptions}}" option-label-key="label" option-value-key="value" value="{{f.type}}" on-select="{{on.type}}" read-only="{{fRO}}" use-portal="{{yes}}"></x-import>
+</section>
+<section class="pb-section" aria-labelledby="pb-h-ct">
+<h3 id="pb-h-ct">Contact</h3>
+<sc-if value="{{hasContacts}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Select" label="Contact" options="{{contactOptions}}" option-label-key="label" option-value-key="value" value="{{f.contactKey}}" on-select="{{pickContact}}" read-only="{{fRO}}" use-portal="{{yes}}"></x-import>
+</sc-if>
+<div class="pb-row">
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="First name" required="{{yes}}" read-only="{{fRO}}" value="{{f.first}}" on-change="{{on.first}}" status="{{err.first}}" autocomplete="off"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Last name" required="{{yes}}" read-only="{{fRO}}" value="{{f.last}}" on-change="{{on.last}}" status="{{err.last}}" autocomplete="off"></x-import>
+</div>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Email" required="{{yes}}" type="email" read-only="{{fRO}}" value="{{f.email}}" on-change="{{on.email}}" status="{{err.email}}" inputmode="email" autocomplete="off"></x-import>
+<div class="pb-row">
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Phone" required="{{yes}}" read-only="{{fRO}}" value="{{f.phone}}" on-change="{{on.phone}}" status="{{err.phone}}" inputmode="tel" autocomplete="off"></x-import>
+<div class="pb-narrow"><x-import component-from-global-scope="PlanetbidsGravity.Input" label="Ext" read-only="{{fRO}}" value="{{f.ext}}" on-change="{{on.ext}}" inputmode="numeric" autocomplete="off"></x-import></div>
+</div>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Fax" read-only="{{fRO}}" value="{{f.fax}}" on-change="{{on.fax}}" inputmode="tel" autocomplete="off"></x-import>
+</section>
+<section class="pb-section" aria-labelledby="pb-h-pt">
+<h3 id="pb-h-pt">Participation</h3>
+<!-- Two options: radio group, no required marker (a radio group always has a value). Default: Did not attend. -->
+<fieldset class="pb-section" style="gap: var(--Space-XS)"><legend class="pb-label">Pre-bid meeting</legend>
+<x-import component-from-global-scope="PlanetbidsGravity.RadioGroup" name="pb-prebid" direction="horizontal" items="{{prebidItems}}" value="{{f.prebid}}" on-change="{{on.prebid}}" disabled="{{fRO}}"></x-import>
+</fieldset>
+<x-import component-from-global-scope="PlanetbidsGravity.Select" label="Status" required="{{yes}}" options="{{statusOptions}}" option-label-key="label" option-value-key="value" value="{{f.status}}" on-select="{{on.status}}" read-only="{{fRO}}" use-portal="{{yes}}"></x-import>
+<sc-if value="{{fNonBidder}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Field" read-only="{{fRO}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Field.Label">Non-bidder comment</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Field.Textarea" value="{{f.comment}}" on-change="{{on.comment}}" rows="{{three}}" read-only="{{fRO}}"></x-import>
+</x-import>
+</sc-if>
+<div class="pb-row">
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Date added" read-only="{{fRO}}" value="{{f.dateAdded}}" on-change="{{on.dateAdded}}" placeholder="MM/DD/YYYY" inputmode="numeric" autocomplete="off"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Reason added" read-only="{{fRO}}" value="{{f.reason}}" on-change="{{on.reason}}" autocomplete="off"></x-import>
+</div>
+</section>
+</sc-if>
+
+</div>
+<div class="pb-panel-foot">
+<!-- Footer Button Placement: destructive left; secondary + primary right. -->
+<sc-if value="{{showBackToSearch}}" hint-placeholder-val="{{false}}">
+<div class="pb-foot-left"><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="tertiary" size="md" on-click="{{backToSearch}}"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="arrow-left" size="sm" aria-hidden="true"></x-import> Back to Search</x-import></div>
+</sc-if>
+
+<div class="pb-foot-right">
+<sc-if value="{{fRO}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="secondary" size="md" on-click="{{panelClose}}">Close</x-import></sc-if>
+<sc-if value="{{fEditable}}" hint-placeholder-val="{{true}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="secondary" size="md" on-click="{{panelClose}}">Cancel</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="primary" size="md" on-click="{{formPrimary}}">{{formPrimaryLabel}}</x-import>
+</sc-if>
+</div>
+</div>
+</sc-if>
+
+<!-- UPDATE STATUS: selected bidders, Status (required), Non-bidder comment when a non-bidder status is chosen. Apply = draft; saved with Save. -->
+<sc-if value="{{isUpdate}}" hint-placeholder-val="{{false}}">
+<div class="pb-panel-body">
+<details open="{{namesOpen}}">
+<summary class="pb-status" style="cursor: pointer">{{selNamesSummary}}</summary>
+<ul class="pb-names"><sc-for list="{{selNames}}" as="n" hint-placeholder-count="2"><li>{{n}}</li></sc-for></ul>
+</details>
+<x-import component-from-global-scope="PlanetbidsGravity.Select" label="Status" required="{{yes}}" options="{{statusOptions}}" option-label-key="label" option-value-key="value" value="{{u.status}}" on-select="{{setUStatus}}" use-portal="{{yes}}"></x-import>
+<sc-if value="{{uNonBidder}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Field">
+<x-import component-from-global-scope="PlanetbidsGravity.Field.Label">Non-bidder comment</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Field.Textarea" value="{{u.comment}}" on-change="{{setUComment}}" rows="{{three}}"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Field.HelpText">Applied to every selected bidder.</x-import>
+</x-import>
+</sc-if>
+</div>
+<div class="pb-panel-foot">
+<div class="pb-foot-right">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="secondary" size="md" on-click="{{panelClose}}">Cancel</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="primary" size="md" disabled="{{uNoStatus}}" on-click="{{applyUpdate}}">Apply</x-import>
+</div>
+</div>
+</sc-if>
+
+<!-- SEND EMAIL (Read Only): one Panel replaces the legacy chooser modal + email modal. Sent immediately. Four types from the legacy Send Email options (Kenyon 11/16/2026), each with its own audience;
+     no one with status "Non-Bidder, no communications" ever receives an email. -->
+<sc-if value="{{isEmail}}" hint-placeholder-val="{{false}}">
+<div class="pb-panel-body">
+<fieldset class="pb-section" style="gap: var(--Space-S)"><legend class="pb-label">Email type</legend>
+<div class="pb-list" role="radiogroup" aria-label="Email type">
+<sc-for list="{{emailTypeCards}}" as="t" hint-placeholder-count="4">
+<x-import component-from-global-scope="PlanetbidsGravity.CardSelector" trigger-type="radio" trigger-position="center-left" name="pb-etype" checked="{{t.checked}}" on-change="{{t.pick}}" value="{{t.key}}" aria-label="{{t.aria}}">
+<div class="pb-card"><b>{{t.label}}</b><span>{{t.desc}}</span></div>
+</x-import>
+</sc-for>
+</div>
+</fieldset>
+<x-import component-from-global-scope="PlanetbidsGravity.Alert" variant="info" text="Prospective bidders with the status 'Non-Bidder, no communications' are excluded from all emails."></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="To" read-only="{{yes}}" value="{{emailTo}}"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Subject" required="{{yes}}" value="{{e.subject}}" on-change="{{setSubject}}" status="{{eErr.subject}}" autocomplete="off"></x-import>
+<sc-if value="{{isCustom}}" hint-placeholder-val="{{true}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Field" required="{{yes}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Field.Label">Message</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Field.Textarea" value="{{e.message}}" on-change="{{setMessage}}" rows="{{six}}"></x-import>
+</x-import>
+</sc-if>
+<sc-if value="{{isCustom}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Alert" variant="info" text="A Custom Email is also posted on the Vendor Portal for the public to see."></x-import></sc-if>
+<sc-if value="{{isReminder}}" hint-placeholder-val="{{false}}">
+<div><p class="pb-label" id="pb-sysmsg-l">Message</p><p class="pb-sysmsg" aria-labelledby="pb-sysmsg-l">{{reminderText}}</p></div>
+<x-import component-from-global-scope="PlanetbidsGravity.Field">
+<x-import component-from-global-scope="PlanetbidsGravity.Field.Label">Additional message</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Field.Textarea" value="{{e.extra}}" on-change="{{setExtra}}" rows="{{three}}"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Field.HelpText">Optional. Added below the message above.</x-import>
+</x-import>
+</sc-if>
+<x-import component-from-global-scope="PlanetbidsGravity.FileUpload" allow-multiple="{{yes}}" browse-text="Browse Files" drop-hint-text="or drag and drop attachments here" description="Attachments" files="{{eFiles}}" on-files-added="{{addAttach}}" on-file-removed="{{removeAttach}}" disable-preview="{{yes}}"></x-import>
+</div>
+<div class="pb-panel-foot">
+<span class="pb-status">{{emailCountText}}</span>
+<div class="pb-foot-right">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="secondary" size="md" on-click="{{panelClose}}">Cancel</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="primary" size="md" disabled="{{noRecipients}}" on-click="{{sendEmail}}">Send Email <x-import component-from-global-scope="PlanetbidsGravity.Icon" name="mail" size="sm" aria-hidden="true"></x-import></x-import>
+</div>
+</div>
+</sc-if>
+</div>
+</div>
+
+<!-- Dirty Navigation Modal: closing a Panel with unapplied changes. -->
+<sc-if value="{{dirtyOpen}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Modal" is-open="{{yes}}" on-close="{{dirtyStay}}" display-close-icon="{{yes}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Header" title="Unsaved Changes" subtitle="{{dirtyWhere}}"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Body"><p style="margin: 0">{{dirtyText}}</p></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Footer">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="negative-outline" size="md" on-click="{{dirtyDiscard}}">Discard Changes</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="primary" size="md" on-click="{{dirtyStay}}">Keep Editing</x-import>
+</x-import>
+</x-import>
+</sc-if>
+
+<div aria-live="polite" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">{{liveMsg}}</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"navOverlayInitial":{"editor":null},"startEditing":{"editor":"boolean","default":false,"section":"States"},"sampleSelection":{"editor":"boolean","default":false,"section":"States"},"panel":{"editor":"enum","default":"","options":["","search","form","new","update","detail","email","reminder"],"section":"States"},"noBidders":{"editor":"boolean","default":false,"section":"States"},"$preview":{"width":1440,"height":960}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    const p = props || {};
+    const bidders = p.noBidders ? [] : this._sample();
+    const d = { bidders, publicList: true };
+    const editing = !!(p.startEditing || p.sampleSelection || ['search', 'form', 'new', 'update'].includes(p.panel));
+    this.state = {
+      navOpen: this._navPrefRead() !== 'hidden', navOverlay: !!p.navOverlayInitial, w: 1440, liveMsg: '', editing, d,
+      sort: { key: null, dir: 'ascending' }, sel: {}, query: '', filters: { status: {}, type: {}, prebid: {} },
+      panel: null, mode: null, vq: '', vPick: null, f: null, fOrig: null, err: {}, detailId: null, detailTab: 'detail', view: 'list', detEditing: false, dirtyFor: null,
+      u: { status: '', comment: '' }, e: null, eErr: {}, eFiles: [], dirtyOpen: false, snapDismissed: (() => { try { return sessionStorage.getItem('pb-snap-note') === 'dismissed'; } catch (e) { return false; } })(), nextId: 100
+    };
+    this._snapshot = d;
+    if (p.sampleSelection || p.panel === 'update') ['b1', 'b3'].forEach((k) => { this.state.sel[k] = true; });
+    if (p.panel === 'search') Object.assign(this.state, { panel: 'add', mode: 'search', vq: 'sample', vPick: 'v5' });
+    if (p.panel === 'form') Object.assign(this.state, this._formFromVendor(this._directory().find((v) => v.id === 'v5')));
+    if (p.panel === 'new') Object.assign(this.state, { panel: 'add', mode: 'new', f: this._blank(), fOrig: JSON.stringify(this._blank()), vq: 'Sample Vendor 1003' });
+    if (p.panel === 'update') Object.assign(this.state, { panel: 'update', u: { status: 'nonbidder', comment: '' } });
+    if (p.panel === 'detail' && bidders[0]) { const b = bidders[0]; Object.assign(this.state, { view: 'details', detailId: b.id, f: { ...b }, fOrig: JSON.stringify(b) }); }
+    if (p.panel === 'email' || p.panel === 'reminder') Object.assign(this.state, { panel: 'email', e: this._email(p.panel === 'reminder' ? 2 : 0) });
+    // Remembered view (Kenyon 11/25/2026): this page restores the user's last filter and column settings from localStorage. No other view state is kept (no saved views).
+    { const sv = (false) ? null : this._viewRead();
+      if (sv) { if (sv.filters && typeof sv.filters === 'object') this.state.filters = { ...(this.state.filters || {}), ...sv.filters }; if (sv.hidden && typeof sv.hidden === 'object') this.state.hidden = { ...(this.state.hidden || {}), ...sv.hidden }; } }
+  }
+  // Scope (Kenyon 11/25/2026): per signed-in user + screen, common to all solicitations; not shared across users or machines. Prototype has no sign-in, so the user segment is a placeholder.
+  _viewKey() { return 'pb-sol-view:[userId]:prospective-bidders'; }
+  _viewRead() { try { const v = JSON.parse(localStorage.getItem(this._viewKey()) || 'null'); return v && typeof v === 'object' ? v : null; } catch (e) { return null; } }
+  _viewSave() { try { const j = JSON.stringify({ filters: this.state.filters || {}, hidden: this.state.hidden || {} }); if (j !== this._viewLast) { this._viewLast = j; localStorage.setItem(this._viewKey(), j); } } catch (e) {} }
+  // ---- Placeholder data (neutral; 555 numbers and example.com addresses; no real vendors or people) ----
+  _directory() {
+    const v = (id, name, city, reg, contacts, type) => ({ id, name, city, state: 'CA', reg, type: type || 'Local', contacts });
+    const c = (first, last, n) => ({ first, last, email: first.toLowerCase() + '@example.com', phone: '(555) 010-' + String(n).padStart(4, '0') });
+    return [
+      v('v1', 'Sample Vendor 1001', 'Los Angeles', true, [c('Contact', 'One', 1001)]),
+      v('v2', 'Sample Vendor 1002', 'Los Angeles', true, [c('Contact', 'Two', 1002), c('Alternate', 'Two', 1012)]),
+      v('v3', 'Sample Vendor 1003', 'Pasadena', true, [c('Contact', 'Three', 1003)]),
+      v('v4', 'Sample Vendor 1004', 'Long Beach', false, [c('Contact', 'Four', 1004)], 'Non-local'),
+      v('v5', 'Sample Vendor 1006', 'Irvine', true, [c('Contact', 'Six', 1006), c('Alternate', 'Six', 1016)]),
+      v('v6', 'Sample Vendor 1009', 'Burbank', false, [c('Contact', 'Nine', 1009)]),
+      v('v7', 'Sample Vendor 1011', 'Santa Monica', true, [c('Contact', 'Eleven', 1011)], 'Non-local'),
+      v('v8', 'Sample Vendor 1020', 'Los Angeles', true, [c('Contact', 'Twenty', 1020)])
+    ];
+  }
+  _sample() {
+    const mk = (id, vid, status, prebid, date, vbid, reason) => {
+      const v = this._directory().find((x) => x.id === vid); const c = v.contacts[0];
+      return { id, vendorId: vid, company: v.name, dba: '', address: '[Street address]', address2: '', city: v.city, state: v.state, country: 'US', zip: '[Zip]', type: v.type,
+        contactKey: '0', first: c.first, last: c.last, email: c.email, phone: c.phone, ext: '', fax: '', status, prebid, dateAdded: date, reason: reason || 'Agency', vbid, comment: '',
+        downloads: [{ name: 'Specifications.pdf', when: '11/03/2026 9:14 AM' }, { name: 'Bid_Form.docx', when: '11/03/2026 9:15 AM' }], addenda: [{ name: 'Addendum 1', when: '11/12/2026 2:40 PM' }] };
+    };
+    return [
+      mk('b1', 'v2', 'bidder', 'not', '11/02/2026', '[VBID]', 'Agency'),
+      mk('b2', 'v8', 'bidder', 'attended', '11/03/2026', '[VBID]', 'Vendor downloaded documents'),
+      mk('b3', 'v1', 'undecided', 'attended', '11/05/2026', '[VBID]', 'Vendor downloaded documents'),
+      mk('b4', 'v4', 'nonbidder', 'not', '11/06/2026', '[VBID]', 'Agency'),
+      mk('b5', 'v7', 'nocomm', 'not', '11/09/2026', '[VBID]', 'Agency')
+    ];
+  }
+  // Placeholder status list (legacy shows "Bidder"; the full list and the Chip mapping are open items).
+  _statuses() {
+    return [
+      { value: 'bidder', label: 'Bidder', dot: 'var(--Icon-Positive)' },
+      { value: 'undecided', label: 'Undecided', dot: 'var(--Icon-Attention)' },
+      { value: 'nonbidder', label: 'Non-Bidder', dot: 'var(--Icon-Secondary)' },
+      { value: 'nocomm', label: 'Non-Bidder, no communications', dot: 'var(--Icon-Negative)' }
+    ];
+  }
+  _blank() { return { company: '', dba: '', fein: '', address: '', address2: '', city: '', state: 'CA', country: 'US', zip: '', type: 'Local', contactKey: 'new', first: '', last: '', email: '', phone: '', ext: '', fax: '', status: 'bidder', prebid: 'not', dateAdded: this._today(), reason: 'Agency', comment: '' }; }
+  _today() { const t = new Date(); return String(t.getMonth() + 1).padStart(2, '0') + '/' + String(t.getDate()).padStart(2, '0') + '/' + t.getFullYear(); }
+  _formFromVendor(v) {
+    const c = v.contacts[0];
+    const f = { ...this._blank(), vendorId: v.id, company: v.name, address: '[Street address]', city: v.city, state: v.state, zip: '[Zip]', type: v.type, contactKey: '0', first: c.first, last: c.last, email: c.email, phone: c.phone };
+    return { panel: 'add', mode: 'form', vPick: v.id, f, fOrig: JSON.stringify(f), err: {} };
+  }
+  // Send Email types (legacy Send Email options; Kenyon 11/16/2026). Logged in Addenda & Emails as: Prospective Bidder (custom), Pre-Bid Meeting Reminder,
+  // Solicitation Closing Reminder, Non-bidder Status Survey.
+  _emailTypes() {
+    return [
+      { label: 'Custom Email', subject: '', sys: '', who: 'All prospective bidders except "Non-Bidder, no communications". Also posted on the Vendor Portal.' },
+      { label: 'Pre-Bid Reminder', subject: 'Pre-Bid Meeting Reminder for [Solicitation name]', sys: 'This is a reminder of the pre-bid meeting for [Solicitation name] on [Meeting date] at [Meeting time] (Pacific), [Meeting location].', who: 'Prospective bidders who have not said no to the pre-bid meeting RSVP.' },
+      { label: 'Bid Closing Reminder', subject: 'Solicitation Closing Reminder for [Solicitation name]', sys: 'This is a reminder that all submissions for [Solicitation name] are due on [Due date] at [Due time] (Pacific).', who: 'All prospective bidders; the bid is about to close.' },
+      { label: 'Non-Participation Survey', subject: 'Non-Participation Survey for [Solicitation name]', sys: 'You were listed as a bidder for [Solicitation name] but did not submit an offer. Please tell us why you did not participate: [Survey link].', who: 'Prospective bidders with status Bidder who did not submit an offer.' }
+    ];
+  }
+  _email(i) { const t = this._emailTypes()[i || 0]; return { type: i || 0, subject: t.subject, message: '', extra: '' }; }
+  _val(e) { return e && e.target ? e.target.value : (e && typeof e === 'object' && 'value' in e ? e.value : e); }
+  _focus(sel, delay) { setTimeout(() => { const el = this._q(sel); if (el) el.focus({ preventScroll: true }); }, delay || 0); }
+  _reduce() { return typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; }
+  _dirty() {
+    const s = this.state;
+    if (s.panel === 'add' && s.mode !== 'search') return JSON.stringify(s.f) !== s.fOrig;
+    if (s.panel === 'update') return !!(s.u.status || s.u.comment);
+    if (s.panel === 'email' && s.e) return !!(s.e.message || s.e.extra || (s.e.type === 0 && s.e.subject) || s.eFiles.length);
+    return false;
+  }
+  _detDirty() { const s = this.state; return s.view === 'details' && s.detEditing && JSON.stringify(s.f) !== s.fOrig; }
+  // Prospective Bidder Details (Kenyon 12/04/2026): full page, replaces the Detail panel.
+  _openDetails(b) { this.setState({ view: 'details', detailId: b.id, f: { ...b }, fOrig: JSON.stringify(b), detEditing: false, err: {}, panel: null, liveMsg: 'Prospective bidder details: ' + b.company }); setTimeout(() => { const m = this._q('#tabpanel-prospective-bidder-details'); if (m) m.scrollTop = 0; }, 0); }
+  _leaveDetails(force) {
+    if (!force && this._detDirty()) { this.setState({ dirtyOpen: true, dirtyFor: 'details', liveMsg: 'Unsaved changes. Choose Discard Changes or Keep Editing.' }); return false; }
+    const b = (this.state.d.bidders || []).find((x) => x.id === this.state.detailId);
+    this.setState({ view: 'list', detEditing: false, f: null, fOrig: null, err: {}, dirtyOpen: false, dirtyFor: null, liveMsg: 'Back to Prospective Bidders' });
+    if (b) this._focus('#tabpanel-prospective-bidders .pb-open[title="' + b.company.replace(/"/g, '') + '"]', 0);
+    return true;
+  }
+  _open(panel, extra, msg) {
+    this._opener = panel;
+    this.setState({ panel, dirtyOpen: false, err: {}, eErr: {}, ...extra, liveMsg: msg });
+    this._focus('#pb-panel-close button, #pb-panel-close', this._reduce() ? 0 : 300);
+  }
+  _close(force) {
+    if (!force && this._dirty()) { this.setState({ dirtyOpen: true, dirtyFor: 'panel', liveMsg: 'Unsaved changes. Choose Discard Changes or Keep Editing.' }); return; }
+    const back = { add: 'add', update: 'update', email: 'email' }[this.state.panel];
+    this.setState({ panel: null, mode: null, f: null, fOrig: null, dirtyOpen: false, e: null, eFiles: [], liveMsg: 'Panel closed' });
+    this._focus(back ? '[data-tool="' + back + '"] button' : '#tabpanel-prospective-bidders .pb-open', 0);
+  }
+  _validate(f, isNew) {
+    const req = ['company', 'address', 'city', 'zip', 'first', 'last', 'email', 'phone'].concat(isNew ? ['fein'] : []);
+    const err = {}; req.forEach((k) => { if (!String(f[k] || '').trim()) err[k] = 'negative'; });
+    if (f.email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email)) err.email = 'negative';
+    return err;
+  }
+  _panelKey(e) {
+    if (this.state.dirtyOpen) return;
+    if (e.key === 'Escape') { e.preventDefault(); this._close(false); return; }
+    if (e.key === 'Tab') {
+      const f = Array.from(e.currentTarget.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), textarea:not([disabled]), summary, [tabindex="0"]')).filter((el) => el.offsetParent !== null);
+      if (!f.length) { e.preventDefault(); return; }
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  }
+
+  // ---- Responsive shell (Header, Title Bar, Tool Bar, Side Nav). Identical block on every Solicitation detail page. ----
+  componentDidUpdate() { this._viewSave(); }
+  componentDidMount() {
+    // Secondary Tool Bar height = table header row height (Kenyon 11/30/2026).
+    setTimeout(() => { const th = this._q('.pb-table-box thead tr'); const h = th ? Math.round(th.getBoundingClientRect().height) : 0; if (h && this._root) this._root.style.setProperty('--pb-head-h', h + 'px'); }, 0);
+    this._navSync();
+    if (this._root && typeof ResizeObserver !== 'undefined') {
+      this._ro = new ResizeObserver((entries) => {
+        const w = Math.round(entries[0].contentRect.width);
+        if (!w) return;
+        if (!this._measured) { this._measured = true; this.setState({ w }); return; }
+        const prevDesk = this._deskTier(this._tierOf(this.state.w));
+        const nowDesk = this._deskTier(this._tierOf(w));
+        if (prevDesk !== nowDesk) this.setState({ w, navOverlay: false });
+        else if (w !== this.state.w) this.setState({ w });
+      });
+      this._ro.observe(this._root);
+    }
+  }
+    // Side Nav show/hide (Desktop) persists across every Solicitation Details page for the whole session (Kenyon 11/16/2026).
+  // Stored in sessionStorage and in window.name (survives same-tab page loads even where sessionStorage is blocked), and broadcast so
+  // pages already open in other frames (canvas artboards) follow the change. Tablet/Phone overlay state is not persisted (hidden by default).
+  _navPrefRead() { try { const v = sessionStorage.getItem('pb-sol-sidenav'); if (v) return v; } catch (e) {} try { const m = /pbSolNav=(shown|hidden)/.exec(window.name || ''); if (m) return m[1]; } catch (e) {} return null; }
+  _navPrefWrite(v) { try { sessionStorage.setItem('pb-sol-sidenav', v); } catch (e) {} try { window.name = (window.name || '').replace(/pbSolNav=(shown|hidden);?/g, '') + 'pbSolNav=' + v + ';'; } catch (e) {} try { if (this._navBc) this._navBc.postMessage(v); } catch (e) {} }
+  _navSync() {
+    const v = this._navPrefRead(); if (v && (v !== 'hidden') !== this.state.navOpen) this.setState({ navOpen: v !== 'hidden' });
+    if (!this._navBc && typeof BroadcastChannel !== 'undefined') { try { this._navBc = new BroadcastChannel('pb-sol-sidenav'); this._navBc.onmessage = (ev) => { if (ev && (ev.data === 'shown' || ev.data === 'hidden')) this.setState({ navOpen: ev.data === 'shown' }); }; } catch (e) {} }
+    if (!this._navFocus) { this._navFocus = () => { const x = this._navPrefRead(); if (x && (x === 'shown') !== this.state.navOpen) this.setState({ navOpen: x === 'shown' }); }; try { window.addEventListener('focus', this._navFocus); window.addEventListener('pageshow', this._navFocus); } catch (e) {} }
+  }
+  componentWillUnmount() { if (this._navBc) { try { this._navBc.close(); } catch (e) {} } if (this._navFocus) { try { window.removeEventListener('focus', this._navFocus); window.removeEventListener('pageshow', this._navFocus); } catch (e) {} } if (this._ro) this._ro.disconnect(); }
+  _tierOf(w) { return w >= 1440 ? 'widescreen' : w >= 1024 ? 'desktop' : w >= 768 ? 'tablet' : 'phone'; }
+  _deskTier(t) { return t === 'widescreen' || t === 'desktop'; }
+  _q(sel) { return this._root ? this._root.querySelector(sel) : null; }
+  _toggleNav() {
+    if (this._deskTier(this._tierOf(this.state.w))) {
+      const open = !this.state.navOpen;
+      this._navPrefWrite(open ? 'shown' : 'hidden');
+      this.setState({ navOpen: open, liveMsg: open ? 'Side navigation shown' : 'Side navigation hidden' });
+    } else if (this.state.navOverlay) {
+      this._closeOverlay(true);
+    } else {
+      this.setState({ navOverlay: true, liveMsg: 'Side navigation opened' });
+      setTimeout(() => { const el = this._q('#solicitation-side-nav a[aria-selected="true"]') || this._q('#solicitation-side-nav a'); if (el) el.focus(); }, 0);
+    }
+  }
+  _closeOverlay(returnFocus) {
+    if (!this.state.navOverlay) return;
+    this.setState({ navOverlay: false, liveMsg: 'Side navigation closed' });
+    if (returnFocus) setTimeout(() => { const t = this._q('[aria-controls="solicitation-side-nav"]'); if (t) t.focus(); }, 0);
+  }
+  _overlayKey(e) {
+    if (this._deskTier(this._tierOf(this.state.w)) || !this.state.navOverlay) return;
+    if (e.key === 'Escape') { e.preventDefault(); this._closeOverlay(true); return; }
+    if (e.key === 'Tab') {
+      const f = Array.from(e.currentTarget.querySelectorAll('a[href]:not([tabindex="-1"]), button:not([disabled]), [tabindex="0"]'));
+      if (!f.length) { e.preventDefault(); return; }
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  }
+  shellVals() {
+    const tier = this._tierOf(this.state.w || 1440);
+    const desk = this._deskTier(tier);
+    const open = desk ? this.state.navOpen : !!this.state.navOverlay;
+    if (!this._rootRef) this._rootRef = (el) => { this._root = el; };
+    return {
+      tier, rootRef: this._rootRef,
+      navOpen: open, navMode: desk ? 'desk' : 'overlay', navOpenAttr: open ? 'true' : 'false',
+      mainInert: !desk && open ? '' : undefined,
+      toggleNav: () => this._toggleNav(),
+      closeNav: () => this._closeOverlay(false),
+      scrimClose: () => this._closeOverlay(true),
+      overlayKey: (e) => this._overlayKey(e)
+    };
+  }
+
+  renderVals() {
+    const s = this.state;
+    const { editing, d, sort, sel } = s;
+    const onOff = (c) => (c && typeof c === 'object' && 'target' in c ? !!c.target.checked : !!c);
+    const val = (e) => this._val(e);
+    const st = this._statuses(); const stOf = (v) => st.find((x) => x.value === v) || st[0];
+    const isNon = (v) => v === 'nonbidder' || v === 'nocomm';
+
+    // ---- Rows ----
+    const prebidText = { attended: 'Attended', not: 'Did not attend' };
+    const keyOf = { vendor: (r) => r.company.toLowerCase(), type: (r) => r.type, status: (r) => st.findIndex((x) => x.value === r.status), prebid: (r) => r.prebid, date: (r) => r.dateAdded.slice(6) + r.dateAdded.slice(0, 5), vbid: (r) => r.vbid };
+    const pbFK = { status: (r) => r.status, type: (r) => r.type, prebid: (r) => r.prebid };
+    const pbFG = [
+      { key: 'status', label: 'Status', opts: st.map((x) => [x.value, x.label]) },
+      { key: 'type', label: 'Type', opts: Array.from(new Set(d.bidders.map((r) => r.type))).map((t) => [t, t]) },
+      { key: 'prebid', label: 'Pre-Bid Meeting', opts: [['attended', 'Attended'], ['not', 'Did not attend']] }
+    ];
+    // ---- Search + Filter by (Kenyon 11/25/2026: every table page has search, Filter by and Columns). Faceted counts: each group's counts respect the other groups and the search. ----
+    const tF = s.filters || {}; const tHas = (g) => Object.keys(tF[g] || {}).some((k) => tF[g][k]);
+    const tq = String(s.query || '').trim().toLowerCase();
+    const tMatch = (r, skip) => (!tq || (r.company + ' ' + r.first + ' ' + r.last + ' ' + r.email).toLowerCase().includes(tq)) && Object.keys(pbFK).every((g) => g === skip || !tHas(g) || tF[g][pbFK[g](r)]);
+    const tTog = (g, k) => (c) => this.setState({ filters: { ...(this.state.filters || {}), [g]: { ...((this.state.filters || {})[g] || {}), [k]: onOff(c) } } });
+    const tGroups = pbFG.map((g) => ({ key: g.key, label: g.label, items: g.opts.map(([k, l]) => ({ key: k, label: l, count: d.bidders.filter((r) => tMatch(r, g.key) && pbFK[g.key](r) === k).length, checked: !!(tF[g.key] || {})[k], onToggle: tTog(g.key, k) })) }));
+    const tCount = Object.keys(tF).reduce((n, g) => n + Object.keys(tF[g] || {}).filter((k) => tF[g][k]).length, 0);
+    const filtering = !!tq || tCount > 0;
+    let list = d.bidders.filter((r) => tMatch(r, null));
+    if (sort.key) { const k = keyOf[sort.key]; list.sort((a, b) => (k(a) < k(b) ? -1 : k(a) > k(b) ? 1 : 0) * (sort.dir === 'ascending' ? 1 : -1)); }
+    const zebra = (arr) => (arr || []).map((x, i) => ({ ...x, alt: i % 2 === 1 ? 'true' : 'false' }));
+    const rows = zebra(list).map((r) => {
+      const x = stOf(r.status);
+      return {
+        ...r, selected: !!sel[r.id], selectLabel: 'Select ' + r.company,
+        cityState: r.city + ', ' + r.state, contact: r.first + ' ' + r.last,
+        status: x.label, statusAria: 'Status: ' + x.label,
+        statusChip: { style: { background: 'transparent', backgroundColor: 'transparent', borderColor: 'transparent', '--chip-dot': x.dot } },
+        prebidText: prebidText[r.prebid],
+        toggle: (c) => { const next = { ...this.state.sel, [r.id]: onOff(c) }; if (!next[r.id]) delete next[r.id]; this.setState({ sel: next }); },
+        rowOpen: (e) => { if (e && e.target && e.target.closest && e.target.closest('button, input, label, a, [role="checkbox"]')) return; this._openDetails(r); },
+        open: () => this._openDetails(r)
+      };
+    });
+    const sortBy = {}, sortAria = {};
+    const sortNames = { vendor: 'Vendor', type: 'Type', status: 'Status', prebid: 'Pre-Bid Meeting', date: 'Date Added', vbid: 'VBID' };
+    Object.keys(sortNames).forEach((k) => {
+      sortAria[k] = sort.key === k ? sort.dir : 'none';
+      sortBy[k] = () => { const dir = sort.key === k && sort.dir === 'ascending' ? 'descending' : 'ascending'; this.setState({ sort: { key: k, dir }, liveMsg: 'Prospective bidders sorted by ' + sortNames[k] + ', ' + dir }); };
+    });
+    const selIds = d.bidders.filter((b) => sel[b.id]).map((b) => b.id);
+    const selCount = selIds.length;
+
+    // ---- Tool Bar ----
+    const openAdd = () => this._open('add', { mode: 'search', vq: '', vPick: null, f: null }, 'Add Prospective Bidder panel opened');
+    const toolbarTools = editing ? [
+      ...(selCount ? [
+        { key: 'selcount', type: 'text', label: selCount + ' selected' },
+        { key: 'update', type: 'button', label: 'Update Status', keep: 6, onClick: () => this._open('update', { u: { status: '', comment: '' } }, 'Update Status panel opened'), haspopup: 'dialog', controls: 'pb-panel', expanded: s.panel === 'update' }
+      ] : []),
+      { key: 'add', type: 'button', label: 'Add Bidder', icon: 'plus', keep: 7, onClick: openAdd, haspopup: 'dialog', controls: 'pb-panel', expanded: s.panel === 'add' }
+    ] : [
+      // Send Email is immediate, so it is a Read Only action (Kenyon 11/16/2026): no emailing a list with unsaved changes.
+      { key: 'email', type: 'button', label: 'Send Email', icon: 'mail', keep: 7, onClick: () => this._open('email', { e: this._email(0), eFiles: [] }, 'Send Email panel opened'), haspopup: 'dialog', controls: 'pb-panel', expanded: s.panel === 'email' }
+    ];
+    const titleOutputs = [
+      { key: 'reasons', label: 'Status Reasons Report', aria: 'Status Reasons Report', icon: 'external-link', onClick: () => this.setState({ liveMsg: 'Status Reasons Report (prototype: report not shown)' }) },
+      { key: 'exportpb', label: 'Export Bidders', aria: 'Export Prospective Bidders', icon: 'download', onClick: () => this.setState({ liveMsg: 'Export Prospective Bidders (prototype: no file)' }) }
+    ];
+
+    // ---- Form (Add step 2 / New vendor / Detail) ----
+    const f = s.f || this._blank();
+    const isNew = s.mode === 'new';
+    const isDetail = s.view === 'details';
+    const fRO = isDetail && !s.detEditing;
+    const on = {};
+    ['company', 'dba', 'fein', 'address', 'address2', 'city', 'zip', 'first', 'last', 'email', 'phone', 'ext', 'fax', 'dateAdded', 'reason', 'comment', 'state', 'country', 'type', 'status', 'prebid']
+      .forEach((k) => { on[k] = (e) => this.setState({ f: { ...this.state.f, [k]: val(e) }, err: { ...this.state.err, [k]: undefined } }); });
+    const vendor = f.vendorId ? this._directory().find((v) => v.id === f.vendorId) : null;
+    const contactOptions = vendor ? [...vendor.contacts.map((c, i) => ({ value: String(i), label: c.first + ' ' + c.last })), { value: 'new', label: 'New contact' }] : [];
+    const dup = isNew && f.company.trim() ? this._directory().find((v) => v.name.toLowerCase() === f.company.trim().toLowerCase()) : null;
+    const commit = () => {
+      const err = this._validate(f, isNew);
+      if (Object.keys(err).length) { this.setState({ err, liveMsg: Object.keys(err).length + ' required fields need attention.' }); this._focus('#pb-panel input[aria-invalid="true"]', 0); return; }
+      {
+        const id = 'b' + s.nextId; const { fein, ...rest } = f;
+        const row = { ...rest, id, vendorId: f.vendorId || 'new-' + id, vbid: '[VBID]', isNewVendor: isNew, downloads: [], addenda: [] };
+        this.setState({ d: { ...this.state.d, bidders: [...this.state.d.bidders, row] }, nextId: s.nextId + 1, panel: null, mode: null, f: null, liveMsg: f.company + ' added as a prospective bidder. Saved when you choose Save.' });
+      }
+      this._focus('[data-tool="add"] button', 0);
+    };
+
+    // ---- Vendor search ----
+    const onList = new Set(d.bidders.map((b) => b.vendorId));
+    const q = s.vq.trim().toLowerCase();
+    const vResults = this._directory().filter((v) => !q || v.name.toLowerCase().includes(q) || v.city.toLowerCase().includes(q)).map((v) => ({
+      ...v, onList: onList.has(v.id), checked: s.vPick === v.id,
+      meta: v.city + ', ' + v.state + ' • ' + (v.reg ? 'Registered' : 'Not registered') + (onList.has(v.id) ? ' • Already a prospective bidder' : ''),
+      aria: v.name + ', ' + v.city + (v.reg ? ', registered' : ', not registered') + (onList.has(v.id) ? ', already a prospective bidder' : ''),
+      pick: () => this.setState({ vPick: v.id })
+    }));
+
+    // ---- Update Status ----
+    const selNames = d.bidders.filter((b) => sel[b.id]).map((b) => b.company);
+
+    // ---- Email ----
+    const e = s.e || this._email(0);
+    // Audience per type. Prototype: RSVP and offer data are not modelled, so Pre-Bid uses everyone eligible and the survey uses status Bidder.
+    const base = d.bidders.filter((b) => b.status !== 'nocomm');
+    const aud = [base, base, base, base.filter((b) => b.status === 'bidder')];
+    const eligible = (aud[(s.e || { type: 0 }).type] || base).length;
+    const excluded = d.bidders.length - eligible;
+
+    const detB = s.view === 'details' ? (d.bidders || []).find((x) => x.id === s.detailId) : null;
+    const panelOn = !!s.panel;
+    const titles = { add: s.mode === 'search' ? 'Add Prospective Bidder' : isNew ? 'Add Prospective Bidder' : 'Add Prospective Bidder', update: 'Update Status', detail: f.company || 'Prospective Bidder', email: 'Send Email' };
+    const subs = { add: s.mode === 'search' ? 'Step 1 of 2: find a vendor' : isNew ? 'Step 2 of 2: new vendor details' : 'Step 2 of 2: bidder details', update: selCount + (selCount === 1 ? ' prospective bidder selected' : ' prospective bidders selected'), detail: 'Prospective bidder' + (f.city ? ' • ' + f.city + ', ' + f.state : ''), email: 'Prospective bidders' };
+
+    return {
+      gcls: { pbRow: { className: 'pb-trow' } },
+      ...this.shellVals(),
+      editing, readOnly: !editing, liveMsg: s.liveMsg, yes: true, two: 2, three: 3, six: 6,
+      // Page surface follows the Edit Mode of the page shown (Kenyon 12/04/2026): the details page has its own Edit Mode (same as Submissions).
+      surface: (s.view === 'details' ? s.detEditing : editing) ? 'var(--Surface-Edit-Mode)' : 'var(--Surface-L0)',
+      modeAttr: (s.view === 'details' ? s.detEditing : editing) ? 'edit' : 'read',
+      rows, noRows: rows.length === 0, sortBy, sortAria,
+      // Columns selector (Kenyon 11/20/2026: every table view). Vendor always shown.
+      show: (() => { const H = s.hidden || {}; return { contact: !H.contact, type: !H.type, status: !H.status, prebid: !H.prebid, date: !H.date, vbid: !H.vbid }; })(),
+      colCount: (editing ? 1 : 0) + 1 + ['contact', 'type', 'status', 'prebid', 'date', 'vbid'].filter((k) => !(s.hidden || {})[k]).length,
+      toolbarColumns: { items: [['vendor', 'Vendor', true], ['contact', 'Contact'], ['type', 'Type'], ['status', 'Status'], ['prebid', 'Pre-Bid Meeting'], ['date', 'Date Added'], ['vbid', 'VBID']].map(([k, l, fixed]) => ({ key: k, label: l, checked: fixed ? true : !(s.hidden || {})[k], disabled: !!fixed, onToggle: (c) => this.setState({ hidden: { ...(this.state.hidden || {}), [k]: !c }, liveMsg: l + (c ? ' column shown' : ' column hidden') }) })) },
+      // Fixed-format column widths on the header cells (colgroup inside x-import is dropped by the HTML parser). Vendor and Contact have no width and share the rest.
+      hw: { sel: { style: { width: '56px' } }, type: { style: { width: '120px' } }, status: { style: { width: '280px' } }, prebid: { style: { width: '176px' } }, date: { style: { width: '140px' } }, vbid: { style: { width: '120px' } } },
+      tableProps: { style: { minWidth: (240 + 200 + 120 + 280 + 176 + 140 + 120 + (editing ? 56 : 0)) + 'px' } },
+      emptyText: filtering && d.bidders.length ? 'No prospective bidders match the search or filters.' : editing ? 'No prospective bidders yet. Choose Add Bidder.' : 'No prospective bidders yet.',
+      toolbarSearch: { label: 'Search prospective bidders by vendor, contact or email', placeholder: 'Search vendor, contact or email...', value: s.query || '', onChange: (v) => this.setState({ query: v || '' }) },
+      toolbarFilter: { count: tCount, menuLabel: 'Filter prospective bidders', groups: tGroups, summary: tCount ? tCount + ' filters applied' : 'No filters applied', onClear: () => this.setState({ filters: { status: {}, type: {}, prebid: {} }, liveMsg: 'Filters cleared' }) },
+      allSelected: d.bidders.length > 0 && selCount === d.bidders.length,
+      toggleAll: (c) => { const all = onOff(c); const next = {}; if (all) d.bidders.forEach((b) => { next[b.id] = true; }); this.setState({ sel: next, liveMsg: all ? 'All prospective bidders selected' : 'Selection cleared' }); },
+      toolbarTools, titleOutputs,
+
+      panelOpenAttr: panelOn ? 'true' : 'false',
+      pageInert: panelOn ? '' : undefined,
+      panelInert: panelOn && !s.dirtyOpen ? undefined : '',
+      panelKey: (ev) => this._panelKey(ev),
+      panelClose: () => this._close(false),
+      pTitle: titles[s.panel] || '', pSub: subs[s.panel] || '',
+      pCloseLabel: 'Close ' + (titles[s.panel] || 'panel'),
+
+      isSearch: s.panel === 'add' && s.mode === 'search',
+      vq: s.vq, setVq: (ev) => this.setState({ vq: val(ev) }), clearVq: () => this.setState({ vq: '' }),
+      vResults, vNone: vResults.length === 0, vNoPick: !s.vPick,
+      toForm: () => { const v = this._directory().find((x) => x.id === s.vPick); if (v) { this.setState({ ...this._formFromVendor(v), liveMsg: 'Step 2 of 2: bidder details for ' + v.name }); this._focus('#pb-panel input', 0); } },
+      startNew: () => { const b = { ...this._blank(), company: s.vq.trim() }; this.setState({ mode: 'new', f: b, fOrig: JSON.stringify(b), err: {}, liveMsg: 'Step 2 of 2: new vendor details' }); this._focus('#pb-panel input', 0); },
+
+      isFormView: s.panel === 'add' && s.mode !== 'search',
+      isDetail, isNew, fRO, fEditable: !fRO,
+      showForm: true,
+      detailTabs: [{ value: 'detail', label: 'Detail' }, { value: 'downloads', label: 'Downloads' }, { value: 'addenda', label: 'Addenda' }],
+      detailTab: s.detailTab, setDetailTab: (v) => this.setState({ detailTab: val(v) }),
+      showDownloads: isDetail && s.detailTab === 'downloads', showAddenda: isDetail && s.detailTab === 'addenda',
+      dDownloads: zebra(f.downloads), dNoDownloads: !(f.downloads || []).length, dAddenda: zebra(f.addenda), dNoAddenda: !(f.addenda || []).length,
+      snapshotNote: !s.snapDismissed && isDetail && s.detEditing, snapshotPanel: !s.snapDismissed && !isNew && s.panel === 'add',
+      snapDismissBtn: [{ text: 'Dismiss', onClick: () => { try { sessionStorage.setItem('pb-snap-note', 'dismissed'); } catch (e) {} this.setState({ snapDismissed: true, liveMsg: 'Snapshot note dismissed' }); } }],
+      dupOn: !!dup, dupText: dup ? dup.name + ' (' + dup.city + ') is already in the vendor directory. Use the existing vendor instead of creating a duplicate.' : '',
+      useDup: () => { if (dup) this.setState({ ...this._formFromVendor(dup), liveMsg: 'Using existing vendor ' + dup.name }); },
+      f, on, err: s.err,
+      hasContacts: contactOptions.length > 0, contactOptions,
+      pickContact: (v) => { const k = val(v); const c = vendor && vendor.contacts[Number(k)]; this.setState({ f: { ...this.state.f, contactKey: k, ...(c ? { first: c.first, last: c.last, email: c.email, phone: c.phone } : { first: '', last: '', email: '', phone: '', ext: '', fax: '' }) } }); },
+      stateOptions: [{ value: 'CA', label: 'California' }, { value: 'AZ', label: 'Arizona' }, { value: 'NV', label: 'Nevada' }, { value: 'OR', label: 'Oregon' }, { value: 'TX', label: 'Texas' }],
+      countryOptions: [{ value: 'US', label: 'United States' }, { value: 'CA-country', label: 'Canada' }, { value: 'MX', label: 'Mexico' }],
+      typeOptions: [{ value: 'Local', label: 'Local' }, { value: 'Non-local', label: 'Non-local' }],
+      prebidItems: [{ id: 'pb-att', value: 'attended', label: 'Attended' }, { id: 'pb-not', value: 'not', label: 'Did not attend' }],
+      statusOptions: st.map((x) => ({ value: x.value, label: x.label })),
+      fNonBidder: isNon(f.status),
+      showBackToSearch: s.panel === 'add' && s.mode !== 'search',
+      backToSearch: () => this.setState({ mode: 'search', f: null, fOrig: null, err: {}, liveMsg: 'Back to vendor search' }),
+      formPrimary: commit, formPrimaryLabel: isDetail ? 'Apply' : 'Add Bidder',
+
+      isUpdate: s.panel === 'update', u: s.u, namesOpen: selNames.length <= 5 ? '' : undefined,
+      selNames, selNamesSummary: 'Selected (' + selNames.length + ')',
+      setUStatus: (v) => this.setState({ u: { ...this.state.u, status: val(v) } }),
+      setUComment: (ev) => this.setState({ u: { ...this.state.u, comment: val(ev) } }),
+      uNonBidder: isNon(s.u.status), uNoStatus: !s.u.status,
+      applyUpdate: () => {
+        const u = this.state.u; const label = stOf(u.status).label;
+        this.setState({ d: { ...this.state.d, bidders: this.state.d.bidders.map((b) => (this.state.sel[b.id] ? { ...b, status: u.status, comment: isNon(u.status) ? u.comment : b.comment } : b)) }, panel: null, sel: {}, liveMsg: selCount + ' prospective bidders set to ' + label + '. Saved when you choose Save.' });
+        this._focus('[data-tool="add"] button', 0);
+      },
+
+      isEmail: s.panel === 'email', e, eErr: s.eErr,
+      emailTypeCards: this._emailTypes().map((t, i) => ({ key: 't' + i, label: t.label, desc: t.who + ' ' + aud[i].length + (aud[i].length === 1 ? ' recipient.' : ' recipients.'), aria: t.label + ', ' + aud[i].length + ' recipients', checked: e.type === i, pick: () => this.setState({ e: { ...this._email(i), extra: '' }, eErr: {} }) })),
+      isCustom: e.type === 0, isReminder: e.type !== 0,
+      emailTo: 'Prospective Bidders (' + eligible + ' of ' + d.bidders.length + (excluded ? '; ' + excluded + ' excluded' : '') + ')',
+      reminderText: this._emailTypes()[e.type].sys,
+      setSubject: (ev) => this.setState({ e: { ...this.state.e, subject: val(ev) }, eErr: {} }),
+      setMessage: (ev) => this.setState({ e: { ...this.state.e, message: val(ev) } }),
+      setExtra: (ev) => this.setState({ e: { ...this.state.e, extra: val(ev) } }),
+      eFiles: s.eFiles,
+      addAttach: (files) => this.setState({ eFiles: [...this.state.eFiles, ...Array.from(files || []).map((x, i) => ({ id: 'att' + Date.now() + i, name: x.name, status: 'default' }))] }),
+      removeAttach: (file) => this.setState({ eFiles: this.state.eFiles.filter((x) => x.id !== (file && file.id)) }),
+      emailCountText: eligible + (eligible === 1 ? ' recipient' : ' recipients'),
+      noRecipients: eligible === 0,
+      sendEmail: () => {
+        const cur = this.state.e;
+        if (!cur.subject.trim() || (cur.type === 0 && !cur.message.trim())) { this.setState({ eErr: { subject: cur.subject.trim() ? undefined : 'negative' }, liveMsg: 'Subject' + (cur.type === 0 ? ' and message are' : ' is') + ' required.' }); return; }
+        this.setState({ panel: null, e: null, eFiles: [], liveMsg: this._emailTypes()[cur.type].label + ' sent to ' + eligible + ' prospective bidders.' });
+        this._focus('[data-tool="email"] button', 0);
+      },
+
+      dirtyOpen: s.dirtyOpen,
+      dirtyStay: () => this.setState({ dirtyOpen: false, liveMsg: 'Returned to editing' }),
+      dirtyDiscard: () => { if (this.state.dirtyFor === 'details') { const nk = this._pendingNav; this._pendingNav = null; if (nk === 'cancel') this.setState({ detEditing: false, f: JSON.parse(this.state.fOrig), err: {}, dirtyOpen: false, dirtyFor: null, liveMsg: 'Edit Mode off. Changes discarded.' }); else this._leaveDetails(true); } else this._close(true); },
+      dirtyWhere: s.dirtyFor === 'details' ? (f.company || 'Prospective Bidder') : (titles[s.panel] || ''),
+      dirtyText: s.dirtyFor === 'details' ? 'Your changes to this prospective bidder have not been saved. Discard them, or keep editing.' : 'Your changes in ' + (titles[s.panel] || 'this panel') + ' have not been applied. Discard them, or keep editing.',
+      // ---- Prospective Bidder Details (Kenyon 12/04/2026) ----
+      isList: s.view !== 'details', isDetails: s.view === 'details', detEditing: !!s.detEditing,
+      detTitle: detB ? detB.company : '', detSubtitle: detB ? 'VBID ' + detB.vbid : '', detMainLabel: detB ? 'Prospective bidder details, ' + detB.company : '',
+      detStatus: detB ? { label: stOf(detB.status).label, dot: stOf(detB.status).dot, ariaPrefix: 'Bidder status' } : null,
+      detTools: [],
+      backFromDetails: () => this._leaveDetails(false),
+      navSelect: (k) => { this._closeOverlay(false); if (k === 'prospective-bidders' && this.state.view === 'details') this._leaveDetails(false); },
+      detStartEdit: () => { const b = (this.state.d.bidders || []).find((x) => x.id === this.state.detailId); if (!b) return; this.setState({ detEditing: true, f: { ...b }, fOrig: JSON.stringify(b), err: {}, liveMsg: 'Edit Mode on' }); },
+      detCancel: () => { if (this._detDirty()) { this._pendingNav = 'cancel'; this.setState({ dirtyOpen: true, dirtyFor: 'details', liveMsg: 'Unsaved changes. Choose Discard Changes or Keep Editing.' }); return; } this.setState({ detEditing: false, f: s.fOrig ? JSON.parse(s.fOrig) : this.state.f, err: {}, liveMsg: 'Edit Mode off.' }); },
+      detSave: () => { const ff = this.state.f; const er = this._validate(ff, false); if (Object.keys(er).length) { this.setState({ err: er, liveMsg: Object.keys(er).length + ' required fields need attention.' }); this._focus('#tabpanel-prospective-bidder-details input[aria-invalid="true"]', 0); return; }
+        const upd = (list) => (list || []).map((b) => (b.id === this.state.detailId ? { ...b, ...ff } : b));
+        this._snapshot = { ...(this._snapshot || this.state.d), bidders: upd((this._snapshot || this.state.d).bidders) };
+        this.setState({ d: { ...this.state.d, bidders: upd(this.state.d.bidders) }, detEditing: false, fOrig: JSON.stringify(ff), err: {}, liveMsg: 'Edit Mode off. ' + ff.company + ' saved.' }); },
+      dlCount: (f.downloads || []).length, adCount: (f.addenda || []).length, whenCol: { style: { width: '200px' } },
+
+      // Secondary Tool Bar (bidder settings) (Kenyon 11/30/2026): same Toggle in both modes, disabled in Read Only.
+      ynLabels: { offLabel: 'No', onLabel: 'Yes' }, publicOn: !!d.publicList,
+      setPublic: (c) => this.setState({ d: { ...this.state.d, publicList: onOff(c) }, liveMsg: 'Show list on public site: ' + (onOff(c) ? 'Yes' : 'No') }),
+
+      // Mode: Add and Update Status are edit-only and saved together with Save; Cancel restores the snapshot (Kenyon 11/16/2026).
+      startEdit: () => { this._snapshot = this.state.d; this.setState({ editing: true, sel: {}, panel: null, liveMsg: 'Edit Mode on' }); },
+      cancelEdit: () => this.setState({ editing: false, d: this._snapshot || this.state.d, sel: {}, panel: null, liveMsg: 'Edit Mode off. Changes discarded.' }),
+      saveEdit: () => { this._snapshot = this.state.d; this.setState({ editing: false, sel: {}, panel: null, liveMsg: 'Edit Mode off. Changes saved.' }); }
+    };
+  }
+}
+</script>
+</body>
+</html>

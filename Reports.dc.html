@@ -1,0 +1,588 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--Text-Primary:#1a1a1a;--Text-Secondary:#404040;--Text-Tertiary:#666666;--Text-Subtle:#808080;--Text-Primary-Inverse:#e5e5e5;--Text-Secondary-Inverse:#d1d1d1;--Text-Tertiary-Inverse:#bfbfbf;--Text-Selected:#1b3b62;--Text-Disabled:#595959;--Text-Disabled-Read-Only:#404040;--Text-Brand:#2f5c96;--Text-Brand-Subtle:#1b3b62;--Text-Link:#3355ff;--Text-Link-Hover:#2945ce;--Text-Link-Pressed:#1f349d;--Text-Required:#ba1515;--Text-Attention:#daa20b;--Text-Warning:#954e08;--Text-Negative:#ba1515;--Text-Negative-Hover:#7a1f1f;--Text-Negative-Pressed:#491717;--Text-Positive:#007c29;--Text-Primary-Static:#1a1a1a;--Text-Secondary-Static:#333333;--Text-Tertiary-Static:#666666;--Text-Primary-Inverse-Static:#e5e5e5;--Text-Secondary-Inverse-Static:#dbdbdb;--Text-Tertiary-Inverse-Static:#cccccc;--Text-Canvas-Palette-Neutral-1:#757575;--Text-Canvas-Palette-Neutral-2:#4d4d4d;--Text-Canvas-Palette-Neutral-3:#333333;--Text-Canvas-Palette-Neutral-4:#191919;--Text-Canvas-Palette-Red-1:#ee0000;--Text-Canvas-Palette-Red-2:#b50505;--Text-Canvas-Palette-Red-3:#670505;--Text-Canvas-Palette-Red-4:#2c0808;--Text-Canvas-Palette-Orange-1:#b26000;--Text-Canvas-Palette-Orange-2:#763f00;--Text-Canvas-Palette-Orange-3:#4d2900;--Text-Canvas-Palette-Orange-4:#1a0e00;--Text-Canvas-Palette-Yellow-1:#767a00;--Text-Canvas-Palette-Yellow-2:#595c00;--Text-Canvas-Palette-Yellow-3:#3b3d00;--Text-Canvas-Palette-Yellow-4:#191a00;--Text-Canvas-Palette-Green-1:#258733;--Text-Canvas-Palette-Green-2:#1f702a;--Text-Canvas-Palette-Green-3:#14481b;--Text-Canvas-Palette-Green-4:#0b280f;--Text-Canvas-Palette-Blue-1:#1f44ff;--Text-Canvas-Palette-Blue-2:#0024d9;--Text-Canvas-Palette-Blue-3:#001892;--Text-Canvas-Palette-Blue-4:#000a3c;--Text-Canvas-Palette-Purple-1:#b028ff;--Text-Canvas-Palette-Purple-2:#8300cf;--Text-Canvas-Palette-Purple-3:#510080;--Text-Canvas-Palette-Purple-4:#1c002c;--Background-Primary:#ffffff;--Background-Hover:#e5e5e5;--Background-Pressed:#dbdbdb;--Background-Neutral:#dbdbdb;--Background-Neutral-Hover:#d1d1d1;--Background-Neutral-Pressed:#b3b3b3;--Background-Selected:#d9e4fc;--Background-Focus:#ecf1fc;--Background-Subtle:#e5e5e5;--Background-Very-Subtle:#f0f0f0;--Background-Subtlest:#fafafa;--Background-Inverse:#1a1a1a;--Background-Disabled:#dbdbdb;--Background-Table-Row:#ffffff;--Background-Table-Row-Alt:#f5f5f5;--Background-Brand:#2f5c96;--Background-Brand-Alt:#445872;--Background-Brand-Hover:#1b3b62;--Background-Brand-Pressed:#153254;--Background-Brand-Subtle:#b9d0ff;--Background-Brand-Subtlest:#ecf1fc;--Background-Brand-Subtle-Hover:#d9e4fc;--Background-Brand-Subtle-Pressed:#b9d0ff;--Background-Brand-Very-Subtle:#d9e4fc;--Background-Info:#5a76ff;--Background-Info-Subtle:#d0d8ff;--Background-Attention:#ffbd0a;--Background-Attention-Hover:#daa20b;--Background-Attention-Pressed:#a17a12;--Background-Attention-Subtle:#fef2d0;--Background-Attention-Very-Subtle:#fef8e6;--Background-Attention-Subtlest:#fffbf2;--Background-Warning:#f27f0d;--Background-Warning-Hover:#c4670b;--Background-Warning-Pressed:#954e08;--Background-Warning-Subtle:#fce1c7;--Background-Warning-Very-Subtle:#fff4e9;--Background-Warning-Subtlest:#fff8f2;--Background-Negative:#ba1515;--Background-Negative-Hover:#7a1f1f;--Background-Negative-Pressed:#491717;--Background-Negative-Subtle:#f9caca;--Background-Negative-Very-Subtle:#fbeaea;--Background-Negative-Subtlest:#fdfafa;--Background-Positive:#009933;--Background-Positive-Subtle:#c4e7d0;--Background-Positive-Very-Subtle:#e0f1e6;--Background-Positive-Subtlest:#f4f9f6;--Background-Positive-Chip:#3cb665;--Background-Mono:#1a1a1a;--Background-Mono-Hover:#333333;--Background-Mono-Pressed:#4c4c4c;--Background-Inverse-Static:#1a1a1a;--Background-System-Static:#000000;--Background-Comment-Important:#f07272;--Background-Comment:#f7b06a;--Background-Project-Intake:#fce1c7;--Background-Project-Initial-Sourcing:#f9c998;--Background-Project-Solicitation:#ecf1fc;--Background-Project-Tendering:#d9e4fc;--Background-Project-Evaluation:#b9d0ff;--Background-Project-Contracting:#e0f1e6;--Background-Project-Fullfillment:#a7dcb9;--Background-Project-Payments:#70c98e;--Background-Heatmap-Red-L10:#ff6161;--Background-Heatmap-Red-L9:#ff7c7c;--Background-Heatmap-Red-L8:#ff9595;--Background-Heatmap-Red-L7:#ffa4a4;--Background-Heatmap-Red-L6:#ffb3b3;--Background-Heatmap-Red-L5:#ffc3c3;--Background-Heatmap-Red-L4:#ffd2d2;--Background-Heatmap-Red-L3:#ffe1e1;--Background-Heatmap-Red-L2:#fff0f0;--Background-Heatmap-Red-L1:#fff5f5;--Background-Heatmap-Orange-L10:#f3811c;--Background-Heatmap-Orange-L9:#f59038;--Background-Heatmap-Orange-L8:#f6a055;--Background-Heatmap-Orange-L7:#f8b071;--Background-Heatmap-Orange-L6:#f9bf8c;--Background-Heatmap-Orange-L5:#facda5;--Background-Heatmap-Orange-L4:#fcdabd;--Background-Heatmap-Orange-L3:#fde6d3;--Background-Heatmap-Orange-L2:#fef0e4;--Background-Heatmap-Orange-L1:#fef7f1;--Background-Heatmap-Yellow-L10:#fdbd00;--Background-Heatmap-Yellow-L9:#fdc41a;--Background-Heatmap-Yellow-L8:#fdca33;--Background-Heatmap-Yellow-L7:#fed14d;--Background-Heatmap-Yellow-L6:#fed766;--Background-Heatmap-Yellow-L5:#fede80;--Background-Heatmap-Yellow-L4:#fee599;--Background-Heatmap-Yellow-L3:#feebb3;--Background-Heatmap-Yellow-L2:#fff2cc;--Background-Heatmap-Yellow-L1:#fff8e6;--Background-Heatmap-Green-L10:#009933;--Background-Heatmap-Green-L9:#18a447;--Background-Heatmap-Green-L8:#30af5a;--Background-Heatmap-Green-L7:#48b96e;--Background-Heatmap-Green-L6:#60c481;--Background-Heatmap-Green-L5:#78cf95;--Background-Heatmap-Green-L4:#90daa8;--Background-Heatmap-Green-L3:#a8e5bc;--Background-Heatmap-Green-L2:#c0f0d0;--Background-Heatmap-Green-L1:#d8fae3;--Background-Heatmap-Blue-L10:#77b2ff;--Background-Heatmap-Blue-L9:#86bbff;--Background-Heatmap-Blue-L8:#95c3ff;--Background-Heatmap-Blue-L7:#a4ccff;--Background-Heatmap-Blue-L6:#b3d4ff;--Background-Heatmap-Blue-L5:#c3ddff;--Background-Heatmap-Blue-L4:#d2e5ff;--Background-Heatmap-Blue-L3:#e1eeff;--Background-Heatmap-Blue-L2:#f0f6ff;--Background-Heatmap-Blue-L1:#f5f9ff;--Background-Heatmap-Purple-L10:#9471ff;--Background-Heatmap-Purple-L9:#9e81ff;--Background-Heatmap-Purple-L8:#a78fff;--Background-Heatmap-Purple-L7:#b19eff;--Background-Heatmap-Purple-L6:#bcacff;--Background-Heatmap-Purple-L5:#c6baff;--Background-Heatmap-Purple-L4:#d1c8ff;--Background-Heatmap-Purple-L3:#ddd5ff;--Background-Heatmap-Purple-L2:#e8e3ff;--Background-Heatmap-Purple-L1:#f4f0ff;--Icon-Primary:#1a1a1a;--Icon-Secondary:#404040;--Icon-Tertiary:#666666;--Icon-Subtle:#808080;--Icon-Inverse:#e5e5e5;--Icon-Selected:#1b3b62;--Icon-Disabled:#666666;--Icon-Link:#3355ff;--Icon-Link-Hover:#2945ce;--Icon-Link-Pressed:#1f349d;--Icon-Brand:#2f5c96;--Icon-Brand-2:#1b3b62;--Icon-Neutral:#1a1a1a;--Icon-Neutral-Secondary:#333333;--Icon-Neutral-Tertiary:#4c4c4c;--Icon-Info:#3355ff;--Icon-Warning:#954e08;--Icon-Attention:#daa20b;--Icon-Negative:#ba1515;--Icon-Positive:#007c29;--Icon-Primary-Static:#1a1a1a;--Icon-Inverse-Static:#e5e5e5;--Border-Primary:#b3b3b3;--Icon-Rating:#2f5c96;--Icon-VL-Brand:#2b5926;--Icon-PB-Brand:#0a1c33;--Border-Subtle:#dbdbdb;--Border-Very-Subtle:#e5e5e5;--Border-Subtlest:#f0f0f0;--Border-Focus:#3355ff;--Border-Inverse:#ffffff;--Border-Selected:#3355ff;--Border-Disabled:#cccccc;--Border-Brand:#2f5c96;--Border-Info:#3355ff;--Border-Attention:#bd8e0f;--Border-Warning:#954e08;--Border-Negative:#e61a1a;--Border-Positive:#009933;--Border-Project-Intake:#c4670b;--Border-Project-Initial-Sourcing:#c4670b;--Border-Project-Solicitation:#1b3b62;--Border-Project-Tendering:#1b3b62;--Border-Project-Evaluation:#1b3b62;--Border-Project-Contracting:#14632e;--Border-Project-Fulfillment:#14632e;--Border-Project-Payments:#14632e;--Surface-L0:#ebebeb;--Surface-L1:#f0f0f0;--Surface-L2:#f5f5f5;--Surface-L3:#fafafa;--Surface-L4:#fafafa;--Surface-L5:#fafafa;--Surface-L6:#fafafa;--Surface-Edit-Mode:#d0d6e3;--Overlay-30:#ffffff4d;--Border-Mono:#1a1a1a;--Overlay-30-Static:#ffffff4d;--Overlay-30-Inverse:#0000004d;--Overlay-30-Inverse-Static:#0000004d;--Overlay-70:#ffffffb3;--Overlay-70-Static:#ffffffb3;--Overlay-70-Inverse:#000000b3;--Overlay-70-Inverse-Static:#000000b3;--Border-Comment-Important:#f07272;--Border-Comment:#f7b06a;--Brand-PB-Primary-Navy:#0a1c33;--Brand-PB-Primary-Blue:#0066ff;--Brand-PB-Primary-Light:#d6e0e5;--Brand-PB-Logo-Planet-Text:#ffffff;--Brand-PB-Logo-Planet-Background:#0a1c33;--Brand-PB-Logo-Bids-Background:#0066ff;--Brand-PB-Logo-Bids-Text:#ffffff;--Brand-VL-Primary-Navy:#141e2f;--Brand-VL-Primary-Blue:#5bb9eb;--Brand-VL-Primary-Green:#73c82c;--Brand-VL-Primary-Light:#797a7b;--Brand-VL-Logo-Text-Primary:#141e2f;--Brand-VL-Logo-Text-Secondary:#797a7b;--Brand-VL-Accessible-Background:#2b5926;--Brand-VL-Accessible-Text:#377b00;--Neutral-0:#ffffff;--Neutral-10:#fafafa;--Neutral-20:#f5f5f5;--Neutral-30:#f0f0f0;--Neutral-40:#ebebeb;--Neutral-50:#e5e5e5;--Neutral-75:#e0e0e0;--Neutral-100:#dbdbdb;--Neutral-125:#d6d6d6;--Neutral-150:#d1d1d1;--Neutral-200:#cccccc;--Neutral-250:#bfbfbf;--Neutral-300:#b3b3b3;--Neutral-350:#a6a6a6;--Neutral-400:#999999;--Neutral-450:#8c8c8c;--Neutral-500:#808080;--Neutral-550:#737373;--Neutral-600:#666666;--Neutral-650:#595959;--Neutral-700:#4c4c4c;--Neutral-750:#404040;--Neutral-800:#333333;--Neutral-850:#262626;--Neutral-900:#1a1a1a;--Neutral-950:#0d0d0d;--Neutral-975:#050505;--Neutral-1000:#000000;--Neutral-0--30:#ffffff4d;--Neutral-0--70:#ffffffb3;--Neutral-1000--30:#0000004d;--Neutral-1000--70:#000000b3;--Brand-50:#f3f7ff;--Brand-100:#ecf1fc;--Brand-150:#d9e4fc;--Brand-200:#b9d0ff;--Brand-250:#76a0f5;--Brand-300:#78a5ed;--Brand-400:#4380cd;--Brand-500:#2f5c96;--Brand-600:#1b3b62;--Brand-700:#153254;--Brand-800:#112945;--Brand-PB-Secondary-Yellow-25:#fffbf2;--Brand-850:#0e233c;--Brand-PB-Secondary-Blue-50:#ecf8fe;--Brand-900:#0b1a2b;--Brand-PB-Secondary-Yellow-50:#fef8e6;--Brand-950:#091523;--Brand-975:#050d16;--Brand-1000:#02080f;--Brand-PB-Secondary-Yellow-100:#fef2d0;--Brand-PB-Secondary-Blue-100:#d9f1fc;--Brand-PB-Secondary-Green-50:#f1faef;--Brand-Gravity-Black:#1c1c1c;--Brand-Gravity-Gray:#7d7d7d;--Brand-PB-Secondary-Green-100:#ddf3d9;--Brand-PB-Secondary-Green-200:#bbe7b4;--Brand-PB-Secondary-Green-300:#9adb8e;--Brand-PB-Secondary-Green-400:#7ad06a;--Brand-PB-Secondary-Green-500:#4ac43d;--Brand-PB-Secondary-Green-600:#3e9735;--Brand-PB-Secondary-Green-700:#398131;--Brand-PB-Secondary-Green-750:#377b00;--Brand-PB-Secondary-Green-800:#2b5926;--Brand-PB-Secondary-Green-850:#23471f;--Brand-PB-Secondary-Green-900:#152b12;--Brand-PB-Secondary-Green-950:#0e1d0c;--Brand-PB-Secondary-Green-1000:#070e06;--Brand-PB-Secondary-Yellow-200:#fde5a1;--Brand-PB-Secondary-Yellow-300:#fcd774;--Brand-PB-Secondary-Yellow-400:#fbca4b;--Brand-PB-Secondary-Yellow-500:#ffbd0a;--Brand-PB-Secondary-Yellow-600:#daa20b;--Brand-PB-Secondary-Yellow-650:#bd8e0f;--Brand-PB-Secondary-Yellow-700:#a17a12;--Brand-PB-Secondary-Yellow-750:#866713;--Brand-PB-Secondary-Yellow-800:#6b520f;--Brand-PB-Secondary-Yellow-850:#503e0b;--Brand-PB-Secondary-Yellow-900:#362908;--Brand-PB-Secondary-Yellow-950:#241b05;--Brand-PB-Secondary-Yellow-1000:#120e03;--Brand-PB-Secondary-Blue-200:#b3e3f9;--Brand-PB-Secondary-Blue-300:#8dd5f6;--Brand-PB-Secondary-Blue-400:#6ac8f3;--Brand-PB-Secondary-Blue-500:#33baf2;--Brand-PB-Secondary-Blue-600:#20a7df;--Brand-PB-Secondary-Blue-700:#1986b2;--Brand-PB-Secondary-Blue-750:#16759c;--Brand-PB-Secondary-Blue-800:#0f668a;--Brand-PB-Secondary-Blue-850:#0d5573;--Brand-PB-Secondary-Blue-900:#063447;--Brand-PB-Secondary-Blue-950:#05222e;--Brand-PB-Secondary-Blue-1000:#041016;--Brand-PB-Accessible-Background:#0a1c33;--Purple-100:#dcd0ff;--Purple-200:#bea9ff;--Purple-300:#a181ff;--Purple-400:#835aff;--Purple-500:#6633ff;--Purple-600:#5229ce;--Purple-700:#3f1f9d;--Purple-800:#2b166c;--Purple-900:#180c3b;--Blue-25:#eef1ff;--Blue-50:#e2e7ff;--Blue-100:#d0d8ff;--Blue-200:#a9b7ff;--Blue-300:#8196ff;--Blue-400:#5a76ff;--Blue-500:#3355ff;--Blue-600:#2945ce;--Blue-700:#1f349d;--Blue-800:#16246c;--Green-25:#f4f9f6;--Blue-900:#0c133b;--Green-50:#e0f1e6;--Green-100:#c4e7d0;--Green-150:#a7dcb9;--Green-200:#8ad1a2;--Green-250:#70c98e;--Green-300:#62c081;--Green-400:#31ad5a;--Green-500:#009933;--Green-600:#007c29;--Green-700:#14632e;--Green-800:#10361d;--Green-900:#091b0f;--Orange-25:#fff8f2;--Green-1000:#0a140d;--Orange-50:#fff4e9;--Orange-100:#fce1c7;--Orange-200:#f9c998;--Orange-300:#f7b06a;--Orange-400:#f4983b;--Orange-500:#f27f0d;--Orange-600:#c4670b;--Orange-700:#954e08;--Orange-800:#673606;--Red-25:#fdfafa;--Orange-900:#381d03;--Red-50:#fbeaea;--Red-100:#f9caca;--Red-200:#f49e9e;--Red-300:#f07272;--Red-400:#fb4949;--Red-500:#e61a1a;--Red-600:#ba1515;--Red-700:#7a1f1f;--Red-800:#491717;--Red-900:#290d0d;--Red-1000:#1d0f0f;--Orange-950:#211101;--Effects-Focus:#3355ff;--Effects-Shadow:#0909091a;--Border-Width-None:0px;--Border-Width-XS:0.5px;--Border-Width-S:1px;--Border-Width-M:1.5px;--Desktop-1920px:1920px;--Desktop-1440px:1440px;--Tablet-1024px:1024px;--Tablet-768px:768px;--Mobile-393px:393px;--Size-XS:10px;--Size-S:12px;--Size-M:14px;--Size-L:16px;--Size-XL:18px;--Size-2XL:20px;--Size-3XL:24px;--Size-4XL:28px;--Size-5XL:32px;--Size-6XL:40px;--Size-7XL:48px;--Size-8XL:56px;--Size-9XL:64px;--Size-10XL:72px;--Heading-5XL-Regular-Size:72px;--Heading-5XL-Light-Size:72px;--Heading-5XL-Semi-Bold-Size:72px;--Heading-3XL-Light-Size:56px;--Heading-3XL-Regular-Size:56px;--Heading-3XL-Semi-Bold-Size:56px;--Heading-4XL-Light-Size:64px;--Heading-4XL-Regular-Size:64px;--Heading-4XL-Semi-Bold-Size:64px;--Heading-2XL-Light-Size:48px;--Heading-2XL-Regular-Size:48px;--Heading-2XL-Semi-Bold-Size:48px;--Heading-XL-Light-Size:40px;--Heading-XL-Regular-Size:40px;--Heading-XL-Semi-Bold-Size:40px;--Heading-S-Light-Size:20px;--Heading-S-Regular-Size:20px;--Heading-S-Semi-Bold-Size:20px;--Heading-M-Light-Size:24px;--Heading-M-Regular-Size:24px;--Heading-M-Semi-Bold-Size:24px;--Heading-L-Regular-Size:32px;--Heading-L-Light-Size:32px;--Heading-L-Semi-Bold-Size:32px;--Heading-XS-Light-Size:16px;--Heading-XS-Regular-Size:16px;--Heading-XS-Semi-Bold-Size:16px;--Link-M-Semi-Bold-Size:14px;--Link-L-Semi-Bold-Size:16px;--Link-S-Semi-Bold-Size:12px;--Label-M-Semi-Bold-Size:14px;--Label-L-Semi-Bold-Size:16px;--Label-S-Semi-Bold-Size:12px;--Heading-2XS-Light-Size:14px;--Heading-2XS-Semi-Bold-Size:14px;--Heading-2XS-Regular-Size:14px;--Space-None:0px;--Border-Radius-None:0px;--Border-Radius-XS:4px;--Border-Radius-S:8px;--Border-Radius-M:12px;--Border-Radius-L:16px;--Border-Radius-XL:24px;--Border-Radius-2XL:32px;--Border-Radius-3XL:40px;--Border-Radius-4XL:48px;--Border-Radius-5XL:56px;--Border-Radius-6XL:64px;--Border-Radius-Pill:999px;--Border-Width-L:2px;--Border-Width-XL:4px;--Border-Width-2XL:8px;--Breakpoint-Width:1440px;--Family-Main:Ubuntu;--Family-Secondary:Noto Sans Mono;--Weight-Light:300;--Weight-Regular:400;--Weight-Semi-Bold:500;--Weight-Bold:700;--Heading-5XL-Light-Weight:300;--Heading-5XL-Regular-Weight:400;--Heading-5XL-Semi-Bold-Weight:500;--Heading-4XL-Light-Weight:300;--Heading-3XL-Light-Weight:300;--Heading-3XL-Regular-Weight:400;--Heading-3XL-Semi-Bold-Weight:500;--Heading-4XL-Regular-Weight:400;--Heading-4XL-Semi-Bold-Weight:500;--Heading-2XL-Light-Weight:300;--Heading-2XL-Regular-Weight:400;--Heading-2XL-Semi-Bold-Weight:500;--Heading-XL-Light-Weight:300;--Heading-XL-Regular-Weight:400;--Heading-XL-Semi-Bold-Weight:500;--Heading-L-Light-Weight:300;--Heading-M-Light-Weight:300;--Heading-S-Light-Weight:300;--Heading-S-Regular-Weight:400;--Heading-S-Semi-Bold-Weight:500;--Heading-M-Regular-Weight:400;--Heading-M-Semi-Bold-Weight:500;--Heading-L-Regular-Weight:400;--Heading-L-Semi-Bold-Weight:500;--Heading-XS-Light-Weight:300;--Heading-XS-Regular-Weight:400;--Heading-XS-Semi-Bold-Weight:500;--Text-2XL-Regular-Weight:400;--Text-XL-Regular-Weight:400;--Text-L-Regular-Weight:400;--Text-M-Regular-Weight:400;--Text-S-Regular-Weight:400;--Text-2XL-Semi-Bold-Weight:500;--Text-XL-Semi-Bold-Weight:500;--Text-L-Semi-Bold-Weight:500;--Text-M-Semi-Bold-Weight:500;--Text-S-Semi-Bold-Weight:500;--Link-L-Semi-Bold-Weight:500;--Link-M-Semi-Bold-Weight:500;--Link-S-Semi-Bold-Weight:500;--Label-L-Semi-Bold-Weight:500;--Label-M-Semi-Bold-Weight:500;--Label-S-Semi-Bold-Weight:500;--Heading-2XS-Light-Weight:300;--Heading-2XS-Regular-Weight:400;--Heading-2XS-Semi-Bold-Weight:500;--Text-XS-Regular-Weight:400;--Text-XS-Semi-Bold-Weight:500;--Line-Height-XS:12px;--Line-Height-S:16px;--Line-Height-M:20px;--Line-Height-L:24px;--Line-Height-XL:26px;--Line-Height-2XL:28px;--Line-Height-3XL:32px;--Line-Height-4XL:36px;--Line-Height-5XL:40px;--Line-Height-6XL:48px;--Line-Height-7XL:56px;--Line-Height-8XL:64px;--Line-Height-9XL:72px;--Line-Height-10XL:80px;--Heading-5XL-Regular-Line-Height:80px;--Heading-5XL-Light-Line-Height:80px;--Heading-5XL-Semi-Bold-Line-Height:80px;--Heading-3XL-Light-Line-Height:64px;--Heading-3XL-Regular-Line-Height:64px;--Heading-3XL-Semi-Bold-Line-Height:64px;--Heading-4XL-Light-Line-Height:72px;--Heading-4XL-Regular-Line-Height:72px;--Heading-4XL-Semi-Bold-Line-Height:72px;--Heading-2XL-Light-Line-Height:56px;--Heading-2XL-Regular-Line-Height:56px;--Heading-2XL-Semi-Bold-Line-Height:56px;--Heading-XL-Light-Line-Height:48px;--Heading-XL-Regular-Line-Height:48px;--Heading-XL-Semi-Bold-Line-Height:48px;--Heading-S-Light-Line-Height:28px;--Heading-S-Regular-Line-Height:28px;--Heading-S-Semi-Bold-Line-Height:28px;--Heading-M-Light-Line-Height:32px;--Heading-M-Regular-Line-Height:32px;--Heading-M-Semi-Bold-Line-Height:32px;--Heading-L-Regular-Line-Height:40px;--Heading-L-Light-Line-Height:40px;--Heading-L-Semi-Bold-Line-Height:40px;--Heading-XS-Light-Line-Height:24px;--Heading-XS-Regular-Line-Height:24px;--Heading-XS-Semi-Bold-Line-Height:24px;--Text-2XL-Regular-Line-Height:32px;--Text-XL-Regular-Line-Height:28px;--Text-L-Regular-Line-Height:24px;--Text-M-Regular-Line-Height:20px;--Text-S-Regular-Line-Height:16px;--Text-2XL-Semi-Bold-Line-Height:32px;--Text-XL-Semi-Bold-Line-Height:28px;--Text-L-Semi-Bold-Line-Height:24px;--Text-M-Semi-Bold-Line-Height:20px;--Text-S-Semi-Bold-Line-Height:16px;--Link-M-Semi-Bold-Line-Height:20px;--Link-L-Semi-Bold-Line-Height:24px;--Link-S-Semi-Bold-Line-Height:16px;--Label-M-Semi-Bold-Line-Height:20px;--Label-L-Semi-Bold-Line-Height:24px;--Label-S-Semi-Bold-Line-Height:16px;--Heading-2XS-Light-Line-Height:20px;--Heading-2XS-Semi-Bold-Line-Height:20px;--Heading-2XS-Regular-Line-Height:20px;--Letter-Spacing-XS:-1px;--Letter-Spacing-S:-0.5px;--Letter-Spacing-None:0px;--Heading-5XL-Regular-Letter-Spacing:-1px;--Heading-5XL-Light-Letter-Spacing:-1px;--Heading-5XL-Semi-Bold-Letter-Spacing:-1px;--Heading-3XL-Light-Letter-Spacing:-1px;--Heading-3XL-Regular-Letter-Spacing:-1px;--Heading-3XL-Semi-Bold-Letter-Spacing:-1px;--Heading-4XL-Light-Letter-Spacing:-1px;--Heading-4XL-Regular-Letter-Spacing:-1px;--Heading-4XL-Semi-Bold-Letter-Spacing:-1px;--Heading-2XL-Light-Letter-Spacing:-1px;--Heading-2XL-Regular-Letter-Spacing:-1px;--Heading-2XL-Semi-Bold-Letter-Spacing:-1px;--Heading-XL-Light-Letter-Spacing:-1px;--Heading-XL-Regular-Letter-Spacing:-1px;--Heading-XL-Semi-Bold-Letter-Spacing:-1px;--Heading-S-Light-Letter-Spacing:-0.5px;--Heading-S-Regular-Letter-Spacing:-0.5px;--Heading-S-Semi-Bold-Letter-Spacing:-0.5px;--Heading-M-Light-Letter-Spacing:-0.5px;--Heading-M-Regular-Letter-Spacing:-0.5px;--Heading-M-Semi-Bold-Letter-Spacing:-0.5px;--Heading-L-Regular-Letter-Spacing:-1px;--Heading-L-Light-Letter-Spacing:-1px;--Heading-L-Semi-Bold-Letter-Spacing:-1px;--Heading-XS-Light-Letter-Spacing:-0.5px;--Heading-XS-Regular-Letter-Spacing:-0.5px;--Heading-XS-Semi-Bold-Letter-Spacing:-0.5px;--Text-2XL-Regular-Letter-Spacing:0px;--Text-XL-Regular-Letter-Spacing:0px;--Text-L-Regular-Letter-Spacing:0px;--Text-M-Regular-Letter-Spacing:0px;--Text-S-Regular-Letter-Spacing:0px;--Text-2XL-Semi-Bold-Letter-Spacing:0px;--Text-XL-Semi-Bold-Letter-Spacing:0px;--Text-L-Semi-Bold-Letter-Spacing:0px;--Text-M-Semi-Bold-Letter-Spacing:0px;--Text-S-Semi-Bold-Letter-Spacing:0px;--Link-M-Semi-Bold-Letter-Spacing:0px;--Link-L-Semi-Bold-Letter-Spacing:0px;--Link-S-Semi-Bold-Letter-Spacing:0px;--Label-M-Semi-Bold-Letter-Spacing:0px;--Label-L-Semi-Bold-Letter-Spacing:0px;--Label-S-Semi-Bold-Letter-Spacing:0px;--Heading-2XS-Light-Letter-Spacing:0px;--Heading-2XS-Semi-Bold-Letter-Spacing:0px;--Heading-2XS-Regular-Letter-Spacing:0px;--Text-XS-Regular-Letter-Spacing:0px;--Text-XS-Semi-Bold-Letter-Spacing:-0.5px;--Text-2XL-Regular-Size:24px;--Text-XL-Regular-Size:20px;--Text-L-Regular-Size:16px;--Text-M-Regular-Size:14px;--Text-S-Regular-Size:12px;--Text-2XL-Semi-Bold-Size:24px;--Text-XL-Semi-Bold-Size:20px;--Text-L-Semi-Bold-Size:16px;--Text-M-Semi-Bold-Size:14px;--Text-S-Semi-Bold-Size:12px;--Text-XS-Regular-Size:10px;--Text-XS-Semi-Bold-Size:10px;--font-ubuntu:Ubuntu;--font-messina:Noto Sans Mono;--font-source-code-pro:Source Code Pro;--font-roboto:Roboto;}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Solicitation Reports</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/planetbidsgravity/tokens.css">
+<link rel="stylesheet" href="ds/planetbidsgravity/components/bundle.css">
+<script src="ds/planetbidsgravity/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+/* ◐ OVERRIDE (Kenyon 10/26/2026): Card header "Compact" variant on every card (usability testing: cards too large, too much wasted space).
+   Title: Heading M Semi Bold (24px) -> Heading S Semi Bold (20px). Header padding: Space-XL (24px) -> Space-M (12px) on all sides (top was already 12px).
+   Card top padding (Space-M 12px, stacked on the header's own 12px) removed so the header sits 12px from the card top.
+   React Card has no size/compact prop; logged in Requirements Notes > Technical requirements. */
+[data-testid="gravity-card"]{padding-top:0!important}
+[data-testid="gravity-card-header"]{padding:var(--Space-M)!important}
+[data-testid="gravity-card-title"]{font-size:var(--Heading-S-Semi-Bold-Size)!important;line-height:var(--Heading-S-Semi-Bold-Line-Height)!important;letter-spacing:var(--Heading-S-Semi-Bold-Letter-Spacing)!important;font-weight:var(--Heading-S-Semi-Bold-Weight)!important}
+/* Body font (11/16/2026): portaled Gravity Modals render under <body>, outside the page root, so they inherit the body font; without this they fell back to the browser serif. */
+body{font-family:Ubuntu,sans-serif;color:var(--Text-Primary)}
+[class*="gravity-modal-module__body"]{overflow-x:hidden}
+/* Gravity Modal in the canvas preview (11/16/2026): the Modal portals to <body> with position:fixed, which the canvas preview does not resolve to the artboard. Positioned against the body instead (the body is the artboard, 100vh), it renders the same in the preview and in Play. */
+body{position:relative;min-height:100vh}
+[class*="gravity-modal-module__overlay"]{position:absolute!important}
+[class*="gravity-modal-module__modal"]{position:absolute!important}
+body{margin:0;background:var(--Surface-L0)}
+a{color:var(--Text-Link)}a:hover{color:var(--Text-Link-Hover)}
+[data-testid="gravity-card"]{width:100%;min-width:300px;flex:1 1 auto;box-sizing:border-box}
+[data-mode="read"] [data-testid="gravity-card"]{box-shadow:0 0 4px 0 var(--Effects-Shadow),0 4px 8px 0 var(--Effects-Shadow)}
+[data-mode="edit"] [data-testid="gravity-card"]{box-shadow:0 0 6px 0 var(--Effects-Shadow),0 10px 16px 0 var(--Effects-Shadow)}
+/* Responsive shell: Side Nav pushes content at Desktop+ (hide = width 0) and is a modal overlay below the composite header at Tablet/Phone. 300ms ease-in-out; immediate with reduced motion. */
+.shell-sidenav{flex:0 0 auto;display:flex;width:260px;overflow:hidden;transition:width 300ms ease-in-out}
+.shell-sidenav[data-mode="desk"][data-open="false"]{width:0;visibility:hidden;transition:width 300ms ease-in-out,visibility 0s linear 300ms}
+.shell-sidenav[data-mode="overlay"]{position:absolute;top:0;bottom:0;left:0;z-index:20;transform:translateX(-100%);visibility:hidden;box-shadow:0 0 6px 0 var(--Effects-Shadow),0 10px 16px 0 var(--Effects-Shadow);transition:transform 300ms ease-in-out,visibility 0s linear 300ms}
+.shell-sidenav[data-mode="overlay"][data-open="true"]{transform:none;visibility:visible;transition:transform 300ms ease-in-out,visibility 0s}
+.shell-scrim{display:none}
+.shell-scrim[data-mode="overlay"]{display:block;position:absolute;inset:0;z-index:15;background:var(--Overlay-30-Inverse);opacity:0;pointer-events:none;transition:opacity 300ms ease-in-out}
+.shell-scrim[data-mode="overlay"][data-open="true"]{opacity:1;pointer-events:auto}
+@media (prefers-reduced-motion: reduce){.shell-sidenav,.shell-scrim{transition:none!important}}
+/* ---- REPORTS (Kenyon 11/27/2026) ---- */
+.rp-main{flex:1 1 auto;min-width:0;min-height:0;overflow-y:auto;overflow-x:hidden;box-sizing:border-box;display:flex;flex-direction:column;gap:var(--Space-3XL, 48px)}
+.rp-group{display:flex;flex-direction:column;gap:var(--Space-L)}
+.rp-group-h{display:flex;flex-wrap:wrap;align-items:center;gap:var(--Space-XS) var(--Space-L);padding-bottom:var(--Space-S);border-bottom:1px solid var(--Border-Subtle)}
+.rp-group-h h2{margin:0;font-size:var(--Heading-M-Semi-Bold-Size);line-height:var(--Heading-M-Semi-Bold-Line-Height);font-weight:500;color:var(--Text-Primary)}
+.rp-group-h .rp-sub{flex:1 1 280px}
+.rp-group-act{margin-left:auto;display:flex;align-items:center}
+.rp-count{font-weight:400;color:var(--Text-Secondary)}
+.rp-sub{font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary);font-weight:400}
+.rp-grid{display:flex;flex-wrap:wrap;gap:var(--Space-XL);align-items:stretch}
+.rp-cell{flex:1 1 440px;min-width:300px;display:flex}
+.rp-card{display:flex;flex-direction:column;gap:var(--Space-L);padding:0 var(--Space-L) var(--Space-L);min-width:0}
+.rp-desc{margin:0;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary)}
+.rp-sample{align-self:flex-end;font-size:var(--Text-S-Regular-Size, 12px);line-height:var(--Text-S-Regular-Line-Height, 16px);color:var(--Text-Tertiary)}
+/* Participation funnel */
+.rp-funnel{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:var(--Space-S)}
+.rp-funnel>li{flex:1 1 100px;min-width:96px;display:flex}
+.rp-funnel>li>span,.rp-funnel .rp-fstep{flex:1 1 auto}
+.rp-funnel:not(.rp-funnel-btns)>li{flex-direction:column;gap:2px;padding:var(--Space-M);border-radius:var(--Border-Radius-M);background:var(--Surface-L3);border:1px solid var(--Border-Subtle)}
+.rp-fstep{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:2px;width:100%;padding:var(--Space-M);border-radius:var(--Border-Radius-M);background:var(--Surface-L3);border:1px solid var(--Border-Subtle);cursor:pointer;font-family:Ubuntu,sans-serif}
+.rp-fstep:hover{background:var(--Background-Hover)}
+.rp-fstep[aria-pressed="true"]{border-color:var(--Border-Brand, var(--Icon-Brand));box-shadow:inset 0 0 0 1px var(--Border-Brand, var(--Icon-Brand));background:var(--Surface-L3)}
+.rp-fstep:focus-visible{outline:2px solid var(--Border-Focus);outline-offset:2px}
+.rp-fn-n{font-size:var(--Heading-S-Semi-Bold-Size);line-height:var(--Heading-S-Semi-Bold-Line-Height);font-weight:500;color:var(--Text-Primary);font-variant-numeric:tabular-nums}
+.rp-fn-l{font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Primary)}
+.rp-fn-p{font-size:var(--Text-S-Regular-Size, 12px);line-height:var(--Text-S-Regular-Line-Height, 16px);color:var(--Text-Secondary);font-variant-numeric:tabular-nums}
+/* Horizontal bar charts (sorted, single hue; values as text, never color alone) */
+.rp-chart h3{margin:0 0 var(--Space-S);font-size:var(--Heading-XS-Semi-Bold-Size);line-height:var(--Heading-XS-Semi-Bold-Line-Height);font-weight:500;color:var(--Text-Primary)}
+.rp-bars{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--Space-XS)}
+.rp-bars>li{display:grid;grid-template-columns:minmax(96px,180px) minmax(60px,1fr) 104px;align-items:center;gap:var(--Space-S)}
+.rp-bars-lg>li{grid-template-columns:minmax(120px,280px) minmax(80px,1fr) 120px;gap:var(--Space-M)}
+.rp-bl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Primary)}
+.rp-bt{position:relative;height:16px;border-radius:2px;background:var(--Border-Very-Subtle)}
+.rp-bars-lg .rp-bt{height:24px}
+.rp-bf{position:absolute;left:0;top:0;bottom:0;border-radius:2px;background:var(--Background-Brand)}
+.rp-bv{text-align:right;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Primary);font-variant-numeric:tabular-nums;white-space:nowrap}
+/* Key figures */
+.rp-kpis{margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:var(--Space-M)}
+.rp-kpis>div{display:flex;flex-direction:column;gap:2px;padding:var(--Space-M);border-radius:var(--Border-Radius-M);background:var(--Surface-L3);border:1px solid var(--Border-Subtle)}
+.rp-kpis dt{font-size:var(--Text-S-Regular-Size, 12px);line-height:var(--Text-S-Regular-Line-Height, 16px);color:var(--Text-Secondary)}
+.rp-kpis dd{margin:0;font-size:var(--Heading-XS-Semi-Bold-Size);line-height:var(--Heading-XS-Semi-Bold-Line-Height);font-weight:500;color:var(--Text-Primary);font-variant-numeric:tabular-nums}
+.rp-kpis>div[data-empty="true"] dd{color:var(--Text-Tertiary);font-weight:400}
+/* Tiles on cards: no shadow. */
+.rp-kpis-lg{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+.rp-note{display:flex;align-items:flex-start;gap:var(--Space-XS);margin:0;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary)}
+.rp-note svg{flex:0 0 auto;margin-top:2px}
+/* Saved (user-generated) cards: distinct style = 4px Brand rule on the left + "Saved report" tag with a person icon. */
+.rp-saved [data-testid="gravity-card"]{border-left:4px solid var(--Background-Brand)!important}
+.rp-tag{display:inline-flex;align-items:center;gap:var(--Space-XS);align-self:flex-start;padding:2px var(--Space-S);border-radius:var(--Border-Radius-S);background:var(--Background-Brand-Subtlest);color:var(--Text-Brand, var(--Text-Primary));font-size:var(--Text-S-Regular-Size, 12px);line-height:var(--Text-S-Regular-Line-Height, 16px);font-weight:500}
+.rp-meta{margin:0;display:flex;flex-direction:column;gap:var(--Space-XS)}
+.rp-meta>div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:var(--Space-S)}
+.rp-meta dt{font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary)}
+.rp-meta dd{margin:0;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Primary);overflow-wrap:anywhere}
+.rp-meta-row{flex-direction:row;flex-wrap:wrap;gap:var(--Space-S) var(--Space-2XL, 32px)}
+.rp-meta-row>div{grid-template-columns:auto minmax(0,1fr)}
+/* Skeleton loading (Gravity has Spinner but no Skeleton: gap). Border/Very Subtle blocks, gentle pulse; static when reduced motion is on. */
+.rp-skel{gap:var(--Space-S)!important}
+.rp-sk{display:block;height:12px;border-radius:4px;background:var(--Border-Very-Subtle);animation:rp-pulse 1.4s ease-in-out infinite}
+.rp-sk-h{height:20px}
+.rp-sk-bar{height:16px;flex:0 0 auto}
+.rp-sk-block{width:100%;height:240px;border-radius:var(--Border-Radius-M)}
+.rp-sk-gap{display:block;height:var(--Space-XS)}
+.rp-sk-row{display:flex;align-items:center;gap:var(--Space-M)}
+@keyframes rp-pulse{0%,100%{opacity:1}50%{opacity:.45}}
+@media (prefers-reduced-motion: reduce){.rp-sk{animation:none}}
+.rp-empty{flex:1 1 100%;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;gap:var(--Space-S);padding:var(--Space-2XL, 32px) var(--Space-L);border:1px dashed var(--Border-Subtle);border-radius:var(--Border-Radius-L, 12px);text-align:center;color:var(--Icon-Secondary, var(--Text-Secondary))}
+.rp-empty-h{margin:0;font-size:var(--Heading-XS-Semi-Bold-Size);line-height:var(--Heading-XS-Semi-Bold-Line-Height);font-weight:500;color:var(--Text-Primary)}
+.rp-empty-t{margin:0;max-width:520px;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary)}
+/* Full screen */
+.rp-detail{display:flex;flex-direction:column;gap:var(--Space-XL);max-width:1200px}
+.rp-dchart{display:flex;flex-direction:column;gap:var(--Space-M)}
+.rp-dchart-h{display:flex;align-items:center;justify-content:space-between;gap:var(--Space-L);padding-bottom:var(--Space-S);border-bottom:1px solid var(--Border-Subtle)}
+.rp-dchart-h h2{margin:0;font-size:var(--Heading-S-Semi-Bold-Size);line-height:var(--Heading-S-Semi-Bold-Line-Height);font-weight:500}
+.rp-switch{display:flex;gap:var(--Space-XS)}
+.rp-dcard{display:flex;min-width:0}
+.rp-part{display:flex;flex-direction:column;gap:var(--Space-XL)}
+.rp-partbar{display:flex;flex-direction:column;gap:var(--Space-S);padding:0 var(--Space-L) var(--Space-L)}
+.rp-ptwrap{display:flex;flex-direction:column;max-height:max(360px, calc(100vh - 520px));margin:0 var(--Space-L) var(--Space-L);border:1px solid var(--Border-Subtle);border-radius:var(--Border-Radius-M);overflow:hidden}
+/* A table inside a card has its own 1px Border/Subtle container with Border-Radius/M (Kenyon 11/27/2026). */
+.rp-card [data-testid="gravity-table-wrapper"]{border:1px solid var(--Border-Subtle);border-radius:var(--Border-Radius-M);overflow:auto}
+.rp-ptwrap>[data-testid="gravity-table-wrapper"]{flex:1 1 auto;min-height:0}
+.rp-part table{table-layout:fixed}
+.rp-totals td{position:sticky;bottom:0;z-index:2;font-weight:500;background:var(--Background-Subtlest)!important;border-top:1px solid var(--Border-Subtle)}
+.rp-num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.rp-right{display:block;text-align:right}
+.rp-id{font-weight:500;color:var(--Text-Primary)}
+.rp-yes{display:inline-flex;color:var(--Icon-Positive)}
+.rp-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.rp-range{position:relative;height:160px;margin:var(--Space-S) 136px 0 var(--Space-2XL, 32px)}
+.rp-range-track{position:absolute;left:0;right:0;top:6px;height:4px;border-radius:2px;background:var(--Border-Primary)}
+.rp-range-m{position:absolute;top:0;width:16px;margin-left:-8px;height:16px}
+.rp-range-dot{display:block;box-sizing:border-box;width:16px;height:16px;border-radius:50%;background:var(--Background-Brand);border:2px solid var(--Surface-L3)}
+.rp-range-dot[data-kind="median"]{background:var(--Background-Brand-Alt, var(--Background-Brand))}
+/* Labels run at 45 degrees from each point so close points do not collide (Kenyon 11/27/2026). */
+.rp-range-lbl{position:absolute;left:8px;top:24px;transform-origin:0 0;transform:rotate(45deg);font-size:var(--Text-S-Regular-Size, 12px);line-height:var(--Text-S-Regular-Line-Height, 16px);color:var(--Text-Secondary);white-space:nowrap}
+.rp-ph{box-sizing:border-box;min-height:320px;padding:var(--Space-XL);border:1px dashed var(--Border-Subtle);border-radius:var(--Border-Radius-M);background:var(--Background-Subtlest);color:var(--Text-Secondary)}
+.rp-toast{position:absolute;top:var(--Space-XL);left:50%;transform:translateX(-50%);z-index:60;display:flex;align-items:center;gap:var(--Space-S);padding:var(--Space-M) var(--Space-L);border-radius:var(--Border-Radius-S);background:var(--Background-Information-Subtle, var(--Background-Brand-Subtle));color:var(--Text-Primary);box-shadow:0 0 6px 0 var(--Effects-Shadow),0 10px 16px 0 var(--Effects-Shadow);font-size:var(--Text-M-Regular-Size)}
+.rp-toast-x{all:unset;display:flex;cursor:pointer;padding:var(--Space-XS)}
+</style>
+</helmet>
+<div ref="{{rootRef}}" data-mode="{{modeAttr}}" data-tier="{{tier}}" style="position: relative; height: 100vh; overflow: hidden; display: flex; flex-direction: column; font-family: Ubuntu, sans-serif; color: var(--Text-Primary); background: {{surface}}">
+<dc-import name="ShellHeader" tier="{{tier}}" screen-name="Solicitations" hint-size="100%,65px"></dc-import>
+<dc-import name="ShellTitleBar" editing="{{editing}}" tier="{{tier}}" section="Reports" subpage="{{subtitle}}" on-section="{{bcHome}}" outputs="{{titleOutputs}}" hint-size="100%,72px"></dc-import>
+<!-- Reports overview Tool Bar: no report controls (they show only in a report's full-screen view, Kenyon 11/27/2026). Reports has no Edit Mode. -->
+<sc-if value="{{isHome}}" hint-placeholder-val="{{true}}">
+<dc-import name="ShellToolBar" tier="{{tier}}" nav-open="{{navOpen}}" editing="{{editing}}" no-edit="{{yes}}" on-toggle-nav="{{toggleNav}}" hint-size="100%,48px"></dc-import>
+</sc-if>
+<!-- Full-screen report Tool Bar: Back to Reports + that report's own controls (Participation: search, Filter by, Columns; Ethnicity and Gender / Classification: Group, Include unspecified). -->
+<sc-if value="{{isDetail}}" hint-placeholder-val="{{false}}">
+<dc-import name="ShellToolBar" tier="{{tier}}" nav-open="{{navOpen}}" editing="{{editing}}" no-edit="{{yes}}" back-label="Back to Reports" on-back="{{goHome}}" search="{{tbSearch}}" filter="{{tbFilter}}" columns="{{tbColumns}}" settings="{{tbSettings}}" settings-no-fold="{{yes}}" on-toggle-nav="{{toggleNav}}" hint-size="100%,48px"></dc-import>
+</sc-if>
+<div style="position: relative; flex: 1 1 auto; min-height: 0; display: flex; flex-wrap: nowrap; align-items: stretch; overflow: hidden">
+<!-- Side Nav: in-flow at Desktop+, modal overlay (with scrim) at Tablet/Phone. Closes on toggle, Esc, scrim, or selecting an item. -->
+<div class="shell-sidenav" data-mode="{{navMode}}" data-open="{{navOpenAttr}}" onKeyDown="{{overlayKey}}">
+<dc-import name="ShellSideNav" active="reports" on-select="{{closeNav}}" hint-size="260px,760px"></dc-import>
+</div>
+<div class="shell-scrim" data-mode="{{navMode}}" data-open="{{navOpenAttr}}" onClick="{{scrimClose}}" aria-hidden="true"></div>
+
+<!-- ===== REPORTS OVERVIEW (Kenyon 11/27/2026): dashboard inside a single record (Gravity Pattern Library). Two card sections with sub-headers, like the Overview Description group:
+     Solicitation Reports (pre-defined; live summary on each card, "View Report" opens the full screen) and Saved Reports (user-generated; distinct style; Create Report opens the existing report builder). ===== -->
+<sc-if value="{{isHome}}" hint-placeholder-val="{{true}}">
+<main inert="{{mainInert}}" id="tabpanel-reports" role="tabpanel" aria-labelledby="sidebar-tab-reports" class="rp-main" style="padding: {{mainPad}}">
+<section class="rp-group" aria-labelledby="rp-saved-h">
+<!-- Create Report sits at the right end of the group header (Kenyon 11/27/2026); kept outside the h2 so the heading text stays "Saved Reports (n)". -->
+<div class="rp-group-h"><h2 id="rp-saved-h">Saved Reports <span class="rp-count">({{savedCount}})</span></h2><span class="rp-group-act"><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="primary" size="md" on-click="{{createReport}}">Create Report <x-import component-from-global-scope="PlanetbidsGravity.Icon" name="plus" size="md" aria-hidden="true"></x-import></x-import></span></div>
+<div class="rp-grid">
+<sc-for list="{{saved}}" as="r" hint-placeholder-count="3">
+<div class="rp-cell rp-saved">
+<x-import component-from-global-scope="PlanetbidsGravity.Card" variant="surface-l3" radius="lg" dc-props="{{savedCardProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Header"><x-import component-from-global-scope="PlanetbidsGravity.Card.Title">{{r.name}}</x-import><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="outline" size="sm" aria-label="{{r.viewLabel}}" on-click="{{r.open}}">View Report</x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Content">
+<!-- Loading state (Kenyon 11/27/2026): skeleton until the report data arrives. -->
+<sc-if value="{{r.loading}}" hint-placeholder-val="{{false}}"><div class="rp-card rp-skel" role="status" aria-busy="true"><span class="rp-vh">Loading {{r.loadName}}</span><span class="rp-sk" style="width: 70%"></span><span class="rp-sk-gap"></span><span class="rp-sk-row"><span class="rp-sk" style="width: 28%"></span><span class="rp-sk rp-sk-bar" style="width: 52%"></span></span><span class="rp-sk-row"><span class="rp-sk" style="width: 22%"></span><span class="rp-sk rp-sk-bar" style="width: 40%"></span></span><span class="rp-sk-row"><span class="rp-sk" style="width: 30%"></span><span class="rp-sk rp-sk-bar" style="width: 30%"></span></span><span class="rp-sk-row"><span class="rp-sk" style="width: 18%"></span><span class="rp-sk rp-sk-bar" style="width: 18%"></span></span><span class="rp-sk" style="width: 40%"></span></div></sc-if>
+<sc-if value="{{r.ready}}" hint-placeholder-val="{{true}}">
+<div class="rp-card">
+<span class="rp-tag"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="user" size="sm" aria-hidden="true"></x-import>Saved report • {{r.type}}</span>
+<dl class="rp-meta"><div><dt>Generated</dt><dd>{{r.when}}</dd></div><div><dt>Generated by</dt><dd>{{r.by}}</dd></div><div><dt>Includes</dt><dd>{{r.includes}}</dd></div></dl>
+</div>
+</sc-if>
+</x-import>
+</x-import>
+</div>
+</sc-for>
+<!-- Empty state (no user-generated reports). Canvas tweak: "No saved reports" (States). -->
+<sc-if value="{{savedEmpty}}" hint-placeholder-val="{{false}}"><div class="rp-empty" role="status"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="file-text" size="lg" aria-hidden="true"></x-import><p class="rp-empty-h">No saved reports</p><p class="rp-empty-t">Reports you create for this solicitation, such as staff reports or public records request responses, appear here. Select Create Report to build one.</p></div></sc-if>
+</div>
+</section>
+
+<section class="rp-group" aria-labelledby="rp-pre-h">
+<div class="rp-group-h"><h2 id="rp-pre-h">Solicitation Reports</h2><span class="rp-sub">Built-in reports, up to date. Data as of {{asOf}}.</span></div>
+<div class="rp-grid">
+<sc-for list="{{preCards}}" as="c" hint-placeholder-count="4">
+<div class="rp-cell">
+<x-import component-from-global-scope="PlanetbidsGravity.Card" variant="surface-l3" radius="lg" dc-props="{{cardProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Header"><x-import component-from-global-scope="PlanetbidsGravity.Card.Title">{{c.title}}</x-import><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="outline" size="sm" aria-label="{{c.viewLabel}}" on-click="{{c.open}}">View Report</x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Content">
+<!-- Loading state (Kenyon 11/27/2026): skeleton until the report data arrives. -->
+<sc-if value="{{c.loading}}" hint-placeholder-val="{{false}}"><div class="rp-card rp-skel" role="status" aria-busy="true"><span class="rp-vh">Loading {{c.loadName}}</span><span class="rp-sk" style="width: 70%"></span><span class="rp-sk-gap"></span><span class="rp-sk-row"><span class="rp-sk" style="width: 28%"></span><span class="rp-sk rp-sk-bar" style="width: 52%"></span></span><span class="rp-sk-row"><span class="rp-sk" style="width: 22%"></span><span class="rp-sk rp-sk-bar" style="width: 40%"></span></span><span class="rp-sk-row"><span class="rp-sk" style="width: 30%"></span><span class="rp-sk rp-sk-bar" style="width: 30%"></span></span><span class="rp-sk-row"><span class="rp-sk" style="width: 18%"></span><span class="rp-sk rp-sk-bar" style="width: 18%"></span></span><span class="rp-sk" style="width: 40%"></span></div></sc-if>
+<sc-if value="{{c.ready}}" hint-placeholder-val="{{true}}">
+<div class="rp-card">
+<p class="rp-desc">{{c.desc}}</p>
+<!-- Participation: funnel -->
+<sc-if value="{{c.isFunnel}}" hint-placeholder-val="{{false}}"><ol class="rp-funnel" aria-label="Participation funnel"><sc-for list="{{funnel}}" as="f" hint-placeholder-count="5"><li><span class="rp-fn-n">{{f.n}}</span><span class="rp-fn-l">{{f.label}}</span><span class="rp-fn-p">{{f.pct}}</span></li></sc-for></ol></sc-if>
+<!-- Bars (Ethnicity and Gender, Classification) -->
+<sc-for list="{{c.charts}}" as="ch" hint-placeholder-count="0">
+<div class="rp-chart"><h3>{{ch.title}} <span class="rp-sub">{{ch.groupLabel}}</span></h3>
+<ul class="rp-bars" aria-label="{{ch.aria}}"><sc-for list="{{ch.bars}}" as="b" hint-placeholder-count="5"><li><span class="rp-bl" title="{{b.title}}">{{b.label}}</span><span class="rp-bt"><span class="rp-bf" style="width: {{b.w}}"></span></span><span class="rp-bv">{{b.value}}</span></li></sc-for></ul>
+<sc-if value="{{ch.hasMore}}" hint-placeholder-val="{{false}}"><span class="rp-sub">{{ch.moreText}}</span></sc-if>
+</div>
+</sc-for>
+<!-- Cost Savings: key figures -->
+<sc-if value="{{c.isKpi}}" hint-placeholder-val="{{false}}">
+<dl class="rp-kpis"><sc-for list="{{kpis}}" as="k" hint-placeholder-count="6"><div data-empty="{{k.empty}}"><dt>{{k.label}}</dt><dd>{{k.value}}</dd></div></sc-for></dl>
+<p class="rp-note"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="info" size="sm" aria-hidden="true"></x-import>{{costNote}}</p>
+</sc-if>
+<span class="rp-sample">Sample data</span>
+</div>
+</sc-if>
+</x-import>
+</x-import>
+</div>
+</sc-for>
+</div>
+</section>
+</main>
+</sc-if>
+
+<!-- ===== FULL-SCREEN REPORT (sub-detail): Back to Reports; Title Bar subtitle "RFQ-00-000 • <report>"; Export and Print are Title Bar outputs. ===== -->
+<sc-if value="{{isDetail}}" hint-placeholder-val="{{false}}">
+<main inert="{{mainInert}}" id="tabpanel-reports" role="tabpanel" aria-labelledby="sidebar-tab-reports" aria-label="{{detailTitle}}" class="rp-main" style="padding: {{detailPad}}">
+<!-- Loading state for an opened report (Kenyon 11/27/2026): skeleton cards until its data arrives. -->
+<sc-if value="{{detailLoading}}" hint-placeholder-val="{{false}}">
+<div class="rp-detail" role="status" aria-busy="true"><span class="rp-vh">Loading {{detailTitle}}</span>
+<sc-for list="{{detailSkels}}" as="k" hint-placeholder-count="2">
+<x-import component-from-global-scope="PlanetbidsGravity.Card" variant="surface-l3" radius="lg" dc-props="{{cardProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Content"><div class="rp-card rp-skel" aria-hidden="true"><span class="rp-sk rp-sk-h" style="width: 24%"></span><span class="rp-sk" style="width: 60%"></span><span class="rp-sk-gap"></span><span class="rp-sk rp-sk-block"></span></div></x-import>
+</x-import>
+</sc-for>
+</div>
+</sc-if>
+<!-- Participation: funnel steps (click to filter) + full table page. -->
+<sc-if value="{{isPart}}" hint-placeholder-val="{{false}}">
+<div class="rp-part">
+<section class="rp-dcard" aria-label="Participation funnel">
+<x-import component-from-global-scope="PlanetbidsGravity.Card" variant="surface-l3" radius="lg" dc-props="{{cardProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Header"><x-import component-from-global-scope="PlanetbidsGravity.Card.Title">Participation Funnel</x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Content">
+<div class="rp-partbar"><ol class="rp-funnel rp-funnel-btns" aria-label="Participation funnel. Select a step to filter the table."><sc-for list="{{funnel}}" as="f" hint-placeholder-count="5"><li><button type="button" class="rp-fstep" aria-pressed="{{f.pressed}}" onClick="{{f.pick}}"><span class="rp-fn-n">{{f.n}}</span><span class="rp-fn-l">{{f.label}}</span><span class="rp-fn-p">{{f.pct}}</span></button></li></sc-for></ol>
+<span class="rp-sub">Select a step to filter the table. Data as of {{asOf}}. Sample data.</span></div>
+</x-import>
+</x-import>
+</section>
+<section class="rp-dcard" aria-label="Vendors">
+<x-import component-from-global-scope="PlanetbidsGravity.Card" variant="surface-l3" radius="lg" dc-props="{{cardProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Header"><x-import component-from-global-scope="PlanetbidsGravity.Card.Title">Vendors <span class="rp-count">({{ptCountText}})</span></x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Content">
+<div class="rp-ptwrap">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Wrapper" tabindex="0" role="region" aria-label="Participation by vendor">
+<x-import component-from-global-scope="PlanetbidsGravity.Table" aria-label="Participation by vendor" dc-props="{{ptTableProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Header"><x-import component-from-global-scope="PlanetbidsGravity.Table.Row">
+<sc-for list="{{ptCols}}" as="c" hint-placeholder-count="8"><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" dc-props="{{c.props}}">{{c.label}}</x-import></sc-for>
+</x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Body">
+<sc-for list="{{ptRows}}" as="r" hint-placeholder-count="10">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Row" data-alt="{{r.alt}}">
+<sc-for list="{{r.cells}}" as="cl" hint-placeholder-count="8"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><sc-if value="{{cl.isCheck}}" hint-placeholder-val="{{false}}"><span class="rp-yes"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="check-circle" size="sm" aria-hidden="true"></x-import><span class="rp-vh">Yes</span></span></sc-if><sc-if value="{{cl.isText}}" hint-placeholder-val="{{true}}"><span class="{{cl.cls}}">{{cl.v}}</span></sc-if></x-import></sc-for>
+</x-import>
+</sc-for>
+<sc-if value="{{ptNoRows}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.EmptyState" col-span="{{ptColCount}}">No vendors match the search or filters.</x-import></sc-if>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Row" data-alt="false" dc-props="{{totalsRowProps}}">
+<sc-for list="{{ptTotals}}" as="cl" hint-placeholder-count="8"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><span class="{{cl.cls}}">{{cl.v}}</span></x-import></sc-for>
+</x-import>
+</x-import>
+</x-import>
+</x-import>
+</div>
+</x-import>
+</x-import>
+</section>
+</div>
+</sc-if>
+<!-- Ethnicity and Gender / Classification: large sorted bar charts, each with a Chart / Table switch. -->
+<sc-if value="{{isBars}}" hint-placeholder-val="{{false}}">
+<div class="rp-detail">
+<sc-for list="{{detailCharts}}" as="ch" hint-placeholder-count="2">
+<section class="rp-dcard" aria-label="{{ch.title}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Card" variant="surface-l3" radius="lg" dc-props="{{cardProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Header"><x-import component-from-global-scope="PlanetbidsGravity.Card.Title">{{ch.title}}</x-import>
+<div class="rp-switch" role="group" aria-label="{{ch.switchLabel}}"><x-import component-from-global-scope="PlanetbidsGravity.ButtonChip" size="sm" is-active="{{ch.chartOn}}" aria-pressed="{{ch.chartPressed}}" on-click="{{ch.showChart}}">Chart</x-import><x-import component-from-global-scope="PlanetbidsGravity.ButtonChip" size="sm" is-active="{{ch.tableOn}}" aria-pressed="{{ch.tablePressed}}" on-click="{{ch.showTable}}">Table</x-import></div></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Content">
+<div class="rp-card">
+<p class="rp-desc">Based on {{groupCount}} {{groupLabel}}. Data as of {{asOf}}. Sample data.</p>
+<sc-if value="{{ch.chartOn}}" hint-placeholder-val="{{true}}"><ul class="rp-bars rp-bars-lg" aria-label="{{ch.aria}}"><sc-for list="{{ch.bars}}" as="b" hint-placeholder-count="8"><li><span class="rp-bl" title="{{b.title}}">{{b.label}}</span><span class="rp-bt"><span class="rp-bf" style="width: {{b.w}}"></span></span><span class="rp-bv">{{b.value}}</span></li></sc-for></ul></sc-if>
+<sc-if value="{{ch.tableOn}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Wrapper"><x-import component-from-global-scope="PlanetbidsGravity.Table" aria-label="{{ch.title}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Header"><x-import component-from-global-scope="PlanetbidsGravity.Table.Row"><x-import component-from-global-scope="PlanetbidsGravity.Table.Head">{{ch.catLabel}}</x-import><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" align="right" dc-props="{{w120}}">Count</x-import><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" align="right" dc-props="{{w120}}">Percent</x-import></x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Body"><sc-for list="{{ch.bars}}" as="b" hint-placeholder-count="8"><x-import component-from-global-scope="PlanetbidsGravity.Table.Row" data-alt="{{b.alt}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><span class="rp-id">{{b.title}}</span></x-import><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><span class="rp-num rp-right">{{b.n}}</span></x-import><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><span class="rp-num rp-right">{{b.pct}}</span></x-import></x-import></sc-for></x-import>
+</x-import></x-import>
+</sc-if>
+</div>
+</x-import>
+</x-import>
+</section>
+</sc-for>
+</div>
+</sc-if>
+<!-- Cost Savings: key figures, bid range strip, submissions vs target. -->
+<sc-if value="{{isCost}}" hint-placeholder-val="{{false}}">
+<div class="rp-detail">
+<p class="rp-sub">Data as of {{asOf}}. Sample data.</p>
+<section class="rp-dcard" aria-label="Key figures">
+<x-import component-from-global-scope="PlanetbidsGravity.Card" variant="surface-l3" radius="lg" dc-props="{{cardProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Header"><x-import component-from-global-scope="PlanetbidsGravity.Card.Title">Key Figures</x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Content">
+<div class="rp-card">
+<dl class="rp-kpis rp-kpis-lg"><sc-for list="{{kpis}}" as="k" hint-placeholder-count="6"><div data-empty="{{k.empty}}"><dt>{{k.label}}</dt><dd>{{k.value}}</dd></div></sc-for></dl>
+<x-import component-from-global-scope="PlanetbidsGravity.Alert" variant="info" heading="Savings needs a target bid amount" text="{{costNote}}"></x-import>
+</div>
+</x-import>
+</x-import>
+</section>
+<section class="rp-dcard" aria-label="Bid range">
+<x-import component-from-global-scope="PlanetbidsGravity.Card" variant="surface-l3" radius="lg" dc-props="{{cardProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Header"><x-import component-from-global-scope="PlanetbidsGravity.Card.Title">Bid range</x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Content">
+<div class="rp-card">
+<div class="rp-range" role="img" aria-label="{{rangeAria}}"><span class="rp-range-track"></span><sc-for list="{{rangeMarks}}" as="m" hint-placeholder-count="5"><span class="rp-range-m" style="left: {{m.left}}" title="{{m.title}}"><span class="rp-range-dot" data-kind="{{m.kind}}"></span><span class="rp-range-lbl">{{m.label}}</span></span></sc-for></div>
+</div>
+</x-import>
+</x-import>
+</section>
+<section class="rp-dcard" aria-label="Submissions">
+<x-import component-from-global-scope="PlanetbidsGravity.Card" variant="surface-l3" radius="lg" dc-props="{{cardProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Header"><x-import component-from-global-scope="PlanetbidsGravity.Card.Title">Submissions</x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Card.Content">
+<div class="rp-card">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Wrapper"><x-import component-from-global-scope="PlanetbidsGravity.Table" aria-label="Submissions and amounts">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Header"><x-import component-from-global-scope="PlanetbidsGravity.Table.Row"><x-import component-from-global-scope="PlanetbidsGravity.Table.Head">Vendor</x-import><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" align="right" dc-props="{{w160}}">Amount</x-import><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" align="right" dc-props="{{w160}}">vs. Lowest</x-import><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" dc-props="{{w160}}">Responsive</x-import></x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Body"><sc-for list="{{costRows}}" as="r" hint-placeholder-count="5"><x-import component-from-global-scope="PlanetbidsGravity.Table.Row" data-alt="{{r.alt}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><span class="rp-id">{{r.vendor}}</span></x-import><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><span class="rp-num rp-right">{{r.amount}}</span></x-import><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><span class="rp-num rp-right">{{r.diff}}</span></x-import><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell">{{r.resp}}</x-import></x-import></sc-for></x-import>
+</x-import></x-import>
+</div>
+</x-import>
+</x-import>
+</section>
+</div>
+</sc-if>
+<!-- Saved report: opens in full screen (the only action). Content is produced by the existing report builder (implemented 1:1); placeholder here. -->
+<sc-if value="{{isSaved}}" hint-placeholder-val="{{false}}">
+<div class="rp-detail">
+<span class="rp-tag"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="user" size="sm" aria-hidden="true"></x-import>Saved report • {{sv.type}}</span>
+<dl class="rp-meta rp-meta-row"><div><dt>Generated</dt><dd>{{sv.when}}</dd></div><div><dt>Generated by</dt><dd>{{sv.by}}</dd></div><div><dt>Includes</dt><dd>{{sv.includes}}</dd></div></dl>
+<div class="rp-ph">Report content renders here as produced by the existing Gravity report builder (implemented 1:1, not recreated in this prototype).</div>
+</div>
+</sc-if>
+</main>
+</sc-if>
+</div>
+<div aria-live="polite" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">{{liveMsg}}</div>
+<!-- Toast (Gravity Toast spec; drawn because the React ToastProvider is hook-only). -->
+<sc-if value="{{toastOpen}}" hint-placeholder-val="{{false}}">
+<div role="status" aria-live="polite" class="rp-toast"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="info" size="md" aria-hidden="true"></x-import><span>{{toastText}}</span><button type="button" aria-label="Close notification" onClick="{{closeToast}}" class="rp-toast-x"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="x" size="sm" aria-hidden="true"></x-import></button></div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;navOverlayInitial&quot;:{&quot;editor&quot;:null},&quot;loadingState&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;simulate&quot;,&quot;options&quot;:[&quot;simulate&quot;,&quot;loading&quot;,&quot;loaded&quot;],&quot;section&quot;:&quot;States&quot;,&quot;label&quot;:&quot;Loading&quot;},&quot;noSavedReports&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;States&quot;,&quot;label&quot;:&quot;No saved reports&quot;},&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:960}}">
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { navOpen: this._navPrefRead() !== 'hidden', navOverlay: !!(props && props.navOverlayInitial), w: 1440, editing: false, liveMsg: '', view: 'home', toast: null };
+  }
+  // ---- Responsive shell (Header, Title Bar, Tool Bar, Side Nav). Identical block on every Solicitation detail page. ----
+  // Tiers: Widescreen >=1440, Desktop 1024-1439, Tablet 768-1023, Phone <768 (Gravity Responsive Standards).
+  componentDidMount() {
+    this._navSync();
+    this._simLoad();
+    if (this._root && typeof ResizeObserver !== 'undefined') {
+      this._ro = new ResizeObserver((entries) => {
+        const w = Math.round(entries[0].contentRect.width);
+        if (!w) return;
+        if (!this._measured) { this._measured = true; this.setState({ w }); return; }
+        const prevDesk = this._deskTier(this._tierOf(this.state.w));
+        const nowDesk = this._deskTier(this._tierOf(w));
+        // Crossing Desktop -> Tablet hides the Side Nav; Tablet -> Desktop applies the remembered Desktop choice (navOpen).
+        if (prevDesk !== nowDesk) this.setState({ w, navOverlay: false });
+        else if (w !== this.state.w) this.setState({ w });
+      });
+      this._ro.observe(this._root);
+    }
+  }
+    // Side Nav show/hide (Desktop) persists across every Solicitation Details page for the whole session (Kenyon 11/16/2026).
+  // Stored in sessionStorage and in window.name (survives same-tab page loads even where sessionStorage is blocked), and broadcast so
+  // pages already open in other frames (canvas artboards) follow the change. Tablet/Phone overlay state is not persisted (hidden by default).
+  _navPrefRead() { try { const v = sessionStorage.getItem('pb-sol-sidenav'); if (v) return v; } catch (e) {} try { const m = /pbSolNav=(shown|hidden)/.exec(window.name || ''); if (m) return m[1]; } catch (e) {} return null; }
+  _navPrefWrite(v) { try { sessionStorage.setItem('pb-sol-sidenav', v); } catch (e) {} try { window.name = (window.name || '').replace(/pbSolNav=(shown|hidden);?/g, '') + 'pbSolNav=' + v + ';'; } catch (e) {} try { if (this._navBc) this._navBc.postMessage(v); } catch (e) {} }
+  _navSync() {
+    const v = this._navPrefRead(); if (v && (v !== 'hidden') !== this.state.navOpen) this.setState({ navOpen: v !== 'hidden' });
+    if (!this._navBc && typeof BroadcastChannel !== 'undefined') { try { this._navBc = new BroadcastChannel('pb-sol-sidenav'); this._navBc.onmessage = (ev) => { if (ev && (ev.data === 'shown' || ev.data === 'hidden')) this.setState({ navOpen: ev.data === 'shown' }); }; } catch (e) {} }
+    if (!this._navFocus) { this._navFocus = () => { const x = this._navPrefRead(); if (x && (x === 'shown') !== this.state.navOpen) this.setState({ navOpen: x === 'shown' }); }; try { window.addEventListener('focus', this._navFocus); window.addEventListener('pageshow', this._navFocus); } catch (e) {} }
+  }
+  componentWillUnmount() { (this._timers || []).forEach(clearTimeout); clearTimeout(this._dt); if (this._navBc) { try { this._navBc.close(); } catch (e) {} } if (this._navFocus) { try { window.removeEventListener('focus', this._navFocus); window.removeEventListener('pageshow', this._navFocus); } catch (e) {} } if (this._ro) this._ro.disconnect(); }
+  _tierOf(w) { return w >= 1440 ? 'widescreen' : w >= 1024 ? 'desktop' : w >= 768 ? 'tablet' : 'phone'; }
+  _deskTier(t) { return t === 'widescreen' || t === 'desktop'; }
+  _q(sel) { return this._root ? this._root.querySelector(sel) : null; }
+  _toggleNav() {
+    if (this._deskTier(this._tierOf(this.state.w))) {
+      // Desktop show/hide is remembered for the session.
+      const open = !this.state.navOpen;
+      this._navPrefWrite(open ? 'shown' : 'hidden');
+      this.setState({ navOpen: open, liveMsg: open ? 'Side navigation shown' : 'Side navigation hidden' });
+    } else if (this.state.navOverlay) {
+      this._closeOverlay(true);
+    } else {
+      this.setState({ navOverlay: true, liveMsg: 'Side navigation opened' });
+      setTimeout(() => { const el = this._q('#solicitation-side-nav a[aria-selected="true"]') || this._q('#solicitation-side-nav a'); if (el) el.focus(); }, 0);
+    }
+  }
+  _closeOverlay(returnFocus) {
+    if (!this.state.navOverlay) return;
+    this.setState({ navOverlay: false, liveMsg: 'Side navigation closed' });
+    if (returnFocus) setTimeout(() => { const t = this._q('[aria-controls="solicitation-side-nav"]'); if (t) t.focus(); }, 0);
+  }
+  _overlayKey(e) {
+    if (this._deskTier(this._tierOf(this.state.w)) || !this.state.navOverlay) return;
+    if (e.key === 'Escape') { e.preventDefault(); this._closeOverlay(true); return; }
+    if (e.key === 'Tab') {
+      // Modal overlay: keep focus inside the Side Nav while it is open.
+      const f = Array.from(e.currentTarget.querySelectorAll('a[href]:not([tabindex="-1"]), button:not([disabled]), [tabindex="0"]'));
+      if (!f.length) { e.preventDefault(); return; }
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  }
+  shellVals() {
+    const tier = this._tierOf(this.state.w || 1440);
+    const desk = this._deskTier(tier);
+    const open = desk ? this.state.navOpen : !!this.state.navOverlay;
+    if (!this._rootRef) this._rootRef = (el) => { this._root = el; };
+    return {
+      tier, rootRef: this._rootRef,
+      navOpen: open, navMode: desk ? 'desk' : 'overlay', navOpenAttr: open ? 'true' : 'false',
+      mainInert: !desk && open ? '' : undefined,
+      mainPad: tier === 'phone' ? 'var(--Space-L)' : 'var(--Space-XL)',
+      toggleNav: () => this._toggleNav(),
+      closeNav: () => this._closeOverlay(false),
+      scrimClose: () => this._closeOverlay(true),
+      overlayKey: (e) => this._overlayKey(e)
+    };
+  }
+  // ---- Reports data (Kenyon 11/27/2026). Neutral placeholders; counts are SAMPLE DATA for layout only, labelled "Sample data" on screen. ----
+  _data() {
+    if (this._d) return this._d;
+    const subs = [['Sample Vendor A', 1500000, 'Yes', 'Electronic', 'Local'], ['Sample Vendor B', 1650000, 'No decision', 'Electronic', 'Local'], ['Sample Vendor C', 1725000, 'No', 'Paper', 'Non-local'], ['Sample Vendor D', 1800000, 'No decision', 'Electronic', 'Local'], ['Sample Vendor E', 1950000, 'Withdrawn', 'Electronic', 'Non-local']];
+    const vendors = subs.map(([name, amt, resp, fmt, loc], i) => ({ name, pb: true, dl: true, bid: true, fmt, amount: amt, awarded: name === 'Sample Vendor B' || name === 'Sample Vendor D', local: loc === 'Local', certs: ['MBE, SBE', 'SBE', 'DBE, WBE', '', 'MBE, WBE, DVBE'][i] }))
+      .concat(Array.from({ length: 231 }, (_, i) => ({ name: 'Sample Vendor ' + String(i + 6).padStart(3, '0'), pb: false, dl: i % 29 === 0, bid: false, fmt: '', amount: null, awarded: false, local: i % 3 === 0, certs: ['', 'SBE', 'MBE', 'WBE', 'DBE'][i % 5] })));
+    // Category lists follow the legacy report; counts are placeholders.
+    const eth = { notified: [['Caucasian', 37], ['Hispanic', 26], ['Multi-Ethnicity', 17], ['Other', 15], ['Asian', 14], ['African-American', 13], ['Native-American', 5], ['Declined to state', 4], ['Unspecified', 105]], prospective: [['Caucasian', 2], ['Hispanic', 1], ['Asian', 1], ['Unspecified', 1]], bidders: [['Caucasian', 2], ['Hispanic', 1], ['Asian', 1], ['Unspecified', 1]], awarded: [['Caucasian', 1], ['Hispanic', 1]] };
+    const gen = { notified: [['Female', 64], ['Male', 58], ['Declined to state', 9], ['Unspecified', 105]], prospective: [['Female', 2], ['Male', 2], ['Unspecified', 1]], bidders: [['Female', 2], ['Male', 2], ['Unspecified', 1]], awarded: [['Female', 1], ['Male', 1]] };
+    const cls = [['WBE', 'Women Business Enterprise', 109], ['CADIR', 'California Department of Industrial Relations registered', 82], ['MBE', 'Minority Business Enterprise', 80], ['OSB', 'Other Small Business', 68], ['DBE', 'Disadvantaged Business Enterprise', 62], ['DVB', 'Disabled Veteran Business', 40], ['EBO', 'Equal Benefits Ordinance', 38], ['CUC', 'Certified Utility Contractor', 36], ['MIC', 'Micro Business', 32], ['SBE', 'Small Business Enterprise', 29], ['EnvS', 'Environmental Services', 25], ['FSD', 'Food Service Distributor', 25], ['Liab', 'Liability insurance on file', 22], ['PreQ', 'Prequalified', 21], ['Local', 'Local business', 16], ['RBE', 'Regional Business Enterprise', 13], ['CASoS', 'Registered with the CA Secretary of State', 13], ['BENCH', 'Bench contractor', 10]];
+    const clsBy = { notified: cls, prospective: cls.slice(0, 6).map(([c, n], i) => [c, n, [3, 2, 2, 1, 2, 1][i]]), bidders: cls.slice(0, 6).map(([c, n], i) => [c, n, [3, 2, 2, 1, 2, 1][i]]), awarded: cls.slice(0, 4).map(([c, n], i) => [c, n, [1, 1, 1, 1][i]]) };
+    const saved = [
+      { id: 'sr1', name: 'Public Records Request [PRR-0000] Response', type: 'Public records request response', when: '11/20/2026 3:12 PM', by: 'Sample User A', includes: 'Solicitation details, Prospective Bidders, Submissions (amounts), Addenda' },
+      { id: 'sr2', name: 'Bid Tabulation for [Board] Memo', type: 'Staff report', when: '11/19/2026 9:40 AM', by: 'Sample User B', includes: 'Line items, Submissions, Award recommendation' },
+      { id: 'sr3', name: 'Prospective Bidders Contact List', type: 'Staff report', when: '11/10/2026 4:05 PM', by: 'Sample User A', includes: 'Prospective Bidders (contacts)' }
+    ];
+    this._d = { vendors, eth, gen, clsBy, saved, subs };
+    return this._d;
+  }
+  // Loading (prototype): each card loads on its own; times are illustrative, not measured. Tweak "Loading": simulate | loading (always) | loaded.
+  _simLoad() {
+    const t = { participation: 700, demographics: 1600, classification: 2200, cost: 1100, sr1: 900, sr2: 1400, sr3: 2000 };
+    this._timers = Object.keys(t).map((k) => setTimeout(() => this.setState({ loaded: { ...(this.state.loaded || {}), [k]: true } }), t[k]));
+  }
+  _openReport(view, msg) {
+    this.setState({ view, liveMsg: msg, detailBusy: true });
+    clearTimeout(this._dt); this._dt = setTimeout(() => this.setState({ detailBusy: false, liveMsg: msg.replace(' opened', ' loaded') }), 900);
+  }
+  _isLoading(k) { const m = (this.props && this.props.loadingState) || 'simulate'; return m === 'loading' ? true : m === 'loaded' ? false : !(this.state.loaded || {})[k]; }
+  _money(n) { return '$' + Number(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  _bars(rows, total, limit, unspec) {
+    const list = rows.filter(([l]) => unspec || l !== 'Unspecified').map((r) => ({ label: r[0], title: r[1] && typeof r[1] === 'string' ? r[0] + ' - ' + r[1] : r[0], n: typeof r[1] === 'number' ? r[1] : r[2] })).sort((a, b) => b.n - a.n);
+    const sum = total || list.reduce((x, b) => x + b.n, 0) || 1; const max = Math.max(1, ...list.map((b) => b.n));
+    const out = list.map((b, i) => ({ ...b, alt: i % 2 === 1 ? 'true' : 'false', w: Math.max(2, Math.round((b.n / max) * 100)) + '%', pct: (Math.round((b.n / sum) * 1000) / 10).toFixed(1) + '%', value: b.n.toLocaleString('en-US') + ' (' + (Math.round((b.n / sum) * 1000) / 10).toFixed(1) + '%)' }));
+    return limit ? out.slice(0, limit) : out;
+  }
+  renderVals() {
+    const s = this.state; const { navOpen, editing, liveMsg } = s;
+    const sh = this.shellVals(); const d = this._data(); const m = (n) => this._money(n);
+    const V = d.vendors;
+    const groups = [['notified', 'Notified Vendors'], ['prospective', 'Prospective Bidders'], ['bidders', 'Submitted Bids'], ['awarded', 'Awarded']];
+    const gName = (k) => (groups.find((g) => g[0] === k) || groups[0])[1];
+    const steps = [['notified', 'Notified', V.length], ['prospective', 'Prospective bidders', V.filter((v) => v.pb).length], ['downloaded', 'Downloaded files', V.filter((v) => v.dl).length], ['bidders', 'Submitted', V.filter((v) => v.bid).length], ['awarded', 'Awarded', V.filter((v) => v.awarded).length]];
+    const funnel = steps.map(([k, label, n], i) => ({ key: k, label, n: n.toLocaleString('en-US'), pct: i === 0 ? '100%' : (Math.round((n / steps[0][2]) * 1000) / 10).toFixed(1) + '% of notified', pressed: (s.ptStage || 'notified') === k ? 'true' : 'false',
+      pick: () => this.setState({ ptStage: k, liveMsg: 'Showing ' + label.toLowerCase() }) }));
+    const now = new Date(); const fmt = (o) => new Intl.DateTimeFormat('en-US', o).format(now);
+    const asOf = fmt({ month: '2-digit', day: '2-digit', year: 'numeric' }) + ' ' + fmt({ hour: 'numeric', minute: '2-digit', timeZoneName: 'short' });
+    // Cost savings
+    const amts = d.subs.filter((x) => x[2] !== 'Withdrawn').map((x) => x[1]).sort((a, b) => a - b);
+    const median = amts.length % 2 ? amts[(amts.length - 1) / 2] : (amts[amts.length / 2 - 1] + amts[amts.length / 2]) / 2;
+    const mean = amts.reduce((a, b) => a + b, 0) / amts.length;
+    const kpis = [['Target bid amount', null], ['Award total', 516000], ['Savings', null], ['Lowest bid', amts[0]], ['Median bid', median], ['Mean bid', mean], ['Highest bid', amts[amts.length - 1]]]
+      .map(([label, v]) => ({ label, value: v == null ? 'Not available' : m(v), empty: v == null ? 'true' : 'false' }));
+    const costNote = 'Savings compares the award total with the target bid amount. Add a target bid amount in Bidding Requirements to see savings.';
+    const lo = amts[0], hi = amts[amts.length - 1]; const pos = (v) => (((v - lo) / ((hi - lo) || 1)) * 100).toFixed(1) + '%';
+    const rangeMarks = [['Lowest', lo, 'bid'], ['Median', median, 'median'], ['Mean', mean, 'median'], ['Highest', hi, 'bid']].map(([l, v, k]) => ({ left: pos(v), label: l + ' ' + m(v), title: l + ' bid ' + m(v), kind: k }));
+    const view = s.view || 'home'; const isHome = view === 'home';
+    const lm = (this.props && this.props.loadingState) || 'simulate'; const dl = !isHome && (lm === 'loading' || (lm === 'simulate' && !!s.detailBusy));
+    const pre = [
+      { key: 'participation', title: 'Participation', desc: 'How vendors moved from notification to award.', isFunnel: true, charts: [] },
+      { key: 'demographics', title: 'Ethnicity and Gender', desc: 'Notified vendors by ethnicity and gender.', charts: [{ title: 'Ethnicity', groupLabel: '(Notified Vendors)', aria: 'Ethnicity of notified vendors', bars: this._bars(d.eth.notified, null, 5, false), hasMore: true, moreText: 'Top 5 shown. View Report for all.' }, { title: 'Gender', groupLabel: '(Notified Vendors)', aria: 'Gender of notified vendors', bars: this._bars(d.gen.notified, null, 4, false), hasMore: false }] },
+      { key: 'classification', title: 'Classification', desc: 'Notified vendors by classification (certifications and registrations).', charts: [{ title: 'Top classifications', groupLabel: '(Notified Vendors)', aria: 'Top classifications of notified vendors', bars: this._bars(d.clsBy.notified, V.length, 8, true), hasMore: true, moreText: 'Top 8 of ' + d.clsBy.notified.length + ' shown. View Report for all.' }] },
+      { key: 'cost', title: 'Cost Savings', desc: 'Award and bids compared with the target bid amount.', isKpi: true, charts: [] }
+    ].map((c) => ({ ...c, isFunnel: !!c.isFunnel, isKpi: !!c.isKpi, viewLabel: 'View ' + c.title + ' report', loading: this._isLoading(c.key), ready: !this._isLoading(c.key), loadName: c.title + ' report', open: () => this._openReport(c.key, c.title + ' report opened') }));
+    const saved = (this.props && this.props.noSavedReports ? [] : d.saved).map((r) => ({ ...r, viewLabel: 'View report: ' + r.name, loading: this._isLoading(r.id), ready: !this._isLoading(r.id), loadName: r.name, open: () => this._openReport('saved:' + r.id, r.name + ' opened') }));
+    // Full screen
+    const isSaved = view.indexOf('saved:') === 0; const sv = isSaved ? d.saved.find((r) => 'saved:' + r.id === view) : null;
+    const detailTitle = isHome ? '' : isSaved ? (sv ? sv.name : 'Saved report') : ({ participation: 'Participation Report', demographics: 'Ethnicity and Gender Report', classification: 'Classification Report', cost: 'Cost Savings Report' })[view];
+    const group = s.group || {}; const unspec = s.unspec || {};
+    const grp = group[view] || 'notified'; const uns = !!unspec[view];
+    const onOff = (c) => (c && typeof c === 'object' && 'target' in c ? !!c.target.checked : !!c);
+    const tbSettings = (view === 'demographics' || view === 'classification') ? [
+      { key: 'group', type: 'menu', label: 'Group', value: grp, options: groups.map(([value, label]) => ({ value, label })), onChange: (v) => this.setState({ group: { ...(this.state.group || {}), [view]: v }, liveMsg: 'Group: ' + gName(v) }) },
+      { key: 'unspec', type: 'toggle', label: 'Include unspecified', ariaLabel: 'Include unspecified', checked: uns, onChange: (c) => this.setState({ unspec: { ...(this.state.unspec || {}), [view]: onOff(c) } }) }
+    ] : [];
+    const chartState = s.chartTab || {};
+    const mkDetail = (key, title, catLabel, rows, total) => { const tab = chartState[key] || 'chart'; return { hId: 'rp-d-' + key, title, catLabel, aria: title + ', ' + gName(grp), bars: this._bars(rows, total, 0, uns), switchLabel: title + ': show as',
+      chartOn: tab === 'chart', tableOn: tab === 'table', chartPressed: tab === 'chart' ? 'true' : 'false', tablePressed: tab === 'table' ? 'true' : 'false',
+      showChart: () => this.setState({ chartTab: { ...(this.state.chartTab || {}), [key]: 'chart' } }), showTable: () => this.setState({ chartTab: { ...(this.state.chartTab || {}), [key]: 'table' } }) }; };
+    const grpCount = { notified: V.length, prospective: V.filter((v) => v.pb).length, bidders: V.filter((v) => v.bid).length, awarded: V.filter((v) => v.awarded).length }[grp];
+    const detailCharts = view === 'demographics' ? [mkDetail('eth', 'Ethnicity', 'Ethnicity', d.eth[grp]), mkDetail('gen', 'Gender', 'Gender', d.gen[grp])]
+      : view === 'classification' ? [mkDetail('cls', 'Classifications', 'Classification', d.clsBy[grp], grpCount)] : [];
+    // Participation table
+    const F = s.ptF || {}; const hasF = (g) => Object.keys(F[g] || {}).some((k) => F[g][k]);
+    const q = String(s.ptQuery || '').trim().toLowerCase(); const stage = s.ptStage || 'notified';
+    const inStage = (v) => stage === 'notified' || (stage === 'prospective' && v.pb) || (stage === 'downloaded' && v.dl) || (stage === 'bidders' && v.bid) || (stage === 'awarded' && v.awarded);
+    const FK = { local: (v) => (v.local ? 'local' : 'nonlocal'), fmt: (v) => (v.fmt ? v.fmt.toLowerCase() : 'none') };
+    const match = (v, skip) => inStage(v) && (!q || (v.name + ' ' + v.certs).toLowerCase().includes(q)) && Object.keys(FK).every((g) => g === skip || !hasF(g) || F[g][FK[g](v)]);
+    const tog = (g, k) => (c) => this.setState({ ptF: { ...(this.state.ptF || {}), [g]: { ...((this.state.ptF || {})[g] || {}), [k]: onOff(c) } } });
+    const FG = [{ key: 'local', label: 'Location', opts: [['local', 'Local'], ['nonlocal', 'Non-local']] }, { key: 'fmt', label: 'Submission', opts: [['electronic', 'Electronic'], ['paper', 'Paper'], ['none', 'No submission']] }];
+    const fGroups = FG.map((g) => ({ key: g.key, label: g.label, items: g.opts.map(([k, l]) => ({ key: k, label: l, count: V.filter((v) => match(v, g.key) && FK[g.key](v) === k).length, checked: !!(F[g.key] || {})[k], onToggle: tog(g.key, k) })) }));
+    const fCount = Object.keys(F).reduce((n, g) => n + Object.keys(F[g] || {}).filter((k) => F[g][k]).length, 0);
+    const H = s.ptHidden || {};
+    const COLS = [['name', 'Vendor', 0, 'fixed'], ['pb', 'Prospective Bidder', 120, 'check'], ['dl', 'Downloaded Files', 120, 'check'], ['bid', 'Submitted', 104, 'check'], ['fmt', 'Format', 112], ['amount', 'Submission Amount', 168, 'money'], ['awarded', 'Awarded', 104, 'check'], ['local', 'Local', 88, 'check'], ['certs', 'Certifications', 200]];
+    const vis = COLS.filter((c) => c[3] === 'fixed' || !H[c[0]]);
+    const rowsV = V.filter((v) => match(v, null));
+    const cell = (c, v) => { const val = v[c[0]]; if (c[3] === 'check') return { isCheck: !!val, isText: !val, v: '', cls: '' }; if (c[3] === 'money') return { isCheck: false, isText: true, v: val == null ? '' : m(val), cls: 'rp-num rp-right' }; return { isCheck: false, isText: true, v: val || '', cls: c[3] === 'fixed' ? 'rp-id' : '' }; };
+    const ptRows = rowsV.slice(0, s.ptAll ? rowsV.length : 100).map((v, i) => ({ alt: i % 2 === 1 ? 'true' : 'false', cells: vis.map((c) => cell(c, v)) }));
+    const ptTotals = vis.map((c, i) => { if (i === 0) return { v: 'Totals (' + rowsV.length.toLocaleString('en-US') + ' vendors)', cls: 'rp-id' }; if (c[3] === 'check') return { v: String(rowsV.filter((v) => v[c[0]]).length), cls: 'rp-num' }; if (c[3] === 'money') return { v: m(rowsV.reduce((a, v) => a + (v.amount || 0), 0)), cls: 'rp-num rp-right' }; return { v: '', cls: '' }; });
+    return {
+      navOpen, editing, liveMsg, yes: true, surface: 'var(--Surface-L0)', modeAttr: 'read',
+      cardProps: { style: { width: '100%', flex: '1 1 auto', boxSizing: 'border-box', boxShadow: '0 0 4px var(--Effects-Shadow), 0 4px 8px var(--Effects-Shadow)' } },
+      savedCardProps: { style: { width: '100%', flex: '1 1 auto', boxSizing: 'border-box', boxShadow: '0 0 4px var(--Effects-Shadow), 0 4px 8px var(--Effects-Shadow)' } },
+      ...sh,
+      isHome, isDetail: !isHome, detailTitle, asOf,
+      subtitle: isHome ? undefined : detailTitle, bcHome: isHome ? undefined : () => this.setState({ view: 'home', liveMsg: 'Back to Reports' }),
+      titleOutputs: isHome ? [] : [
+        { key: 'export', label: 'Export Report', aria: 'Export ' + detailTitle, icon: 'download', onClick: () => this.setState({ toast: 'Export ' + detailTitle + ' (prototype: no file). Recorded in Activity.' }) },
+        { key: 'print', label: 'Print Report', aria: 'Print ' + detailTitle, icon: 'printer', onClick: () => { try { window.print(); } catch (e) {} } }
+      ],
+      goHome: () => this.setState({ view: 'home', liveMsg: 'Back to Reports' }),
+      preCards: pre, funnel, kpis, costNote, rangeMarks, rangeAria: 'Bid range from ' + m(lo) + ' to ' + m(hi) + ', median ' + m(median) + ', mean ' + m(mean),
+      saved, savedCount: saved.length, savedEmpty: saved.length === 0,
+      createReport: () => this.setState({ toast: 'Create Report opens the existing Gravity report builder (implemented 1:1).' }),
+      detailPad: sh.mainPad, ptCountText: rowsV.length.toLocaleString('en-US'),
+      detailLoading: dl, detailSkels: view === 'cost' ? [1, 2, 3] : [1, 2],
+      isPart: !dl && view === 'participation', isBars: !dl && (view === 'demographics' || view === 'classification'), isCost: !dl && view === 'cost', isSaved: !dl && isSaved, sv: sv || { type: '', when: '', by: '', includes: '' },
+      detailCharts, groupCount: (grpCount || 0).toLocaleString('en-US'), groupLabel: gName(grp),
+      tbSettings,
+      tbSearch: view === 'participation' ? { label: 'Search vendors or certifications', placeholder: 'Search vendor or certification...', value: s.ptQuery || '', onChange: (v) => this.setState({ ptQuery: v || '' }) } : undefined,
+      tbFilter: view === 'participation' ? { count: fCount, menuLabel: 'Filter vendors', groups: fGroups, summary: fCount ? fCount + ' filters applied' : 'No filters applied', onClear: () => this.setState({ ptF: {}, liveMsg: 'Filters cleared' }) } : undefined,
+      tbColumns: view === 'participation' ? { items: COLS.map(([k, l, w, kind]) => ({ key: k, label: l, checked: kind === 'fixed' ? true : !H[k], disabled: kind === 'fixed', onToggle: (c) => this.setState({ ptHidden: { ...(this.state.ptHidden || {}), [k]: !c } }) })) } : undefined,
+      ptCols: vis.map((c) => ({ label: c[1], props: { ...(c[2] ? { style: { width: c[2] + 'px' } } : { style: { minWidth: '220px' } }), ...(c[3] === 'money' ? { align: 'right' } : {}) } })),
+      ptRows, ptTotals, ptNoRows: rowsV.length === 0, ptColCount: vis.length, ptTableProps: { style: { minWidth: '1100px' } }, totalsRowProps: { className: 'rp-totals' },
+      w120: { style: { width: '120px' } }, w160: { style: { width: '160px' } },
+      costRows: d.subs.map((x, i) => ({ alt: i % 2 === 1 ? 'true' : 'false', vendor: x[0], amount: m(x[1]), diff: x[1] === lo ? 'Lowest' : '+' + m(x[1] - lo), resp: x[2] })),
+      toastOpen: !!s.toast, toastText: s.toast || '', closeToast: () => this.setState({ toast: null })
+    };
+  }
+
+}
+</script>
+</body>
+</html>
