@@ -1,0 +1,912 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--Text-Primary:#1a1a1a;--Text-Secondary:#404040;--Text-Tertiary:#666666;--Text-Subtle:#808080;--Text-Primary-Inverse:#e5e5e5;--Text-Secondary-Inverse:#d1d1d1;--Text-Tertiary-Inverse:#bfbfbf;--Text-Selected:#1b3b62;--Text-Disabled:#595959;--Text-Disabled-Read-Only:#404040;--Text-Brand:#2f5c96;--Text-Brand-Subtle:#1b3b62;--Text-Link:#3355ff;--Text-Link-Hover:#2945ce;--Text-Link-Pressed:#1f349d;--Text-Required:#ba1515;--Text-Attention:#daa20b;--Text-Warning:#954e08;--Text-Negative:#ba1515;--Text-Negative-Hover:#7a1f1f;--Text-Negative-Pressed:#491717;--Text-Positive:#007c29;--Text-Primary-Static:#1a1a1a;--Text-Secondary-Static:#333333;--Text-Tertiary-Static:#666666;--Text-Primary-Inverse-Static:#e5e5e5;--Text-Secondary-Inverse-Static:#dbdbdb;--Text-Tertiary-Inverse-Static:#cccccc;--Text-Canvas-Palette-Neutral-1:#757575;--Text-Canvas-Palette-Neutral-2:#4d4d4d;--Text-Canvas-Palette-Neutral-3:#333333;--Text-Canvas-Palette-Neutral-4:#191919;--Text-Canvas-Palette-Red-1:#ee0000;--Text-Canvas-Palette-Red-2:#b50505;--Text-Canvas-Palette-Red-3:#670505;--Text-Canvas-Palette-Red-4:#2c0808;--Text-Canvas-Palette-Orange-1:#b26000;--Text-Canvas-Palette-Orange-2:#763f00;--Text-Canvas-Palette-Orange-3:#4d2900;--Text-Canvas-Palette-Orange-4:#1a0e00;--Text-Canvas-Palette-Yellow-1:#767a00;--Text-Canvas-Palette-Yellow-2:#595c00;--Text-Canvas-Palette-Yellow-3:#3b3d00;--Text-Canvas-Palette-Yellow-4:#191a00;--Text-Canvas-Palette-Green-1:#258733;--Text-Canvas-Palette-Green-2:#1f702a;--Text-Canvas-Palette-Green-3:#14481b;--Text-Canvas-Palette-Green-4:#0b280f;--Text-Canvas-Palette-Blue-1:#1f44ff;--Text-Canvas-Palette-Blue-2:#0024d9;--Text-Canvas-Palette-Blue-3:#001892;--Text-Canvas-Palette-Blue-4:#000a3c;--Text-Canvas-Palette-Purple-1:#b028ff;--Text-Canvas-Palette-Purple-2:#8300cf;--Text-Canvas-Palette-Purple-3:#510080;--Text-Canvas-Palette-Purple-4:#1c002c;--Background-Primary:#ffffff;--Background-Hover:#e5e5e5;--Background-Pressed:#dbdbdb;--Background-Neutral:#dbdbdb;--Background-Neutral-Hover:#d1d1d1;--Background-Neutral-Pressed:#b3b3b3;--Background-Selected:#d9e4fc;--Background-Focus:#ecf1fc;--Background-Subtle:#e5e5e5;--Background-Very-Subtle:#f0f0f0;--Background-Subtlest:#fafafa;--Background-Inverse:#1a1a1a;--Background-Disabled:#dbdbdb;--Background-Table-Row:#ffffff;--Background-Table-Row-Alt:#f5f5f5;--Background-Brand:#2f5c96;--Background-Brand-Alt:#445872;--Background-Brand-Hover:#1b3b62;--Background-Brand-Pressed:#153254;--Background-Brand-Subtle:#b9d0ff;--Background-Brand-Subtlest:#ecf1fc;--Background-Brand-Subtle-Hover:#d9e4fc;--Background-Brand-Subtle-Pressed:#b9d0ff;--Background-Brand-Very-Subtle:#d9e4fc;--Background-Info:#5a76ff;--Background-Info-Subtle:#d0d8ff;--Background-Attention:#ffbd0a;--Background-Attention-Hover:#daa20b;--Background-Attention-Pressed:#a17a12;--Background-Attention-Subtle:#fef2d0;--Background-Attention-Very-Subtle:#fef8e6;--Background-Attention-Subtlest:#fffbf2;--Background-Warning:#f27f0d;--Background-Warning-Hover:#c4670b;--Background-Warning-Pressed:#954e08;--Background-Warning-Subtle:#fce1c7;--Background-Warning-Very-Subtle:#fff4e9;--Background-Warning-Subtlest:#fff8f2;--Background-Negative:#ba1515;--Background-Negative-Hover:#7a1f1f;--Background-Negative-Pressed:#491717;--Background-Negative-Subtle:#f9caca;--Background-Negative-Very-Subtle:#fbeaea;--Background-Negative-Subtlest:#fdfafa;--Background-Positive:#009933;--Background-Positive-Subtle:#c4e7d0;--Background-Positive-Very-Subtle:#e0f1e6;--Background-Positive-Subtlest:#f4f9f6;--Background-Positive-Chip:#3cb665;--Background-Mono:#1a1a1a;--Background-Mono-Hover:#333333;--Background-Mono-Pressed:#4c4c4c;--Background-Inverse-Static:#1a1a1a;--Background-System-Static:#000000;--Background-Comment-Important:#f07272;--Background-Comment:#f7b06a;--Background-Project-Intake:#fce1c7;--Background-Project-Initial-Sourcing:#f9c998;--Background-Project-Solicitation:#ecf1fc;--Background-Project-Tendering:#d9e4fc;--Background-Project-Evaluation:#b9d0ff;--Background-Project-Contracting:#e0f1e6;--Background-Project-Fullfillment:#a7dcb9;--Background-Project-Payments:#70c98e;--Background-Heatmap-Red-L10:#ff6161;--Background-Heatmap-Red-L9:#ff7c7c;--Background-Heatmap-Red-L8:#ff9595;--Background-Heatmap-Red-L7:#ffa4a4;--Background-Heatmap-Red-L6:#ffb3b3;--Background-Heatmap-Red-L5:#ffc3c3;--Background-Heatmap-Red-L4:#ffd2d2;--Background-Heatmap-Red-L3:#ffe1e1;--Background-Heatmap-Red-L2:#fff0f0;--Background-Heatmap-Red-L1:#fff5f5;--Background-Heatmap-Orange-L10:#f3811c;--Background-Heatmap-Orange-L9:#f59038;--Background-Heatmap-Orange-L8:#f6a055;--Background-Heatmap-Orange-L7:#f8b071;--Background-Heatmap-Orange-L6:#f9bf8c;--Background-Heatmap-Orange-L5:#facda5;--Background-Heatmap-Orange-L4:#fcdabd;--Background-Heatmap-Orange-L3:#fde6d3;--Background-Heatmap-Orange-L2:#fef0e4;--Background-Heatmap-Orange-L1:#fef7f1;--Background-Heatmap-Yellow-L10:#fdbd00;--Background-Heatmap-Yellow-L9:#fdc41a;--Background-Heatmap-Yellow-L8:#fdca33;--Background-Heatmap-Yellow-L7:#fed14d;--Background-Heatmap-Yellow-L6:#fed766;--Background-Heatmap-Yellow-L5:#fede80;--Background-Heatmap-Yellow-L4:#fee599;--Background-Heatmap-Yellow-L3:#feebb3;--Background-Heatmap-Yellow-L2:#fff2cc;--Background-Heatmap-Yellow-L1:#fff8e6;--Background-Heatmap-Green-L10:#009933;--Background-Heatmap-Green-L9:#18a447;--Background-Heatmap-Green-L8:#30af5a;--Background-Heatmap-Green-L7:#48b96e;--Background-Heatmap-Green-L6:#60c481;--Background-Heatmap-Green-L5:#78cf95;--Background-Heatmap-Green-L4:#90daa8;--Background-Heatmap-Green-L3:#a8e5bc;--Background-Heatmap-Green-L2:#c0f0d0;--Background-Heatmap-Green-L1:#d8fae3;--Background-Heatmap-Blue-L10:#77b2ff;--Background-Heatmap-Blue-L9:#86bbff;--Background-Heatmap-Blue-L8:#95c3ff;--Background-Heatmap-Blue-L7:#a4ccff;--Background-Heatmap-Blue-L6:#b3d4ff;--Background-Heatmap-Blue-L5:#c3ddff;--Background-Heatmap-Blue-L4:#d2e5ff;--Background-Heatmap-Blue-L3:#e1eeff;--Background-Heatmap-Blue-L2:#f0f6ff;--Background-Heatmap-Blue-L1:#f5f9ff;--Background-Heatmap-Purple-L10:#9471ff;--Background-Heatmap-Purple-L9:#9e81ff;--Background-Heatmap-Purple-L8:#a78fff;--Background-Heatmap-Purple-L7:#b19eff;--Background-Heatmap-Purple-L6:#bcacff;--Background-Heatmap-Purple-L5:#c6baff;--Background-Heatmap-Purple-L4:#d1c8ff;--Background-Heatmap-Purple-L3:#ddd5ff;--Background-Heatmap-Purple-L2:#e8e3ff;--Background-Heatmap-Purple-L1:#f4f0ff;--Icon-Primary:#1a1a1a;--Icon-Secondary:#404040;--Icon-Tertiary:#666666;--Icon-Subtle:#808080;--Icon-Inverse:#e5e5e5;--Icon-Selected:#1b3b62;--Icon-Disabled:#666666;--Icon-Link:#3355ff;--Icon-Link-Hover:#2945ce;--Icon-Link-Pressed:#1f349d;--Icon-Brand:#2f5c96;--Icon-Brand-2:#1b3b62;--Icon-Neutral:#1a1a1a;--Icon-Neutral-Secondary:#333333;--Icon-Neutral-Tertiary:#4c4c4c;--Icon-Info:#3355ff;--Icon-Warning:#954e08;--Icon-Attention:#daa20b;--Icon-Negative:#ba1515;--Icon-Positive:#007c29;--Icon-Primary-Static:#1a1a1a;--Icon-Inverse-Static:#e5e5e5;--Border-Primary:#b3b3b3;--Icon-Rating:#2f5c96;--Icon-VL-Brand:#2b5926;--Icon-PB-Brand:#0a1c33;--Border-Subtle:#dbdbdb;--Border-Very-Subtle:#e5e5e5;--Border-Subtlest:#f0f0f0;--Border-Focus:#3355ff;--Border-Inverse:#ffffff;--Border-Selected:#3355ff;--Border-Disabled:#cccccc;--Border-Brand:#2f5c96;--Border-Info:#3355ff;--Border-Attention:#bd8e0f;--Border-Warning:#954e08;--Border-Negative:#e61a1a;--Border-Positive:#009933;--Border-Project-Intake:#c4670b;--Border-Project-Initial-Sourcing:#c4670b;--Border-Project-Solicitation:#1b3b62;--Border-Project-Tendering:#1b3b62;--Border-Project-Evaluation:#1b3b62;--Border-Project-Contracting:#14632e;--Border-Project-Fulfillment:#14632e;--Border-Project-Payments:#14632e;--Surface-L0:#ebebeb;--Surface-L1:#f0f0f0;--Surface-L2:#f5f5f5;--Surface-L3:#fafafa;--Surface-L4:#fafafa;--Surface-L5:#fafafa;--Surface-L6:#fafafa;--Surface-Edit-Mode:#d0d6e3;--Overlay-30:#ffffff4d;--Border-Mono:#1a1a1a;--Overlay-30-Static:#ffffff4d;--Overlay-30-Inverse:#0000004d;--Overlay-30-Inverse-Static:#0000004d;--Overlay-70:#ffffffb3;--Overlay-70-Static:#ffffffb3;--Overlay-70-Inverse:#000000b3;--Overlay-70-Inverse-Static:#000000b3;--Border-Comment-Important:#f07272;--Border-Comment:#f7b06a;--Brand-PB-Primary-Navy:#0a1c33;--Brand-PB-Primary-Blue:#0066ff;--Brand-PB-Primary-Light:#d6e0e5;--Brand-PB-Logo-Planet-Text:#ffffff;--Brand-PB-Logo-Planet-Background:#0a1c33;--Brand-PB-Logo-Bids-Background:#0066ff;--Brand-PB-Logo-Bids-Text:#ffffff;--Brand-VL-Primary-Navy:#141e2f;--Brand-VL-Primary-Blue:#5bb9eb;--Brand-VL-Primary-Green:#73c82c;--Brand-VL-Primary-Light:#797a7b;--Brand-VL-Logo-Text-Primary:#141e2f;--Brand-VL-Logo-Text-Secondary:#797a7b;--Brand-VL-Accessible-Background:#2b5926;--Brand-VL-Accessible-Text:#377b00;--Neutral-0:#ffffff;--Neutral-10:#fafafa;--Neutral-20:#f5f5f5;--Neutral-30:#f0f0f0;--Neutral-40:#ebebeb;--Neutral-50:#e5e5e5;--Neutral-75:#e0e0e0;--Neutral-100:#dbdbdb;--Neutral-125:#d6d6d6;--Neutral-150:#d1d1d1;--Neutral-200:#cccccc;--Neutral-250:#bfbfbf;--Neutral-300:#b3b3b3;--Neutral-350:#a6a6a6;--Neutral-400:#999999;--Neutral-450:#8c8c8c;--Neutral-500:#808080;--Neutral-550:#737373;--Neutral-600:#666666;--Neutral-650:#595959;--Neutral-700:#4c4c4c;--Neutral-750:#404040;--Neutral-800:#333333;--Neutral-850:#262626;--Neutral-900:#1a1a1a;--Neutral-950:#0d0d0d;--Neutral-975:#050505;--Neutral-1000:#000000;--Neutral-0--30:#ffffff4d;--Neutral-0--70:#ffffffb3;--Neutral-1000--30:#0000004d;--Neutral-1000--70:#000000b3;--Brand-50:#f3f7ff;--Brand-100:#ecf1fc;--Brand-150:#d9e4fc;--Brand-200:#b9d0ff;--Brand-250:#76a0f5;--Brand-300:#78a5ed;--Brand-400:#4380cd;--Brand-500:#2f5c96;--Brand-600:#1b3b62;--Brand-700:#153254;--Brand-800:#112945;--Brand-PB-Secondary-Yellow-25:#fffbf2;--Brand-850:#0e233c;--Brand-PB-Secondary-Blue-50:#ecf8fe;--Brand-900:#0b1a2b;--Brand-PB-Secondary-Yellow-50:#fef8e6;--Brand-950:#091523;--Brand-975:#050d16;--Brand-1000:#02080f;--Brand-PB-Secondary-Yellow-100:#fef2d0;--Brand-PB-Secondary-Blue-100:#d9f1fc;--Brand-PB-Secondary-Green-50:#f1faef;--Brand-Gravity-Black:#1c1c1c;--Brand-Gravity-Gray:#7d7d7d;--Brand-PB-Secondary-Green-100:#ddf3d9;--Brand-PB-Secondary-Green-200:#bbe7b4;--Brand-PB-Secondary-Green-300:#9adb8e;--Brand-PB-Secondary-Green-400:#7ad06a;--Brand-PB-Secondary-Green-500:#4ac43d;--Brand-PB-Secondary-Green-600:#3e9735;--Brand-PB-Secondary-Green-700:#398131;--Brand-PB-Secondary-Green-750:#377b00;--Brand-PB-Secondary-Green-800:#2b5926;--Brand-PB-Secondary-Green-850:#23471f;--Brand-PB-Secondary-Green-900:#152b12;--Brand-PB-Secondary-Green-950:#0e1d0c;--Brand-PB-Secondary-Green-1000:#070e06;--Brand-PB-Secondary-Yellow-200:#fde5a1;--Brand-PB-Secondary-Yellow-300:#fcd774;--Brand-PB-Secondary-Yellow-400:#fbca4b;--Brand-PB-Secondary-Yellow-500:#ffbd0a;--Brand-PB-Secondary-Yellow-600:#daa20b;--Brand-PB-Secondary-Yellow-650:#bd8e0f;--Brand-PB-Secondary-Yellow-700:#a17a12;--Brand-PB-Secondary-Yellow-750:#866713;--Brand-PB-Secondary-Yellow-800:#6b520f;--Brand-PB-Secondary-Yellow-850:#503e0b;--Brand-PB-Secondary-Yellow-900:#362908;--Brand-PB-Secondary-Yellow-950:#241b05;--Brand-PB-Secondary-Yellow-1000:#120e03;--Brand-PB-Secondary-Blue-200:#b3e3f9;--Brand-PB-Secondary-Blue-300:#8dd5f6;--Brand-PB-Secondary-Blue-400:#6ac8f3;--Brand-PB-Secondary-Blue-500:#33baf2;--Brand-PB-Secondary-Blue-600:#20a7df;--Brand-PB-Secondary-Blue-700:#1986b2;--Brand-PB-Secondary-Blue-750:#16759c;--Brand-PB-Secondary-Blue-800:#0f668a;--Brand-PB-Secondary-Blue-850:#0d5573;--Brand-PB-Secondary-Blue-900:#063447;--Brand-PB-Secondary-Blue-950:#05222e;--Brand-PB-Secondary-Blue-1000:#041016;--Brand-PB-Accessible-Background:#0a1c33;--Purple-100:#dcd0ff;--Purple-200:#bea9ff;--Purple-300:#a181ff;--Purple-400:#835aff;--Purple-500:#6633ff;--Purple-600:#5229ce;--Purple-700:#3f1f9d;--Purple-800:#2b166c;--Purple-900:#180c3b;--Blue-25:#eef1ff;--Blue-50:#e2e7ff;--Blue-100:#d0d8ff;--Blue-200:#a9b7ff;--Blue-300:#8196ff;--Blue-400:#5a76ff;--Blue-500:#3355ff;--Blue-600:#2945ce;--Blue-700:#1f349d;--Blue-800:#16246c;--Green-25:#f4f9f6;--Blue-900:#0c133b;--Green-50:#e0f1e6;--Green-100:#c4e7d0;--Green-150:#a7dcb9;--Green-200:#8ad1a2;--Green-250:#70c98e;--Green-300:#62c081;--Green-400:#31ad5a;--Green-500:#009933;--Green-600:#007c29;--Green-700:#14632e;--Green-800:#10361d;--Green-900:#091b0f;--Orange-25:#fff8f2;--Green-1000:#0a140d;--Orange-50:#fff4e9;--Orange-100:#fce1c7;--Orange-200:#f9c998;--Orange-300:#f7b06a;--Orange-400:#f4983b;--Orange-500:#f27f0d;--Orange-600:#c4670b;--Orange-700:#954e08;--Orange-800:#673606;--Red-25:#fdfafa;--Orange-900:#381d03;--Red-50:#fbeaea;--Red-100:#f9caca;--Red-200:#f49e9e;--Red-300:#f07272;--Red-400:#fb4949;--Red-500:#e61a1a;--Red-600:#ba1515;--Red-700:#7a1f1f;--Red-800:#491717;--Red-900:#290d0d;--Red-1000:#1d0f0f;--Orange-950:#211101;--Effects-Focus:#3355ff;--Effects-Shadow:#0909091a;--Border-Width-None:0px;--Border-Width-XS:0.5px;--Border-Width-S:1px;--Border-Width-M:1.5px;--Desktop-1920px:1920px;--Desktop-1440px:1440px;--Tablet-1024px:1024px;--Tablet-768px:768px;--Mobile-393px:393px;--Size-XS:10px;--Size-S:12px;--Size-M:14px;--Size-L:16px;--Size-XL:18px;--Size-2XL:20px;--Size-3XL:24px;--Size-4XL:28px;--Size-5XL:32px;--Size-6XL:40px;--Size-7XL:48px;--Size-8XL:56px;--Size-9XL:64px;--Size-10XL:72px;--Heading-5XL-Regular-Size:72px;--Heading-5XL-Light-Size:72px;--Heading-5XL-Semi-Bold-Size:72px;--Heading-3XL-Light-Size:56px;--Heading-3XL-Regular-Size:56px;--Heading-3XL-Semi-Bold-Size:56px;--Heading-4XL-Light-Size:64px;--Heading-4XL-Regular-Size:64px;--Heading-4XL-Semi-Bold-Size:64px;--Heading-2XL-Light-Size:48px;--Heading-2XL-Regular-Size:48px;--Heading-2XL-Semi-Bold-Size:48px;--Heading-XL-Light-Size:40px;--Heading-XL-Regular-Size:40px;--Heading-XL-Semi-Bold-Size:40px;--Heading-S-Light-Size:20px;--Heading-S-Regular-Size:20px;--Heading-S-Semi-Bold-Size:20px;--Heading-M-Light-Size:24px;--Heading-M-Regular-Size:24px;--Heading-M-Semi-Bold-Size:24px;--Heading-L-Regular-Size:32px;--Heading-L-Light-Size:32px;--Heading-L-Semi-Bold-Size:32px;--Heading-XS-Light-Size:16px;--Heading-XS-Regular-Size:16px;--Heading-XS-Semi-Bold-Size:16px;--Link-M-Semi-Bold-Size:14px;--Link-L-Semi-Bold-Size:16px;--Link-S-Semi-Bold-Size:12px;--Label-M-Semi-Bold-Size:14px;--Label-L-Semi-Bold-Size:16px;--Label-S-Semi-Bold-Size:12px;--Heading-2XS-Light-Size:14px;--Heading-2XS-Semi-Bold-Size:14px;--Heading-2XS-Regular-Size:14px;--Space-None:0px;--Border-Radius-None:0px;--Border-Radius-XS:4px;--Border-Radius-S:8px;--Border-Radius-M:12px;--Border-Radius-L:16px;--Border-Radius-XL:24px;--Border-Radius-2XL:32px;--Border-Radius-3XL:40px;--Border-Radius-4XL:48px;--Border-Radius-5XL:56px;--Border-Radius-6XL:64px;--Border-Radius-Pill:999px;--Border-Width-L:2px;--Border-Width-XL:4px;--Border-Width-2XL:8px;--Breakpoint-Width:1440px;--Family-Main:Ubuntu;--Family-Secondary:Noto Sans Mono;--Weight-Light:300;--Weight-Regular:400;--Weight-Semi-Bold:500;--Weight-Bold:700;--Heading-5XL-Light-Weight:300;--Heading-5XL-Regular-Weight:400;--Heading-5XL-Semi-Bold-Weight:500;--Heading-4XL-Light-Weight:300;--Heading-3XL-Light-Weight:300;--Heading-3XL-Regular-Weight:400;--Heading-3XL-Semi-Bold-Weight:500;--Heading-4XL-Regular-Weight:400;--Heading-4XL-Semi-Bold-Weight:500;--Heading-2XL-Light-Weight:300;--Heading-2XL-Regular-Weight:400;--Heading-2XL-Semi-Bold-Weight:500;--Heading-XL-Light-Weight:300;--Heading-XL-Regular-Weight:400;--Heading-XL-Semi-Bold-Weight:500;--Heading-L-Light-Weight:300;--Heading-M-Light-Weight:300;--Heading-S-Light-Weight:300;--Heading-S-Regular-Weight:400;--Heading-S-Semi-Bold-Weight:500;--Heading-M-Regular-Weight:400;--Heading-M-Semi-Bold-Weight:500;--Heading-L-Regular-Weight:400;--Heading-L-Semi-Bold-Weight:500;--Heading-XS-Light-Weight:300;--Heading-XS-Regular-Weight:400;--Heading-XS-Semi-Bold-Weight:500;--Text-2XL-Regular-Weight:400;--Text-XL-Regular-Weight:400;--Text-L-Regular-Weight:400;--Text-M-Regular-Weight:400;--Text-S-Regular-Weight:400;--Text-2XL-Semi-Bold-Weight:500;--Text-XL-Semi-Bold-Weight:500;--Text-L-Semi-Bold-Weight:500;--Text-M-Semi-Bold-Weight:500;--Text-S-Semi-Bold-Weight:500;--Link-L-Semi-Bold-Weight:500;--Link-M-Semi-Bold-Weight:500;--Link-S-Semi-Bold-Weight:500;--Label-L-Semi-Bold-Weight:500;--Label-M-Semi-Bold-Weight:500;--Label-S-Semi-Bold-Weight:500;--Heading-2XS-Light-Weight:300;--Heading-2XS-Regular-Weight:400;--Heading-2XS-Semi-Bold-Weight:500;--Text-XS-Regular-Weight:400;--Text-XS-Semi-Bold-Weight:500;--Line-Height-XS:12px;--Line-Height-S:16px;--Line-Height-M:20px;--Line-Height-L:24px;--Line-Height-XL:26px;--Line-Height-2XL:28px;--Line-Height-3XL:32px;--Line-Height-4XL:36px;--Line-Height-5XL:40px;--Line-Height-6XL:48px;--Line-Height-7XL:56px;--Line-Height-8XL:64px;--Line-Height-9XL:72px;--Line-Height-10XL:80px;--Heading-5XL-Regular-Line-Height:80px;--Heading-5XL-Light-Line-Height:80px;--Heading-5XL-Semi-Bold-Line-Height:80px;--Heading-3XL-Light-Line-Height:64px;--Heading-3XL-Regular-Line-Height:64px;--Heading-3XL-Semi-Bold-Line-Height:64px;--Heading-4XL-Light-Line-Height:72px;--Heading-4XL-Regular-Line-Height:72px;--Heading-4XL-Semi-Bold-Line-Height:72px;--Heading-2XL-Light-Line-Height:56px;--Heading-2XL-Regular-Line-Height:56px;--Heading-2XL-Semi-Bold-Line-Height:56px;--Heading-XL-Light-Line-Height:48px;--Heading-XL-Regular-Line-Height:48px;--Heading-XL-Semi-Bold-Line-Height:48px;--Heading-S-Light-Line-Height:28px;--Heading-S-Regular-Line-Height:28px;--Heading-S-Semi-Bold-Line-Height:28px;--Heading-M-Light-Line-Height:32px;--Heading-M-Regular-Line-Height:32px;--Heading-M-Semi-Bold-Line-Height:32px;--Heading-L-Regular-Line-Height:40px;--Heading-L-Light-Line-Height:40px;--Heading-L-Semi-Bold-Line-Height:40px;--Heading-XS-Light-Line-Height:24px;--Heading-XS-Regular-Line-Height:24px;--Heading-XS-Semi-Bold-Line-Height:24px;--Text-2XL-Regular-Line-Height:32px;--Text-XL-Regular-Line-Height:28px;--Text-L-Regular-Line-Height:24px;--Text-M-Regular-Line-Height:20px;--Text-S-Regular-Line-Height:16px;--Text-2XL-Semi-Bold-Line-Height:32px;--Text-XL-Semi-Bold-Line-Height:28px;--Text-L-Semi-Bold-Line-Height:24px;--Text-M-Semi-Bold-Line-Height:20px;--Text-S-Semi-Bold-Line-Height:16px;--Link-M-Semi-Bold-Line-Height:20px;--Link-L-Semi-Bold-Line-Height:24px;--Link-S-Semi-Bold-Line-Height:16px;--Label-M-Semi-Bold-Line-Height:20px;--Label-L-Semi-Bold-Line-Height:24px;--Label-S-Semi-Bold-Line-Height:16px;--Heading-2XS-Light-Line-Height:20px;--Heading-2XS-Semi-Bold-Line-Height:20px;--Heading-2XS-Regular-Line-Height:20px;--Letter-Spacing-XS:-1px;--Letter-Spacing-S:-0.5px;--Letter-Spacing-None:0px;--Heading-5XL-Regular-Letter-Spacing:-1px;--Heading-5XL-Light-Letter-Spacing:-1px;--Heading-5XL-Semi-Bold-Letter-Spacing:-1px;--Heading-3XL-Light-Letter-Spacing:-1px;--Heading-3XL-Regular-Letter-Spacing:-1px;--Heading-3XL-Semi-Bold-Letter-Spacing:-1px;--Heading-4XL-Light-Letter-Spacing:-1px;--Heading-4XL-Regular-Letter-Spacing:-1px;--Heading-4XL-Semi-Bold-Letter-Spacing:-1px;--Heading-2XL-Light-Letter-Spacing:-1px;--Heading-2XL-Regular-Letter-Spacing:-1px;--Heading-2XL-Semi-Bold-Letter-Spacing:-1px;--Heading-XL-Light-Letter-Spacing:-1px;--Heading-XL-Regular-Letter-Spacing:-1px;--Heading-XL-Semi-Bold-Letter-Spacing:-1px;--Heading-S-Light-Letter-Spacing:-0.5px;--Heading-S-Regular-Letter-Spacing:-0.5px;--Heading-S-Semi-Bold-Letter-Spacing:-0.5px;--Heading-M-Light-Letter-Spacing:-0.5px;--Heading-M-Regular-Letter-Spacing:-0.5px;--Heading-M-Semi-Bold-Letter-Spacing:-0.5px;--Heading-L-Regular-Letter-Spacing:-1px;--Heading-L-Light-Letter-Spacing:-1px;--Heading-L-Semi-Bold-Letter-Spacing:-1px;--Heading-XS-Light-Letter-Spacing:-0.5px;--Heading-XS-Regular-Letter-Spacing:-0.5px;--Heading-XS-Semi-Bold-Letter-Spacing:-0.5px;--Text-2XL-Regular-Letter-Spacing:0px;--Text-XL-Regular-Letter-Spacing:0px;--Text-L-Regular-Letter-Spacing:0px;--Text-M-Regular-Letter-Spacing:0px;--Text-S-Regular-Letter-Spacing:0px;--Text-2XL-Semi-Bold-Letter-Spacing:0px;--Text-XL-Semi-Bold-Letter-Spacing:0px;--Text-L-Semi-Bold-Letter-Spacing:0px;--Text-M-Semi-Bold-Letter-Spacing:0px;--Text-S-Semi-Bold-Letter-Spacing:0px;--Link-M-Semi-Bold-Letter-Spacing:0px;--Link-L-Semi-Bold-Letter-Spacing:0px;--Link-S-Semi-Bold-Letter-Spacing:0px;--Label-M-Semi-Bold-Letter-Spacing:0px;--Label-L-Semi-Bold-Letter-Spacing:0px;--Label-S-Semi-Bold-Letter-Spacing:0px;--Heading-2XS-Light-Letter-Spacing:0px;--Heading-2XS-Semi-Bold-Letter-Spacing:0px;--Heading-2XS-Regular-Letter-Spacing:0px;--Text-XS-Regular-Letter-Spacing:0px;--Text-XS-Semi-Bold-Letter-Spacing:-0.5px;--Text-2XL-Regular-Size:24px;--Text-XL-Regular-Size:20px;--Text-L-Regular-Size:16px;--Text-M-Regular-Size:14px;--Text-S-Regular-Size:12px;--Text-2XL-Semi-Bold-Size:24px;--Text-XL-Semi-Bold-Size:20px;--Text-L-Semi-Bold-Size:16px;--Text-M-Semi-Bold-Size:14px;--Text-S-Semi-Bold-Size:12px;--Text-XS-Regular-Size:10px;--Text-XS-Semi-Bold-Size:10px;--font-ubuntu:Ubuntu;--font-messina:Noto Sans Mono;--font-source-code-pro:Source Code Pro;--font-roboto:Roboto;}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Solicitation Awards</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/planetbidsgravity/tokens.css">
+<link rel="stylesheet" href="ds/planetbidsgravity/components/bundle.css">
+<script src="ds/planetbidsgravity/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+/* ◐ OVERRIDE (Kenyon 10/26/2026): Card header "Compact" variant on every card (registry). */
+[data-testid="gravity-card"]{padding-top:0!important}
+[data-testid="gravity-card-header"]{padding:var(--Space-M)!important}
+[data-testid="gravity-card-title"]{font-size:var(--Heading-S-Semi-Bold-Size)!important;line-height:var(--Heading-S-Semi-Bold-Line-Height)!important;letter-spacing:var(--Heading-S-Semi-Bold-Letter-Spacing)!important;font-weight:var(--Heading-S-Semi-Bold-Weight)!important}
+body{font-family:Ubuntu,sans-serif;color:var(--Text-Primary)}
+[class*="gravity-modal-module__body"]{overflow-x:hidden}
+body{position:relative;min-height:100vh}
+[class*="gravity-modal-module__overlay"]{position:absolute!important}
+[class*="gravity-modal-module__modal"]{position:absolute!important}
+body{margin:0;background:var(--Surface-L0)}
+a{color:var(--Text-Link)}a:hover{color:var(--Text-Link-Hover)}
+[data-testid="gravity-card"]{width:100%;min-width:300px;flex:1 1 auto;box-sizing:border-box}
+[data-mode="read"] [data-testid="gravity-card"]{box-shadow:0 0 4px 0 var(--Effects-Shadow),0 4px 8px 0 var(--Effects-Shadow)}
+[data-mode="edit"] [data-testid="gravity-card"]{box-shadow:0 0 6px 0 var(--Effects-Shadow),0 10px 16px 0 var(--Effects-Shadow)}
+.shell-sidenav{flex:0 0 auto;display:flex;width:260px;overflow:hidden;transition:width 300ms ease-in-out}
+.shell-sidenav[data-mode="desk"][data-open="false"]{width:0;visibility:hidden;transition:width 300ms ease-in-out,visibility 0s linear 300ms}
+.shell-sidenav[data-mode="overlay"]{position:absolute;top:0;bottom:0;left:0;z-index:20;transform:translateX(-100%);visibility:hidden;box-shadow:0 0 6px 0 var(--Effects-Shadow),0 10px 16px 0 var(--Effects-Shadow);transition:transform 300ms ease-in-out,visibility 0s linear 300ms}
+.shell-sidenav[data-mode="overlay"][data-open="true"]{transform:none;visibility:visible;transition:transform 300ms ease-in-out,visibility 0s}
+.shell-scrim{display:none}
+.shell-scrim[data-mode="overlay"]{display:block;position:absolute;inset:0;z-index:15;background:var(--Overlay-30-Inverse);opacity:0;pointer-events:none;transition:opacity 300ms ease-in-out}
+.shell-scrim[data-mode="overlay"][data-open="true"]{opacity:1;pointer-events:auto}
+@media (prefers-reduced-motion: reduce){.shell-sidenav,.shell-scrim{transition:none!important}}
+[data-testid="gravity-table-wrapper"] thead th{position:sticky!important;top:0!important;z-index:3;background-color:var(--Background-Subtlest)}
+[data-testid="gravity-table-wrapper"] thead th{box-sizing:border-box}
+[data-testid="gravity-table-wrapper"]:focus-visible{outline:2px solid var(--Border-Focus);outline-offset:-2px}
+
+/* ---- Tables (Kenyon 11/20/2026; every table except Line Items) ----
+   Alternating rows (Gravity Background/Table Row, Table Row Alt), set per row (data-alt): Gravity's own :nth-child zebra does not reach rows rendered by sc-for.
+   Hover on every row (Background/Hover). A selected row always keeps Background/Selected and shows no hover (clicking it does nothing).
+   ◐ override on Table.Row: zebra per row; selected outranks hover (library defect: its hover rule outranks its selected rule). */
+[data-testid="gravity-table-wrapper"] tbody tr[data-alt="false"],[data-testid="gravity-table-wrapper"] tbody tr[data-alt="false"]>*{background-color:var(--Background-Table-Row)!important}
+[data-testid="gravity-table-wrapper"] tbody tr[data-alt="true"],[data-testid="gravity-table-wrapper"] tbody tr[data-alt="true"]>*{background-color:var(--Background-Table-Row-Alt)!important}
+[data-testid="gravity-table-wrapper"] tbody tr[data-alt]:hover,[data-testid="gravity-table-wrapper"] tbody tr[data-alt]:hover>*{background-color:var(--Background-Hover)!important}
+[data-testid="gravity-table-wrapper"] tbody tr[data-alt][aria-selected="true"],[data-testid="gravity-table-wrapper"] tbody tr[data-alt][aria-selected="true"]>*,[data-testid="gravity-table-wrapper"] tbody tr[data-alt][aria-selected="true"]:hover,[data-testid="gravity-table-wrapper"] tbody tr[data-alt][aria-selected="true"]:hover>*{background-color:var(--Background-Selected)!important}
+[data-testid="gravity-table-wrapper"] tbody tr[aria-selected="true"]{cursor:default}
+
+/* ---- Awards page: table page with an Award summary strip (layout A, Kenyon 11/24/2026); was cards. Line Items (bid tabulation). */
+/* Table page (layout A, Kenyon 11/24/2026): zero margin; main does not scroll; the table wrapper is the only scroll container. */
+.aw-main{flex:1 1 auto;min-width:0;min-height:0;overflow:hidden;box-sizing:border-box;padding:0;display:flex;flex-direction:column}
+/* Secondary Tool Bar (11/30/2026): Surface/L3, 48px, 1px Border/Subtle below; slides down / up with Edit Mode. */
+.aw-sbar{flex:0 0 auto;height:0;overflow:hidden;transition:height 300ms ease-in-out}
+.aw-sbar[data-open="true"]{height:49px}
+@media (prefers-reduced-motion: reduce){.aw-sbar{transition:none}}
+.aw-sbar-in{box-sizing:border-box;height:49px;display:flex;align-items:stretch;background:var(--Surface-L3);border-bottom:1px solid var(--Border-Subtle);white-space:nowrap}
+.aw-sgrp{display:flex;align-items:stretch;min-width:0}
+.aw-sglbl{display:flex;align-items:center;padding:0 var(--Space-M) 0 var(--Space-L);font-size:var(--Text-S-Regular-Size, 12px);line-height:var(--Text-S-Regular-Line-Height, 16px);color:var(--Text-Secondary);text-transform:uppercase;letter-spacing:.04em}
+.aw-sfill{flex:1 1 auto;min-width:var(--Space-L)}
+.aw-scell{display:flex;align-items:stretch;border-left:1px solid var(--Border-Subtle)}
+/* The Solicitation group ends with a divider on its right edge (after Reject, or after the collapsed "Solicitation" menu). */
+.aw-sgrp-sol .aw-scell:last-child{border-right:1px solid var(--Border-Subtle)}
+.aw-scell button{height:48px!important;border-radius:0!important}
+.aw-sbar [data-sb]{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:8px;height:48px;padding:12px 16px;cursor:pointer;font-family:Ubuntu,sans-serif;font-size:16px;line-height:24px;color:var(--Text-Primary)}
+.aw-sbar [data-sb]:hover{background:var(--Background-Hover)}
+.aw-sbar [data-sb]:focus-visible{outline:2px solid var(--Border-Focus);outline-offset:-2px}
+/* Header cells (Kenyon 11/30/2026): every column header is 48px with its content vertically centered, whatever it holds (text, checkbox, info button). */
+[data-testid="gravity-table-wrapper"] thead th{height:48px;vertical-align:middle!important;padding-top:0!important;padding-bottom:0!important;line-height:24px}
+[data-testid="gravity-table-wrapper"] thead th>*{vertical-align:middle}
+.aw-bh{height:24px}
+.aw-bh-cb{display:inline-flex;align-items:center;flex:0 0 auto;height:24px}
+.aw-bh button,.aw-bh [aria-haspopup]{display:inline-flex;align-items:center;justify-content:center;height:24px;min-height:0;padding-top:0;padding-bottom:0}
+thead [data-testid="gravity-checkbox"],thead label:has(input[type="checkbox"]){display:inline-flex;align-items:center;height:24px;margin:0}
+.aw-alerts{flex:0 0 auto;display:flex;flex-direction:column;gap:var(--Space-S);padding:var(--Space-L) var(--Space-L) 0}
+.aw-alerts:empty{display:none}
+/* Award summary strip: one row, wraps on narrow screens. */
+.aw-strip{flex:0 0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:var(--Space-S) var(--Space-XL);padding:var(--Space-S) var(--Space-L);background:var(--Surface-L3);border-bottom:1px solid var(--Border-Subtle)}
+.aw-strip-item{min-width:0}
+.aw-strip .aw-fs{gap:2px}
+.aw-psec{display:flex;flex-direction:column;gap:var(--Space-M);min-width:0}
+.aw-psec+.aw-psec{padding-top:var(--Space-XL);border-top:1px solid var(--Border-Subtle)}
+.aw-dt-row{display:flex;flex-wrap:wrap;gap:var(--Space-M);align-items:flex-start}
+.aw-dt-date{width:200px}
+.aw-dt-time{width:160px}
+.aw-err{font-size:var(--Text-S-Regular-Size, 12px);line-height:var(--Text-S-Regular-Line-Height, 16px);color:var(--Text-Negative)}
+.aw-psec-h{margin:0;font-size:var(--Heading-XS-Semi-Bold-Size);line-height:var(--Heading-XS-Semi-Bold-Line-Height);font-weight:500;color:var(--Text-Primary)}
+.aw-strip-date{width:184px}
+.aw-progress{font-size:var(--Text-L-Regular-Size);line-height:var(--Text-L-Regular-Line-Height);color:var(--Text-Primary);font-weight:500}
+.aw-strip-note{flex:0 0 auto;margin:0;padding:var(--Space-S) var(--Space-L);font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary)}
+.aw-foot{flex:0 0 auto;box-sizing:border-box;min-height:56px;display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:var(--Space-S) var(--Space-XL);padding:var(--Space-S) var(--Space-L);background:var(--Surface-L3);border-top:1px solid var(--Border-Subtle);box-shadow:0 -2px 4px 0 var(--Effects-Shadow)}
+.aw-foot-item{display:flex;align-items:baseline;gap:var(--Space-S);white-space:nowrap}
+.aw-foot-val{font-size:var(--Text-L-Regular-Size, 16px);line-height:var(--Text-L-Regular-Line-Height, 24px);font-weight:500;color:var(--Text-Primary)}
+.aw-foot-total{font-size:var(--Heading-S-Semi-Bold-Size);line-height:var(--Heading-S-Semi-Bold-Line-Height)}
+.aw-table-box{flex:1 1 auto;min-height:0;min-width:0;display:flex;flex-direction:column;overflow:hidden;border-top:1px solid var(--Border-Subtle)}
+.aw-table-box>[data-testid="gravity-table-wrapper"]{flex:1 1 auto;min-height:0;background-color:transparent!important}
+.aw-table-box table{table-layout:fixed}
+.aw-row{display:flex;flex-wrap:wrap;gap:var(--Space-XL);align-items:stretch}
+.aw-col{flex:1 1 360px;min-width:300px;display:flex}
+.aw-wide{display:flex;min-width:0}
+.aw-form{padding:0 var(--Space-L) var(--Space-L);display:flex;flex-direction:column;gap:var(--Space-L)}
+.aw-fs{margin:0;padding:0;border:0;display:flex;flex-direction:column;gap:var(--Space-S);min-width:0}
+.aw-lbl{font-size:var(--Label-M-Regular-Size, 14px);line-height:var(--Label-M-Regular-Line-Height, 20px);color:var(--Text-Secondary)}
+.aw-total{margin:0;display:block;font-size:var(--Heading-S-Semi-Bold-Size);line-height:var(--Heading-S-Semi-Bold-Line-Height);font-weight:500;color:var(--Text-Primary);font-variant-numeric:tabular-nums}
+.aw-sub{font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary)}
+.aw-note{display:flex;align-items:center;gap:var(--Space-XS);margin:0;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary)}
+.aw-tbl{padding:0 var(--Space-L) var(--Space-L);display:flex;flex-direction:column;gap:var(--Space-S)}
+.aw-box{overflow:hidden;border:1px solid var(--Border-Subtle);border-radius:var(--Border-Radius-S);display:flex;flex-direction:column;max-height:640px}
+.aw-box>[data-testid="gravity-table-wrapper"]{flex:1 1 auto;min-height:0}
+.aw-box table{table-layout:fixed}
+.aw-num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.aw-right{display:block;text-align:right}
+.aw-trunc{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.aw-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* Pinned item columns (Item #, Description) while bidder columns scroll sideways. */
+.aw-pin1,.aw-pin2{position:sticky;z-index:2}
+.aw-pin1{left:var(--aw-pin1, 0px)}
+/* First column left padding (Kenyon 11/24/2026): 16px inside the table edge, header and cells, same as the first column on other tables. */
+[data-testid="gravity-table-wrapper"] .aw-pin1{padding-left:var(--Space-L)!important}
+.aw-pin2{left:var(--aw-pin2, 72px);box-shadow:1px 0 0 var(--Border-Subtle)}
+thead .aw-pin1,thead .aw-pin2{z-index:4}
+/* Bidder column header: vendor, total, rank, responsive. */
+.aw-bh{display:flex;align-items:center;gap:var(--Space-XS);min-width:0;white-space:nowrap}
+.aw-bh-name{flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* Column header text is never restyled (Kenyon 11/24/2026): every header inherits the Gravity Table header cell style (Heading XS Semi Bold, Text/Secondary). */
+.aw-pop{box-sizing:border-box;width:280px;padding:var(--Space-L);display:flex;flex-direction:column;gap:var(--Space-S);font-family:Ubuntu,sans-serif;color:var(--Text-Primary);white-space:normal}
+.aw-pop-title{margin:0;font-size:var(--Label-L-Semi-Bold-Size);line-height:var(--Label-L-Semi-Bold-Line-Height);font-weight:500;overflow-wrap:anywhere}
+.aw-pop-dl{margin:0;display:flex;flex-direction:column;gap:var(--Space-XS);font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height)}
+.aw-pop-dl>div{display:flex;gap:var(--Space-S)}
+.aw-pop-dl dt{flex:0 0 96px;color:var(--Text-Secondary)}
+.aw-pop-dl dd{margin:0;min-width:0}
+/* Bid cell: Lowest marker (left), price (extended) + unit price, Split award checkbox. */
+/* Bid cell (Kenyon 11/24/2026): a 20px marks slot (award checkbox or Awarded icon above the lowest-bid arrow) + the value, so the column is only as wide as $##,###,###.##. */
+/* Baseline alignment (Kenyon 11/24/2026): the marks (award checkbox / Awarded icon / lowest arrow) are taken out of the flow, so every bid cell's content is exactly the price block and its text lines up with the cells beside it. */
+.aw-bid{position:relative;box-sizing:border-box;padding-left:24px;min-width:0}
+.aw-marks{position:absolute;left:0;top:50%;transform:translateY(-50%);width:20px;display:flex;flex-direction:column;align-items:center;gap:var(--Space-XS)}
+.aw-awarded,.aw-low{line-height:0}
+.aw-price{display:flex;flex-direction:column;align-items:flex-end;min-width:0}
+.aw-price-v{font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);font-weight:400;color:var(--Text-Primary);white-space:nowrap}
+.aw-price-s{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:var(--Text-S-Regular-Size, 12px);line-height:var(--Text-S-Regular-Line-Height, 16px);font-weight:400;color:var(--Text-Secondary)}
+.aw-awarded{display:inline-flex;align-items:center;gap:var(--Space-XS);color:var(--Text-Primary);font-weight:500}
+.aw-awarded svg{color:var(--Icon-Positive)}
+/* Lowest bid position (Kenyon 11/30/2026, option A): the feather trails its own amount on the same line, Space/XS (4px) after the digits, 14px, drawn upright (rotated -45deg so the quill points down, not toward the next column). Every bid cell reserves the 18px trailing slot so amounts and unit prices stay right-aligned across rows. */
+.aw-price-l{display:inline-flex;align-items:center;gap:var(--Space-XS)}
+.aw-low-slot{flex:0 0 14px;width:14px;height:14px;display:inline-flex;align-items:center;justify-content:center}
+.aw-price-s{padding-right:18px}
+.aw-low svg{transform:rotate(-45deg)}
+/* Lowest bid (Kenyon 11/30/2026): neutral Feather `feather` (quill) icon, inline SVG (Icon/Secondary), tooltip and accessible name "Lowest bid", at the left of the cell; hidden once that vendor is awarded the line. Replaces arrow-down (used elsewhere for "lower than average"). Neutral, not Positive: lowest is not presented as best. No cell tint (the tint marks awarded cells). */
+.aw-low{flex:0 0 auto;display:inline-flex;align-items:center;color:var(--Icon-Secondary)}
+.aw-low svg{color:var(--Icon-Secondary)!important}
+/* Awarded (selected) bid cell (Kenyon 11/24/2026; Positive Subtlest 11/25/2026): Background/Positive Subtlest, on hover too. Class set through dc-props (plain class / data-* attributes on Gravity components are not forwarded in the canvas). The lowest bid is marked by the arrow only. Selected rows keep Background/Selected. */
+[data-testid="gravity-table-wrapper"] tbody td.aw-awd.aw-awd.aw-awd,[data-testid="gravity-table-wrapper"] tbody tr:hover>td.aw-awd.aw-awd.aw-awd{background-color:var(--Background-Positive-Subtlest)!important}
+[data-testid="gravity-table-wrapper"] tbody tr[aria-selected="true"]>td.aw-awd.aw-awd.aw-awd{background-color:var(--Background-Selected)!important}
+/* Awarded cell text (Kenyon 11/24/2026): Text/Primary for the value and the unit-price subtext. */
+[data-testid="gravity-table-wrapper"] td.aw-awd .aw-price-v,[data-testid="gravity-table-wrapper"] td.aw-awd .aw-price-s{color:var(--Text-Primary)}
+/* Section rows (collapsible groups). */
+.aw-secrow{cursor:pointer}
+.aw-sec{display:flex;align-items:center;gap:var(--Space-S);min-width:0;font-weight:500;color:var(--Text-Primary)}
+.aw-sec .aw-sub{font-weight:400}
+.aw-sum td,.aw-sum th{font-weight:500}
+.aw-ph{box-sizing:border-box;padding:var(--Space-M) var(--Space-L);border:1px dashed var(--Border-Subtle);border-radius:var(--Border-Radius-M);background:var(--Background-Subtlest);color:var(--Text-Secondary);font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height)}
+.aw-list{display:flex;flex-direction:column;gap:var(--Space-S)}
+.aw-pick{display:flex;align-items:center;justify-content:space-between;gap:var(--Space-L);padding:var(--Space-M) var(--Space-L);border:1px solid var(--Border-Subtle);border-radius:var(--Border-Radius-S);background:var(--Background-Primary)}
+.aw-pick-l{display:flex;flex-direction:column;min-width:0}
+.aw-mlist{margin:0;padding-left:var(--Space-XL);display:flex;flex-direction:column;gap:var(--Space-XS)}
+/* ---- Modal Panels: STAND-IN for Gravity Panel (not in this prototype's bundle; same stand-in as the other pages).
+   Modal, right edge, covers the full viewport incl. the Header, scrim, 50% max 600px (90% below 1024px), Panel Header 72px (56px Tablet/Phone). */
+.sb-overlay{position:absolute;inset:0;z-index:40;overflow:hidden;visibility:hidden;pointer-events:none;transition:visibility 0s linear 300ms}
+.sb-overlay[data-open="true"]{visibility:visible;pointer-events:auto;transition:visibility 0s}
+.sb-scrim{position:absolute;inset:0;background:var(--Overlay-30-Inverse);opacity:0;transition:opacity 300ms ease-in-out}
+.sb-overlay[data-open="true"] .sb-scrim{opacity:1}
+/* Panel elevation per Figma Panel component (Kenyon 12/01/2026): body Surface/L2; header, footer and inner cards Surface/L3 */
+.sb-panel{position:absolute;top:0;right:0;bottom:0;width:min(50%,600px);display:flex;flex-direction:column;background:var(--Surface-L2);box-shadow:0 0 6px 0 var(--Effects-Shadow),0 10px 16px 0 var(--Effects-Shadow);transform:translateX(100%);transition:transform 300ms ease-in-out;font-family:Ubuntu,sans-serif;color:var(--Text-Primary)}
+[data-tier="tablet"] .sb-panel,[data-tier="phone"] .sb-panel{width:90%}
+.sb-overlay[data-open="true"] .sb-panel{transform:none}
+@media (prefers-reduced-motion: reduce){.sb-overlay,.sb-scrim,.sb-panel{transition:none!important}}
+.sb-panel-head{background:var(--Surface-L3);flex:0 0 auto;height:72px;box-sizing:border-box;padding:0 var(--Space-M) 0 var(--Space-L);display:flex;align-items:center;gap:var(--Space-S);border-bottom:1px solid var(--Border-Subtle)}
+[data-tier="tablet"] .sb-panel-head,[data-tier="phone"] .sb-panel-head{height:56px}
+.sb-panel-head h2{margin:0;font-size:var(--Heading-S-Semi-Bold-Size);line-height:var(--Heading-S-Semi-Bold-Line-Height);font-weight:500}
+.sb-panel-head p{margin:0;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sb-panel-body{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;padding:var(--Space-L);display:flex;flex-direction:column;gap:var(--Space-XL)}
+.sb-panel-foot{background:var(--Surface-L3);flex:0 0 auto;box-sizing:border-box;padding:var(--Space-M) var(--Space-L);display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:var(--Space-S);border-top:1px solid var(--Border-Subtle)}
+
+.sb-mlist{margin:0;padding-left:var(--Space-XL);display:flex;flex-direction:column;gap:var(--Space-XS)}
+/* Row identifier column (Kenyon 11/25/2026): the primary user-friendly identifier (title or name) is Text/Primary, weight 500; link color only when the text goes somewhere other than the row. */
+.aw-id{font-weight:500;color:var(--Text-Primary)}
+/* Menus above panels (Kenyon 12/01/2026): Gravity Select / Dropdown / DatePicker menus portal to <body> with no z-index, so they opened BEHIND the modal Panel overlay (z-index 40) and looked broken. Lift every popper above the panels. */
+[data-radix-popper-content-wrapper]{z-index:100!important;position:absolute!important}
+</style>
+</helmet>
+<div ref="{{rootRef}}" data-mode="{{modeAttr}}" data-tier="{{tier}}" style="position: relative; height: 100vh; overflow: hidden; display: flex; flex-direction: column; font-family: Ubuntu, sans-serif; color: var(--Text-Primary); background: {{surface}}">
+<div inert="{{pageInert}}" style="display: contents">
+<dc-import name="ShellHeader" tier="{{tier}}" screen-name="Solicitations" hint-size="100%,65px"></dc-import>
+<!-- Title Bar: registry actions + page output Export Award (Submissions precedent; every user; SENSITIVE: vendor and pricing data). -->
+<dc-import name="ShellTitleBar" editing="{{editing}}" tier="{{tier}}" section="Awards" outputs="{{titleOutputs}}" hint-size="100%,72px"></dc-import>
+<!-- Tool Bar: search + Filter by (line items) · Type · Stage Chip | Columns · Public Results · stage changes (Cancel Solicitation, Reject, Award; Read Only only, disabled in Edit Mode) · [Award Selected in Edit Mode, Split] | Edit / Cancel + Save. -->
+<dc-import name="ShellToolBar" tier="{{tier}}" nav-open="{{navOpen}}" editing="{{editing}}" stage="{{stage}}" left-setting="{{awardTypeSetting}}" tools="{{toolbarTools}}" search="{{toolbarSearch}}" filter="{{toolbarFilter}}" columns="{{toolbarColumns}}" on-toggle-nav="{{toggleNav}}" on-edit="{{startEdit}}" on-cancel="{{cancelEdit}}" on-save="{{saveEdit}}" hint-size="100%,48px"></dc-import>
+<div style="position: relative; flex: 1 1 auto; min-height: 0; display: flex; flex-wrap: nowrap; align-items: stretch; overflow: hidden">
+<div class="shell-sidenav" data-mode="{{navMode}}" data-open="{{navOpenAttr}}" onKeyDown="{{overlayKey}}">
+<dc-import name="ShellSideNav" active="awards" on-select="{{closeNav}}" hint-size="260px,760px"></dc-import>
+</div>
+<div class="shell-scrim" data-mode="{{navMode}}" data-open="{{navOpenAttr}}" onClick="{{scrimClose}}" aria-hidden="true"></div>
+<main inert="{{mainInert}}" id="tabpanel-awards" role="tabpanel" aria-labelledby="sidebar-tab-awards" class="aw-main">
+<!-- SECONDARY TOOL BAR (Kenyon 11/30/2026): Edit Mode only. Slides down from under the Tool Bar on Edit and back up on Save / Cancel (300ms ease-in-out; instant with reduced motion).
+     Actions grouped and labelled by target: LEFT "Solicitation" (Cancel Solicitation, Reject); RIGHT "Award", ending under Save (Clear Selections and Award Selected (n): Split only; Award).
+     Buttons never appear or disappear while the user works in the table (disabled with a reason instead). Narrow: the Solicitation group collapses first into a "Solicitation" menu,
+     then Clear Selections and Award Selected into a "Selection" menu; Award is always the last control. -->
+<div class="aw-sbar" data-open="{{sbOpen}}" inert="{{sbInert}}" aria-hidden="{{sbHidden}}">
+<div class="aw-sbar-in">
+<sc-if value="{{sbHasSol}}" hint-placeholder-val="{{true}}">
+<div class="aw-sgrp aw-sgrp-sol" role="group" aria-label="Solicitation actions"><span class="aw-sglbl" aria-hidden="true">Solicitation</span>
+<sc-if value="{{sbSolInline}}" hint-placeholder-val="{{true}}"><sc-for list="{{sbSol}}" as="t" hint-placeholder-count="2"><div class="aw-scell"><x-import component-from-global-scope="PlanetbidsGravity.ToolbarButton" variant="tertiary" size="lg" disabled="{{t.disabled}}" title="{{t.title}}" aria-haspopup="{{t.haspopup}}" aria-label="{{t.ariaLabel}}" on-click="{{t.onClick}}"><sc-if value="{{t.showLabel}}" hint-placeholder-val="{{true}}">{{t.label}}</sc-if><sc-if value="{{t.hasIcon}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="{{t.icon}}" size="md" aria-hidden="true"></x-import></sc-if></x-import></div></sc-for></sc-if>
+<sc-if value="{{sbSolMenu}}" hint-placeholder-val="{{false}}"><div class="aw-scell"><x-import component-from-global-scope="PlanetbidsGravity.Dropdown" dc-props="{{menuProps}}"><x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Trigger" dc-props="{{sbTrig}}" data-sb="sol"><span>Solicitation</span><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="chevron-down" size="md" aria-hidden="true"></x-import></x-import><x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Content" dc-props="{{sbContent}}"><sc-for list="{{sbSolItems}}" as="mi" hint-placeholder-count="2"><x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Item" dc-props="{{mi.props}}">{{mi.label}}</x-import></sc-for></x-import></x-import></div></sc-if>
+</div>
+</sc-if>
+<div class="aw-sfill"></div>
+<div class="aw-sgrp" role="group" aria-label="Award actions"><span class="aw-sglbl" aria-hidden="true">Award</span>
+<sc-if value="{{sbSelInline}}" hint-placeholder-val="{{true}}"><sc-for list="{{sbSel}}" as="t" hint-placeholder-count="2"><div class="aw-scell"><x-import component-from-global-scope="PlanetbidsGravity.ToolbarButton" variant="tertiary" size="lg" disabled="{{t.disabled}}" title="{{t.title}}" aria-haspopup="{{t.haspopup}}" aria-label="{{t.ariaLabel}}" on-click="{{t.onClick}}"><sc-if value="{{t.showLabel}}" hint-placeholder-val="{{true}}">{{t.label}}</sc-if><sc-if value="{{t.hasIcon}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="{{t.icon}}" size="md" aria-hidden="true"></x-import></sc-if></x-import></div></sc-for></sc-if>
+<sc-if value="{{sbSelMenu}}" hint-placeholder-val="{{false}}"><div class="aw-scell"><x-import component-from-global-scope="PlanetbidsGravity.Dropdown" dc-props="{{menuProps}}"><x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Trigger" dc-props="{{sbTrig}}" data-sb="sel"><span>Selection</span><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="chevron-down" size="md" aria-hidden="true"></x-import></x-import><x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Content" dc-props="{{sbContent}}"><sc-for list="{{sbSelItems}}" as="mi" hint-placeholder-count="2"><x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Item" dc-props="{{mi.props}}">{{mi.label}}</x-import></sc-for></x-import></x-import></div></sc-if>
+<sc-if value="{{sbHasAward}}" hint-placeholder-val="{{true}}"><div class="aw-scell"><x-import component-from-global-scope="PlanetbidsGravity.ToolbarButton" variant="tertiary" size="lg" disabled="{{sbAward.disabled}}" title="{{sbAward.title}}" aria-haspopup="{{sbAward.haspopup}}" on-click="{{sbAward.onClick}}">{{sbAward.label}}<sc-if value="{{sbAward.hasIcon}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="{{sbAward.icon}}" size="md" aria-hidden="true"></x-import></sc-if></x-import></div></sc-if>
+</div>
+</div>
+</div>
+
+<!-- TABLE PAGE (Kenyon 11/24/2026, layout A): no cards. An Award summary strip (one row) above the line items table; the table fills the rest of main content with zero margin. -->
+
+
+<div class="aw-table-box">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Wrapper" tabindex="0" role="region" aria-label="Line items and bids, scrollable both ways">
+<x-import component-from-global-scope="PlanetbidsGravity.Table" aria-label="Line items and bids" dc-props="{{tabTableProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Header"><x-import component-from-global-scope="PlanetbidsGravity.Table.Row">
+<sc-if value="{{showSel}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" dc-props="{{tw.sel}}"><x-import component-from-global-scope="PlanetbidsGravity.Checkbox" aria-label="Select all line items" checked="{{allSel}}" on-change="{{toggleAllSel}}"></x-import></x-import></sc-if>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Head" dc-props="{{tw.item}}">Item #</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Head" dc-props="{{tw.desc}}">Description</x-import>
+<sc-if value="{{show.uom}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" dc-props="{{tw.uom}}">UOM</x-import></sc-if>
+<sc-if value="{{show.qty}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" align="right" dc-props="{{tw.qty}}">Qty</x-import></sc-if>
+<!-- Lump Sum (Kenyon 11/24/2026): the winning-vendor choice is a checkbox in each bidder column header, directly above that vendor's prices (replaces the separate Winning Vendors table). -->
+<!-- Bidder column header (Kenyon 11/24/2026, Gravity): vendor name only, truncated on one line (full name in the tooltip), plus an info icon that opens a popover with Total, Rank and Responsive. Popover stand-in: Gravity Dropdown (non-modal, anchored, Esc / outside click closes), as on Acknowledgments. -->
+<sc-for list="{{bidCols}}" as="c" hint-placeholder-count="3"><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" dc-props="{{tw.bid}}"><div class="aw-bh"><sc-if value="{{c.canAll}}" hint-placeholder-val="{{false}}"><span class="aw-bh-cb"><x-import component-from-global-scope="PlanetbidsGravity.Checkbox" aria-label="{{c.allLabel}}" title="{{c.allLabel}}" checked="{{c.allOn}}" indeterminate="{{c.allPartial}}" on-change="{{c.toggleAll}}"></x-import></span></sc-if><span class="aw-bh-name" title="{{c.name}}">{{c.name}}</span>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown" dc-props="{{popMenuProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Trigger" dc-props="{{popTriggerProps}}" aria-label="{{c.infoLabel}}" title="{{c.infoLabel}}"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="info" size="sm" aria-hidden="true"></x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Content" dc-props="{{popContentProps}}">
+<div class="aw-pop" role="group" aria-label="{{c.infoLabel}}">
+<p class="aw-pop-title">{{c.name}}</p>
+<dl class="aw-pop-dl">
+<div><dt>Total bid</dt><dd class="aw-num">{{c.totalText}}</dd></div>
+<div><dt>Rank</dt><dd>{{c.rank}}</dd></div>
+<div><dt>Responsive</dt><dd>{{c.resp}}</dd></div>
+</dl>
+</div>
+</x-import>
+</x-import>
+</div></x-import></sc-for>
+<sc-if value="{{showAwardHead}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" dc-props="{{tw.award}}">Award</x-import></sc-if>
+<sc-if value="{{showInclHead}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" dc-props="{{tw.incl}}">Included</x-import></sc-if>
+</x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Body">
+<!-- Lump Sum winners (moved out of the column header, Kenyon 11/24/2026): first body row, one cell per bidder. Edit Mode: Award checkbox; Read Only: Awarded. -->
+<sc-if value="{{isLump}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Row" data-alt="false" dc-props="{{gcls.winRow}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell" dc-props="{{pin1}}"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell" dc-props="{{pin2}}"><b>Winning vendor</b></x-import>
+<sc-if value="{{show.uom}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"></x-import></sc-if>
+<sc-if value="{{show.qty}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"></x-import></sc-if>
+<sc-for list="{{bidCols}}" as="c" hint-placeholder-count="3"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><sc-if value="{{c.canWin}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Checkbox" label="Award" aria-label="{{c.winLabel}}" checked="{{c.win}}" on-change="{{c.toggleWin}}"></x-import></sc-if><sc-if value="{{c.showWon}}" hint-placeholder-val="{{false}}"><span class="aw-awarded"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="check-circle" size="sm" aria-hidden="true"></x-import>Awarded</span></sc-if><sc-if value="{{c.showNotWon}}" hint-placeholder-val="{{false}}"><span class="aw-sub">Not awarded</span></sc-if></x-import></sc-for>
+<sc-if value="{{showAwardCol}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"></x-import></sc-if>
+</x-import>
+</sc-if>
+<sc-if value="{{showRows}}" hint-placeholder-val="{{true}}">
+<sc-for list="{{tabRows}}" as="r" hint-placeholder-count="8">
+<!-- Section row: collapse toggle + name + progress (Split) / include-all (Lump Sum, Edit Mode). -->
+<sc-if value="{{r.isSec}}" hint-placeholder-val="{{false}}">
+<!-- Whole section row toggles collapse (Kenyon 11/24/2026); clicks on the chevron button or the "Include all" checkbox act only on that control. Keyboard: the chevron button. -->
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Row" data-alt="{{r.alt}}" onClick="{{r.rowToggle}}" dc-props="{{gcls.secRow}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell" col-span="{{colSpanAll}}"><div class="aw-sec">
+<x-import component-from-global-scope="PlanetbidsGravity.ButtonIcon" icon="{{r.chev}}" variant="tertiary-mono" size="sm" aria-expanded="{{r.expanded}}" aria-label="{{r.toggleLabel}}" title="{{r.toggleLabel}}" on-click="{{r.toggle}}"></x-import>
+<span>{{r.name}}</span><span class="aw-sub">{{r.progress}}</span>
+<sc-if value="{{r.canIncludeAll}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Checkbox" label="Include all in section" checked="{{r.allIncluded}}" on-change="{{r.includeAll}}"></x-import></sc-if>
+</div></x-import>
+</x-import>
+</sc-if>
+<!-- Line row. -->
+<sc-if value="{{r.isLine}}" hint-placeholder-val="{{true}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Row" data-alt="{{r.alt}}" selected="{{r.selected}}">
+<sc-if value="{{showSel}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><x-import component-from-global-scope="PlanetbidsGravity.Checkbox" aria-label="{{r.selLabel}}" checked="{{r.selected}}" on-change="{{r.toggleSel}}"></x-import></x-import></sc-if>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell" dc-props="{{pin1}}"><span class="aw-num">{{r.num}}</span></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell" dc-props="{{pin2}}"><span class="aw-trunc aw-id" title="{{r.desc}}">{{r.desc}}</span></x-import>
+<sc-if value="{{show.uom}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell">{{r.uom}}</x-import></sc-if>
+<sc-if value="{{show.qty}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><span class="aw-num aw-right">{{r.qtyText}}</span></x-import></sc-if>
+<sc-for list="{{r.cells}}" as="k" hint-placeholder-count="3"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell" dc-props="{{k.cellProps}}"><div class="aw-bid">
+<span class="aw-marks"><sc-if value="{{k.canPick}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Checkbox" aria-label="{{k.pickLabel}}" checked="{{k.awarded}}" on-change="{{k.toggle}}"></x-import></sc-if><sc-if value="{{k.showAwarded}}" hint-placeholder-val="{{false}}"><span class="aw-awarded" title="Awarded"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="check-circle" size="sm" aria-hidden="true"></x-import><span class="aw-vh">Awarded</span></span></sc-if></span>
+
+<div class="aw-price"><span class="aw-price-l"><span class="aw-price-v aw-num">{{k.extText}}</span><span class="aw-low-slot"><sc-if value="{{k.showLow}}" hint-placeholder-val="{{false}}"><span class="aw-low" title="Lowest bid"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"></path><line x1="16" y1="8" x2="2" y2="22"></line><line x1="17.5" y1="15" x2="9" y2="15"></line></svg><span class="aw-vh">Lowest bid</span></span></sc-if></span></span><span class="aw-price-s aw-num" title="{{k.unitText}}">{{k.unitText}}</span></div>
+</div></x-import></sc-for>
+<sc-if value="{{showAwardHead}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><div style="display: flex; align-items: center; justify-content: space-between; gap: var(--Space-S); min-width: 0"><span class="aw-trunc" title="{{r.awardText}}" style="color: {{r.awardColor}}; font-weight: {{r.awardWeight}}">{{r.awardText}}</span><sc-if value="{{r.showChoose}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="outline" size="sm" aria-haspopup="dialog" aria-label="{{r.chooseLabel}}" on-click="{{r.choose}}">Choose Winners</x-import></sc-if></div></x-import></sc-if>
+<sc-if value="{{showInclHead}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><sc-if value="{{editing}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Checkbox" aria-label="{{r.inclLabel}}" checked="{{r.included}}" on-change="{{r.toggleIncl}}"></x-import></sc-if><sc-if value="{{readOnly}}" hint-placeholder-val="{{true}}">{{r.inclText}}</sc-if></x-import></sc-if>
+</x-import>
+</sc-if>
+</sc-for>
+<!-- Summary row: each bidder's awarded subtotal (Split) or total for included items (Lump Sum). -->
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Row" data-alt="{{sumAlt}}" dc-props="{{gcls.sumRow}}">
+<sc-if value="{{showSel}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"></x-import></sc-if>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell" dc-props="{{pin1}}"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell" dc-props="{{pin2}}"><b>{{sumLabel}}</b></x-import>
+<sc-if value="{{show.uom}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"></x-import></sc-if>
+<sc-if value="{{show.qty}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"></x-import></sc-if>
+<sc-for list="{{bidCols}}" as="c" hint-placeholder-count="3"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><b class="aw-num aw-right">{{c.sumText}}</b></x-import></sc-for>
+<sc-if value="{{showAwardCol}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><b class="aw-num">{{totalText}}</b></x-import></sc-if>
+</x-import>
+</sc-if>
+<!-- Empty states (Kenyon 11/25/2026). Awarded only with nothing awarded (Read Only) points to the Columns menu, where the bid columns choice lives. -->
+<sc-if value="{{emptyOn}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.EmptyState" col-span="{{colSpanAll}}">{{emptyText}}</x-import></sc-if>
+</x-import>
+</x-import>
+</x-import>
+</div>
+<!-- Award footer (Kenyon 11/24/2026): replaces the summary strip. Sticky at the bottom of the page (outside the table scroll): Award total and Items awarded, both live.
+     Composed from text on a Tool Bar–style bar (no Gravity page-footer component; logged as a gap). -->
+<footer class="aw-foot" aria-label="Award summary">
+<div class="aw-foot-item"><span class="aw-lbl" id="aw-foot-items">Awarded</span><span class="aw-foot-val aw-num" aria-labelledby="aw-foot-items" aria-live="polite">{{itemsText}}</span></div>
+<div class="aw-foot-item" title="{{totalHelp}}"><span class="aw-lbl" id="aw-foot-total">Total</span><span class="aw-foot-val aw-foot-total aw-num" aria-labelledby="aw-foot-total" aria-live="polite">{{totalText}}</span></div>
+</footer>
+</main>
+</div>
+</div>
+
+<!-- ===================== MODAL PANELS (stand-in for Gravity Panel) ===================== -->
+<div class="sb-overlay" data-open="{{panelOpenAttr}}">
+<div class="sb-scrim" aria-hidden="true" onClick="{{panelClose}}"></div>
+<div class="sb-panel" id="aw-panel" role="dialog" aria-modal="true" aria-labelledby="aw-panel-title" aria-describedby="aw-panel-sub" onKeyDown="{{panelKey}}" inert="{{panelInert}}">
+<div class="sb-panel-head">
+<div style="flex: 1 1 auto; min-width: 0"><h2 id="aw-panel-title">{{pTitle}}</h2><p id="aw-panel-sub">{{pSub}}</p></div>
+<x-import component-from-global-scope="PlanetbidsGravity.ButtonIcon" id="aw-panel-close" icon="x" variant="tertiary-mono" size="md" aria-label="{{pCloseLabel}}" title="{{pCloseLabel}}" on-click="{{panelClose}}"></x-import>
+</div>
+<!-- Award Selected (bulk) and Award Line Item (one line): choose one or more bidders, each with their price for the chosen line(s), Responsive and Rank. Apply holds until the page Save. -->
+<sc-if value="{{isPick}}" hint-placeholder-val="{{false}}">
+<div class="sb-panel-body">
+<span class="aw-sub">{{pickIntro}}</span>
+<div class="aw-list" role="group" aria-label="Bidders">
+<sc-for list="{{pickRows}}" as="b" hint-placeholder-count="3">
+<div class="aw-pick"><div class="aw-pick-l"><x-import component-from-global-scope="PlanetbidsGravity.Checkbox" label="{{b.name}}" checked="{{b.checked}}" on-change="{{b.toggle}}"></x-import><span class="aw-sub">{{b.meta}}</span></div><div style="display: flex; align-items: center; gap: var(--Space-S)"><sc-if value="{{b.lowest}}" hint-placeholder-val="{{false}}"><span class="aw-low" title="Lowest bid"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"></path><line x1="16" y1="8" x2="2" y2="22"></line><line x1="17.5" y1="15" x2="9" y2="15"></line></svg><span class="aw-vh">Lowest bid</span></span></sc-if><b class="aw-num">{{b.priceText}}</b></div></div>
+</sc-for>
+</div>
+<span class="aw-sub">{{hiddenNote}}</span>
+</div>
+<div class="sb-panel-foot">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="secondary" size="md" on-click="{{panelClose}}">Cancel</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="primary" size="md" disabled="{{pickNone}}" title="{{pickNoneTip}}" on-click="{{pickApply}}">Apply</x-import>
+</div>
+</sc-if>
+<!-- Internal Notes (Kenyon 11/24/2026): internal only. Read Only: read only + Close. Edit Mode: Cancel + Apply (held until the page Save). -->
+<!-- Details (Kenyon 11/24/2026): one panel for Award, Internal Notes and Public Results (replaces the Notes and Public Results panels). Read Only: read only + Close. Edit Mode: Cancel + Apply (held until the page Save). -->
+<sc-if value="{{isDetails}}" hint-placeholder-val="{{false}}">
+<div class="sb-panel-body">
+<section class="aw-psec" aria-labelledby="aw-dt-award">
+<h3 class="aw-psec-h" id="aw-dt-award">Award</h3>
+<!-- Award Type moved to the Tool Bar (left group, "Award type: Split ▾"; Kenyon 12/02/2026): always visible, changed there in Edit Mode. -->
+<!-- Award date (Kenyon 11/24/2026, corrected): editable in the Details panel in Edit Mode (date + time, viewer's local time zone; stored as UTC). If still empty when the user confirms Award, it is set to that moment. -->
+<sc-if value="{{editing}}" hint-placeholder-val="{{true}}">
+<div class="aw-dt-row">
+<div class="aw-dt-date"><x-import component-from-global-scope="PlanetbidsGravity.DatePicker" trigger-icon="calendar" label="Award date" value="{{dt.dDate}}" on-change="{{dtSetDate}}"></x-import></div>
+<div class="aw-dt-time"><x-import component-from-global-scope="PlanetbidsGravity.Input" label="{{dtTimeLabel}}" value="{{dt.dTime}}" on-change="{{dtSetTime}}" placeholder="h:mm AM" autocomplete="off" aria-invalid="{{dtTimeInvalid}}" aria-describedby="aw-dt-time-help"></x-import></div>
+</div>
+<span class="aw-sub" id="aw-dt-time-help">{{dtDateHelp}}</span>
+<sc-if value="{{dtTimeErr}}" hint-placeholder-val="{{false}}"><span class="aw-err" role="alert">{{dtTimeErr}}</span></sc-if>
+</sc-if>
+<sc-if value="{{readOnly}}" hint-placeholder-val="{{false}}"><div class="aw-fs"><span class="aw-lbl">Award date</span><span class="aw-num">{{dateText}}</span></div></sc-if>
+</section>
+<section class="aw-psec" aria-labelledby="aw-dt-notes">
+<h3 class="aw-psec-h" id="aw-dt-notes">Internal Notes</h3>
+<p class="aw-note"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="lock" size="sm" aria-hidden="true"></x-import>Internal only. Never shown to vendors or the public.</p>
+<x-import component-from-global-scope="PlanetbidsGravity.Field" read-only="{{readOnly}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Field.Label">Internal notes</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Field.Textarea" value="{{dt.notes}}" on-change="{{dtSetNotes}}" rows="{{five}}" read-only="{{readOnly}}"></x-import>
+</x-import>
+</section>
+<section class="aw-psec" aria-labelledby="aw-dt-pub">
+<h3 class="aw-psec-h" id="aw-dt-pub">Public Results</h3>
+<!-- Yes/No settings (Kenyon 12/02/2026): SettingToggle (label left, Toggle right), same as Submissions Public Results; "public site" wording rule. Disabled in Read Only. -->
+<dc-import name="SettingToggle" label="Show awards on public site" label-id="aw-pub-aw-l" toggle-id="aw-pub-aw" checked="{{dt.pub.awards}}" on-change="{{dtPubOn.awards}}" disabled="{{readOnly}}" hint-size="100%,40px"></dc-import>
+<dc-import name="SettingToggle" label="Show award amounts" label-id="aw-pub-amt-l" toggle-id="aw-pub-amt" checked="{{dt.pub.amount}}" on-change="{{dtPubOn.amount}}" disabled="{{readOnly}}" hint-size="100%,40px"></dc-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Field" read-only="{{readOnly}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Field.Label">Public notes</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Field.Textarea" value="{{dt.pub.notes}}" on-change="{{dtPubOn.notes}}" rows="{{three}}" read-only="{{readOnly}}"></x-import>
+</x-import>
+</section>
+</div>
+<div class="sb-panel-foot">
+<sc-if value="{{readOnly}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="secondary" size="md" on-click="{{panelClose}}">Close</x-import></sc-if>
+<sc-if value="{{editing}}" hint-placeholder-val="{{true}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="secondary" size="md" on-click="{{panelClose}}">Cancel</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="primary" size="md" on-click="{{dtApply}}">Apply</x-import>
+</sc-if>
+</div>
+</sc-if>
+</div>
+</div>
+
+<!-- Confirmations: stage changes (Award, Cancel Solicitation, Reject) and Make Award Public on Save. Each names the consequence. -->
+<sc-if value="{{confirmOn}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Modal" is-open="{{yes}}" on-close="{{confirmCancel}}" display-close-icon="{{yes}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Header" title="{{cf.title}}" subtitle="{{cf.sub}}"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Body">
+<p style="margin: 0 0 var(--Space-S)">{{cf.body}}</p>
+<sc-if value="{{cf.hasList}}" hint-placeholder-val="{{false}}"><ul class="aw-mlist"><sc-for list="{{cf.list}}" as="x" hint-placeholder-count="2"><li>{{x}}</li></sc-for></ul></sc-if>
+<sc-if value="{{cf.hasNote}}" hint-placeholder-val="{{false}}"><p class="aw-sub" style="margin: var(--Space-S) 0 0">{{cf.note}}</p></sc-if>
+</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Footer">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="secondary" size="md" on-click="{{confirmCancel}}">{{cf.cancel}}</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="{{cf.variant}}" size="md" on-click="{{confirmOk}}">{{cf.ok}}</x-import>
+</x-import>
+</x-import>
+</sc-if>
+
+<sc-if value="{{dirtyOpen}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Modal" is-open="{{yes}}" on-close="{{dirtyStay}}" display-close-icon="{{yes}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Header" title="Unsaved Changes" subtitle="{{pTitle}}"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Body"><p style="margin: 0">Your changes in {{pTitle}} have not been applied. Discard them, or keep editing.</p></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Footer">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="negative-outline" size="md" on-click="{{dirtyDiscard}}">Discard Changes</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="primary" size="md" on-click="{{dirtyStay}}">Keep Editing</x-import>
+</x-import>
+</x-import>
+</sc-if>
+
+<div aria-live="polite" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">{{liveMsg}}</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;navOverlayInitial&quot;:{&quot;editor&quot;:null},&quot;stage&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;awardPending&quot;,&quot;options&quot;:[&quot;closed&quot;,&quot;awardPending&quot;,&quot;awarded&quot;],&quot;section&quot;:&quot;States&quot;},&quot;awardType&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;split&quot;,&quot;options&quot;:[&quot;split&quot;,&quot;lump&quot;],&quot;section&quot;:&quot;States&quot;},&quot;scenario&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;none&quot;,&quot;options&quot;:[&quot;none&quot;,&quot;partial&quot;,&quot;complete&quot;],&quot;section&quot;:&quot;States&quot;},&quot;startEditing&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;States&quot;},&quot;sampleSelection&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;States&quot;},&quot;panel&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;&quot;,&quot;options&quot;:[&quot;&quot;,&quot;bulk&quot;,&quot;line&quot;,&quot;details&quot;],&quot;section&quot;:&quot;States&quot;},&quot;confirm&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;&quot;,&quot;options&quot;:[&quot;&quot;,&quot;award&quot;,&quot;cancel&quot;,&quot;reject&quot;,&quot;type&quot;],&quot;section&quot;:&quot;States&quot;},&quot;view&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;&quot;,&quot;options&quot;:[&quot;&quot;,&quot;bids&quot;,&quot;award&quot;],&quot;section&quot;:&quot;States&quot;},&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:960}}">
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    const p = props || {};
+    const d = this._sample(p.awardType || 'split', p.scenario || 'partial');
+    const editing = !!(p.startEditing || p.sampleSelection || p.panel === 'bulk' || p.panel === 'line' || ['award', 'cancel', 'reject', 'type'].includes(p.confirm));
+    this.state = {
+      navOpen: this._navPrefRead() !== 'hidden', navOverlay: !!p.navOverlayInitial, w: 1440, liveMsg: '',
+      stage: p.stage || 'awardPending', editing, d, sel: {}, collapsed: {}, query: '', filters: { sec: {}, state: {} }, hidden: {},
+      view: p.view || null, panel: p.panel || null, pick: null, pickLines: [], dtDraft: null, pubApplied: false, confirm: p.confirm || null, pendingType: p.confirm === 'type' ? (p.awardType === 'lump' ? 'split' : 'lump') : null, dirtyOpen: false
+    };
+    this._snapshot = d;
+    if (p.sampleSelection || p.panel === 'bulk') this.state.sel = { l4: true, l5: true, l6: true };
+    if (p.panel === 'bulk') { this.state.pickLines = ['l4', 'l5', 'l6']; this.state.pick = { b1: true }; }
+    if (p.panel === 'line') { this.state.pickLines = ['l4']; this.state.pick = { b3: true }; }
+    if (p.panel === 'details') this.state.dtDraft = this._dtOf(d);
+    if (p.stage === 'awarded') d.date = '2026-11-24T22:15:00Z'; // sample UTC timestamp for the Awarded state
+    // Remembered view (Kenyon 11/25/2026): this page restores the user's last filter and column settings from localStorage. No other view state is kept (no saved views).
+    { const sv = (false) ? null : this._viewRead();
+      if (sv) { if (sv.filters && typeof sv.filters === 'object') this.state.filters = { ...(this.state.filters || {}), ...sv.filters }; if (sv.hidden && typeof sv.hidden === 'object') this.state.hidden = { ...(this.state.hidden || {}), ...sv.hidden }; if ((sv.view === 'bids' || sv.view === 'award') && !(props && props.view)) this.state.view = sv.view; } }
+  }
+  // Scope (Kenyon 11/25/2026): per signed-in user + screen, common to all solicitations; not shared across users or machines. Prototype has no sign-in, so the user segment is a placeholder.
+  _viewKey() { return 'pb-sol-view:[userId]:awards'; }
+  _viewRead() { try { const v = JSON.parse(localStorage.getItem(this._viewKey()) || 'null'); return v && typeof v === 'object' ? v : null; } catch (e) { return null; } }
+  _viewSave() { try { const j = JSON.stringify({ filters: this.state.filters || {}, hidden: this.state.hidden || {}, view: this.state.view || null }); if (j !== this._viewLast) { this._viewLast = j; localStorage.setItem(this._viewKey(), j); } } catch (e) {} }
+  // ---- Placeholder data (neutral: Sample Vendor A/B/D from Submissions; C (not responsive) and E (withdrawn) are hidden). Prices are sample values. ----
+  _bidders() {
+    return [
+      { id: 'b1', name: 'Sample Vendor A', resp: 'Yes', rank: 1, prices: [210, 95, 160, 140, 55, 85] },
+      { id: 'b2', name: 'Sample Vendor B', resp: 'No decision', rank: 2, prices: [195, 110, 150, 150, 60, 80] },
+      { id: 'b3', name: 'Sample Vendor D', resp: 'No decision', rank: 4, prices: [230, 90, 175, 135, 58, 90] }
+    ];
+  }
+  _lines() {
+    return [
+      { id: 'l1', sec: 'Base Bid', num: 1, desc: 'Three (3) person crew, tree work', uom: 'Hour', qty: 2000 },
+      { id: 'l2', sec: 'Equipment & Crew', num: 2, desc: 'Stump removal', uom: 'Hour', qty: 400 },
+      { id: 'l3', sec: 'Equipment & Crew', num: 3, desc: 'Bucket truck, minimum seventy (70) feet reach', uom: 'Hour', qty: 600 },
+      { id: 'l4', sec: 'Equipment & Crew', num: 4, desc: 'Grapple truck', uom: 'Hour', qty: 300 },
+      { id: 'l5', sec: 'Equipment & Crew', num: 5, desc: 'Additional laborer', uom: 'Hour', qty: 1500 },
+      { id: 'l6', sec: 'Equipment & Crew', num: 6, desc: 'Additional climber', uom: 'Hour', qty: 800 }
+    ];
+  }
+  _sample(type, scenario) {
+    const split = {};
+    if (scenario === 'partial') Object.assign(split, { l1: { b2: true }, l2: { b3: true }, l3: { b2: true } });
+    if (scenario === 'complete') Object.assign(split, { l1: { b2: true }, l2: { b3: true }, l3: { b2: true }, l4: { b3: true }, l5: { b1: true }, l6: { b2: true } });
+    const included = {}; this._lines().forEach((l) => { included[l.id] = true; });
+    // Gravity DatePicker takes an ISO date (YYYY-MM-DD) and displays MM/DD/YYYY.
+    return { type, date: null, notes: 'Recommend award by line to the lowest responsive bidder. Confirm references for Sample Vendor D before Save.', split, winners: scenario === 'none' ? {} : { b1: true }, included, pub: { awards: false, amount: false, notes: '' } };
+  }
+  // Unit of measure in unit-price subtext (Kenyon 11/24/2026): Hour → hr. The UOM column keeps the full word.
+  _uomShort(u) { return ({ Hour: 'hr' })[u] || u; }
+  _money(n) { return '$' + Number(n || 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  _val(e) { return e && e.target ? e.target.value : (e && typeof e === 'object' && 'value' in e ? e.value : e); }
+  _focus(sel, delay) { setTimeout(() => { const el = this._q(sel) || (typeof document !== 'undefined' ? document.querySelector(sel) : null); if (el) el.focus({ preventScroll: true }); }, delay || 0); }
+  _reduce() { return typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; }
+  _price(b, l) { const i = this._lines().findIndex((x) => x.id === l.id); return b.prices[i] * l.qty; }
+  // Award total. Split: sum of awarded prices. Lump Sum: sum of each selected vendor's total for the included lines (Kenyon 11/24/2026).
+  _total(d) {
+    const B = this._bidders(), L = this._lines();
+    if (d.type === 'split') return L.reduce((n, l) => n + B.filter((b) => (d.split[l.id] || {})[b.id]).reduce((m, b) => m + this._price(b, l), 0), 0);
+    return B.filter((b) => d.winners[b.id]).reduce((n, b) => n + L.filter((l) => d.included[l.id]).reduce((m, l) => m + this._price(b, l), 0), 0);
+  }
+  // Complete award (enables Award). Split: every line awarded (unawarded lines not allowed, Kenyon 11/24/2026). Lump Sum: at least one vendor and one included line.
+  _complete(d) {
+    const L = this._lines();
+    if (d.type === 'split') return L.every((l) => Object.keys(d.split[l.id] || {}).some((k) => d.split[l.id][k]));
+    return Object.keys(d.winners).some((k) => d.winners[k]) && L.some((l) => d.included[l.id]);
+  }
+  _dtOf(d) { const t = d.date ? new Date(d.date) : null; const p2 = (n) => String(n).padStart(2, '0');
+    return { type: d.type, notes: d.notes, pub: { ...d.pub },
+      dDate: t ? t.getFullYear() + '-' + p2(t.getMonth() + 1) + '-' + p2(t.getDate()) : '',
+      dTime: t ? ((t.getHours() % 12) || 12) + ':' + p2(t.getMinutes()) + ' ' + (t.getHours() < 12 ? 'AM' : 'PM') : '' }; }
+  // Local date (YYYY-MM-DD) + time (h:mm AM/PM) -> UTC ISO. Returns undefined when the time is not valid.
+  _toUtc(dDate, dTime) { if (!dDate) return null; const m = /^\s*(\d{1,2}):(\d{2})\s*([AaPp][Mm])\s*$/.exec(dTime || ''); if (!m) return undefined; let h = +m[1]; const mi = +m[2]; if (h < 1 || h > 12 || mi > 59) return undefined; const pm = /p/i.test(m[3]); h = (h % 12) + (pm ? 12 : 0); const [y, mo, da] = dDate.split('-').map(Number); return new Date(y, mo - 1, da, h, mi).toISOString(); }
+  _pubDirty() { const s = this.state; return s.panel === 'details' && s.editing && !!s.dtDraft && JSON.stringify(s.dtDraft) !== JSON.stringify(this._dtOf(s.d)); }
+  // Award date (Kenyon 11/24/2026, corrected): editable in the Details panel (Edit Mode); if empty when Award is confirmed it is set to that moment. Stored as UTC (ISO 8601); the UI shows it in the viewer's local time zone: MM/DD/YYYY h:mm AM/PM TZ. Production: server time, not the client clock.
+  _stampUtc() { return new Date().toISOString(); }
+  _fmtLocal(iso) { const t = new Date(iso); const f = (o) => new Intl.DateTimeFormat('en-US', o).format(t); return f({ month: '2-digit', day: '2-digit', year: 'numeric' }) + ' ' + f({ hour: 'numeric', minute: '2-digit', timeZoneName: 'short' }); }
+  _pickDirty() { const s = this.state; return (s.panel === 'bulk' || s.panel === 'line') && !!s.pick && Object.keys(s.pick).some((k) => s.pick[k]); }
+  _open(panel, extra, msg) { this.setState({ panel, dirtyOpen: false, ...extra, liveMsg: msg }); this._focus('#aw-panel-close button, #aw-panel-close', this._reduce() ? 0 : 300); }
+  _close(force) {
+    if (!force && (this._pubDirty() || this._pickDirty())) { this.setState({ dirtyOpen: true, liveMsg: 'Unsaved changes. Choose Discard Changes or Keep Editing.' }); return; }
+    const back = { details: 'details', bulk: 'bulk' }[this.state.panel];
+    this.setState({ panel: null, pick: null, dtDraft: null, dirtyOpen: false, liveMsg: 'Panel closed' });
+    if (back) this._focus('[data-tool="' + back + '"] button', 0);
+  }
+  _panelKey(e) {
+    if (this.state.dirtyOpen) return;
+    if (e.key === 'Escape') { e.preventDefault(); this._close(false); return; }
+    if (e.key === 'Tab') {
+      const f = Array.from(e.currentTarget.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), textarea:not([disabled]), [tabindex="0"]')).filter((el) => el.offsetParent !== null);
+      if (!f.length) { e.preventDefault(); return; }
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  }
+  // ---- Responsive shell (Header, Title Bar, Tool Bar, Side Nav). Identical block on every Solicitation detail page. ----
+  // Tiers: Widescreen >=1440, Desktop 1024-1439, Tablet 768-1023, Phone <768 (Gravity Responsive Standards).
+  componentDidUpdate() { this._viewSave(); }
+  componentDidMount() {
+    this._navSync();
+    if (this._root && typeof ResizeObserver !== 'undefined') {
+      this._ro = new ResizeObserver((entries) => {
+        const w = Math.round(entries[0].contentRect.width);
+        if (!w) return;
+        if (!this._measured) { this._measured = true; this.setState({ w }); return; }
+        const prevDesk = this._deskTier(this._tierOf(this.state.w));
+        const nowDesk = this._deskTier(this._tierOf(w));
+        // Crossing Desktop -> Tablet hides the Side Nav; Tablet -> Desktop applies the remembered Desktop choice (navOpen).
+        if (prevDesk !== nowDesk) this.setState({ w, navOverlay: false });
+        else if (w !== this.state.w) this.setState({ w });
+      });
+      this._ro.observe(this._root);
+    }
+  }
+    // Side Nav show/hide (Desktop) persists across every Solicitation Details page for the whole session (Kenyon 11/16/2026).
+  // Stored in sessionStorage and in window.name (survives same-tab page loads even where sessionStorage is blocked), and broadcast so
+  // pages already open in other frames (canvas artboards) follow the change. Tablet/Phone overlay state is not persisted (hidden by default).
+  _navPrefRead() { try { const v = sessionStorage.getItem('pb-sol-sidenav'); if (v) return v; } catch (e) {} try { const m = /pbSolNav=(shown|hidden)/.exec(window.name || ''); if (m) return m[1]; } catch (e) {} return null; }
+  _navPrefWrite(v) { try { sessionStorage.setItem('pb-sol-sidenav', v); } catch (e) {} try { window.name = (window.name || '').replace(/pbSolNav=(shown|hidden);?/g, '') + 'pbSolNav=' + v + ';'; } catch (e) {} try { if (this._navBc) this._navBc.postMessage(v); } catch (e) {} }
+  _navSync() {
+    const v = this._navPrefRead(); if (v && (v !== 'hidden') !== this.state.navOpen) this.setState({ navOpen: v !== 'hidden' });
+    if (!this._navBc && typeof BroadcastChannel !== 'undefined') { try { this._navBc = new BroadcastChannel('pb-sol-sidenav'); this._navBc.onmessage = (ev) => { if (ev && (ev.data === 'shown' || ev.data === 'hidden')) this.setState({ navOpen: ev.data === 'shown' }); }; } catch (e) {} }
+    if (!this._navFocus) { this._navFocus = () => { const x = this._navPrefRead(); if (x && (x === 'shown') !== this.state.navOpen) this.setState({ navOpen: x === 'shown' }); }; try { window.addEventListener('focus', this._navFocus); window.addEventListener('pageshow', this._navFocus); } catch (e) {} }
+  }
+  componentWillUnmount() { if (this._navBc) { try { this._navBc.close(); } catch (e) {} } if (this._navFocus) { try { window.removeEventListener('focus', this._navFocus); window.removeEventListener('pageshow', this._navFocus); } catch (e) {} } if (this._ro) this._ro.disconnect(); }
+  _tierOf(w) { return w >= 1440 ? 'widescreen' : w >= 1024 ? 'desktop' : w >= 768 ? 'tablet' : 'phone'; }
+  _deskTier(t) { return t === 'widescreen' || t === 'desktop'; }
+  _q(sel) { return this._root ? this._root.querySelector(sel) : null; }
+  _toggleNav() {
+    if (this._deskTier(this._tierOf(this.state.w))) {
+      // Desktop show/hide is remembered for the session.
+      const open = !this.state.navOpen;
+      this._navPrefWrite(open ? 'shown' : 'hidden');
+      this.setState({ navOpen: open, liveMsg: open ? 'Side navigation shown' : 'Side navigation hidden' });
+    } else if (this.state.navOverlay) {
+      this._closeOverlay(true);
+    } else {
+      this.setState({ navOverlay: true, liveMsg: 'Side navigation opened' });
+      setTimeout(() => { const el = this._q('#solicitation-side-nav a[aria-selected="true"]') || this._q('#solicitation-side-nav a'); if (el) el.focus(); }, 0);
+    }
+  }
+  _closeOverlay(returnFocus) {
+    if (!this.state.navOverlay) return;
+    this.setState({ navOverlay: false, liveMsg: 'Side navigation closed' });
+    if (returnFocus) setTimeout(() => { const t = this._q('[aria-controls="solicitation-side-nav"]'); if (t) t.focus(); }, 0);
+  }
+  _overlayKey(e) {
+    if (this._deskTier(this._tierOf(this.state.w)) || !this.state.navOverlay) return;
+    if (e.key === 'Escape') { e.preventDefault(); this._closeOverlay(true); return; }
+    if (e.key === 'Tab') {
+      // Modal overlay: keep focus inside the Side Nav while it is open.
+      const f = Array.from(e.currentTarget.querySelectorAll('a[href]:not([tabindex="-1"]), button:not([disabled]), [tabindex="0"]'));
+      if (!f.length) { e.preventDefault(); return; }
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  }
+  shellVals() {
+    const tier = this._tierOf(this.state.w || 1440);
+    const desk = this._deskTier(tier);
+    const open = desk ? this.state.navOpen : !!this.state.navOverlay;
+    if (!this._rootRef) this._rootRef = (el) => { this._root = el; };
+    return {
+      tier, rootRef: this._rootRef,
+      navOpen: open, navMode: desk ? 'desk' : 'overlay', navOpenAttr: open ? 'true' : 'false',
+      mainInert: !desk && open ? '' : undefined,
+      mainPad: tier === 'phone' ? 'var(--Space-L)' : 'var(--Space-XL)',
+      toggleNav: () => this._toggleNav(),
+      closeNav: () => this._closeOverlay(false),
+      scrimClose: () => this._closeOverlay(true),
+      overlayKey: (e) => this._overlayKey(e)
+    };
+  }
+  renderVals() {
+    const s = this.state;
+    const { editing, d, stage } = s;
+    const onOff = (c) => (c && typeof c === 'object' && 'target' in c ? !!c.target.checked : !!c);
+    const val = (e) => this._val(e);
+    const sh = this.shellVals();
+    const B = this._bidders(), L = this._lines();
+    const isSplit = d.type === 'split', isLump = !isSplit;
+    const H = s.hidden || {};
+    const visB = B.filter((b) => !H[b.id]);
+    // Tablet/Phone, or more than 5 bidders: bidder columns give way to a per-line "Choose Winners" Panel (Award Line Item).
+    const compact = sh.tier === 'tablet' || sh.tier === 'phone' || B.length > 5;
+    // Table view toggle (Kenyon 11/24/2026): All bids = bidder columns, no Award/Included column; Awarded = only the Award/Included column. Always enabled (Kenyon 11/24/2026), including compact mode, where it defaults to Awarded. Lump Sum keeps the Included column in both views (it is the only per-line include control).
+    const awardView = s.view ? s.view === 'award' : compact;
+    const showBids = !awardView;
+    const total = this._total(d), complete = this._complete(d);
+    const awardedOn = (l) => B.filter((b) => (d.split[l.id] || {})[b.id]);
+    const setD = (part, msg) => this.setState({ d: { ...this.state.d, ...part }, ...(msg ? { liveMsg: msg } : {}) });
+
+    // ---- Filter by (line items) ----
+    const F = s.filters; const has = (g) => Object.keys(F[g] || {}).some((k) => F[g][k]);
+    const q = s.query.trim().toLowerCase();
+    const stateKey = (l) => (isSplit ? (awardedOn(l).length ? 'awarded' : 'open') : (d.included[l.id] ? 'included' : 'excluded'));
+    const match = (l, skip) => (!q || (l.num + ' ' + l.desc).toLowerCase().includes(q)) && (skip === 'sec' || !has('sec') || F.sec[l.sec]) && (skip === 'state' || !has('state') || F.state[stateKey(l)]);
+    const tog = (g, k) => (c) => this.setState({ filters: { ...this.state.filters, [g]: { ...(this.state.filters[g] || {}), [k]: c } } });
+    const secs = Array.from(new Set(L.map((l) => l.sec)));
+    const groups = [
+      { key: 'sec', label: 'Section', items: secs.map((x) => ({ key: x, label: x, count: L.filter((l) => match(l, 'sec') && l.sec === x).length })) },
+      { key: 'state', label: isSplit ? 'Award' : 'Included', items: (isSplit ? [['awarded', 'Awarded'], ['open', 'Not awarded']] : [['included', 'Included'], ['excluded', 'Excluded']]).map(([k, l2]) => ({ key: k, label: l2, count: L.filter((l) => match(l, 'state') && stateKey(l) === k).length })) }
+    ].map((g) => ({ ...g, items: g.items.map((x) => ({ ...x, checked: !!(F[g.key] || {})[x.key], onToggle: tog(g.key, x.key) })) }));
+    const fCount = Object.keys(F).reduce((n, g) => n + Object.keys(F[g]).filter((k) => F[g][k]).length, 0);
+
+    // ---- Tabulation rows ----
+    const lowestOf = (l) => Math.min(...B.map((b) => this._price(b, l)));
+    const rowsOut = []; let alt = 0;
+    secs.forEach((sec) => {
+      const secLines = L.filter((l) => l.sec === sec && match(l, null));
+      if (!secLines.length) return;
+      const col = !!s.collapsed[sec];
+      const nAw = secLines.filter((l) => awardedOn(l).length).length;
+      const allInc = secLines.every((l) => d.included[l.id]);
+      rowsOut.push({ isSec: true, isLine: false, alt: (alt++ % 2 === 1) ? 'true' : 'false', name: sec, chev: col ? 'chevron-right' : 'chevron-down', expanded: col ? 'false' : 'true',
+        toggleLabel: (col ? 'Expand ' : 'Collapse ') + sec, rowToggle: (e) => { if (e && e.target && e.target.closest && e.target.closest('button, input, label, a')) return; this.setState({ collapsed: { ...this.state.collapsed, [sec]: !col }, liveMsg: sec + (col ? ' expanded' : ' collapsed') }); }, toggle: () => this.setState({ collapsed: { ...this.state.collapsed, [sec]: !col }, liveMsg: sec + (col ? ' expanded' : ' collapsed') }),
+        progress: isSplit ? nAw + ' of ' + secLines.length + ' awarded' : secLines.filter((l) => d.included[l.id]).length + ' of ' + secLines.length + ' included',
+        canIncludeAll: isLump && editing, allIncluded: allInc,
+        includeAll: (c) => { const inc = { ...this.state.d.included }; secLines.forEach((l) => { inc[l.id] = onOff(c); }); setD({ included: inc }, sec + (onOff(c) ? ': all included' : ': all excluded')); } });
+      if (col) return;
+      secLines.forEach((l) => {
+        const winners = awardedOn(l), low = lowestOf(l);
+        rowsOut.push({ isSec: false, isLine: true, alt: (alt++ % 2 === 1) ? 'true' : 'false', id: l.id, num: l.num, desc: l.desc, uom: l.uom, qtyText: l.qty.toLocaleString('en-US'),
+          selected: !!s.sel[l.id], selLabel: 'Select line ' + l.num,
+          toggleSel: (c) => { const next = { ...this.state.sel, [l.id]: onOff(c) }; if (!next[l.id]) delete next[l.id]; const n = Object.keys(next).length; this.setState({ sel: next, liveMsg: n + (n === 1 ? ' line item selected' : ' line items selected') }); },
+          cells: showBids ? visB.map((b) => { const pr = this._price(b, l), aw = !!(d.split[l.id] || {})[b.id]; return {
+            extText: this._money(pr), unitText: this._money(pr / l.qty) + ' / ' + this._uomShort(l.uom), lowest: pr === low,
+            canPick: isSplit && editing, awarded: aw, cellProps: ((isSplit && aw) || (!isSplit && !!d.winners[b.id] && !!d.included[l.id])) ? { className: 'aw-awd', 'data-awarded': 'true' } : {}, awardedAttr: (isSplit && aw) || (!isSplit && !!d.winners[b.id] && !!d.included[l.id]) ? 'true' : 'false', showLow: pr === low && !aw, showAwarded: isSplit && !editing && aw,
+            pickLabel: 'Award line ' + l.num + ' to ' + b.name + ', ' + this._money(pr) + (pr === low ? ', lowest' : ''),
+            toggle: (c) => { const on = onOff(c); const cur = { ...(this.state.d.split[l.id] || {}) }; if (on) cur[b.id] = true; else delete cur[b.id]; setD({ split: { ...this.state.d.split, [l.id]: cur } }, 'Line ' + l.num + (on ? ' awarded to ' : ' no longer awarded to ') + b.name + '. Award total ' + this._money(this._total({ ...this.state.d, split: { ...this.state.d.split, [l.id]: cur } }))); } }; }) : [],
+          awardText: winners.length ? winners.map((b) => b.name + ' ' + this._money(this._price(b, l))).join(', ') : 'Not awarded',
+          // Awarded Only view (Kenyon 11/25/2026): awarded vendor name and amount bold (500); "Not awarded" stays regular, Text/Secondary.
+          awardColor: winners.length ? 'var(--Text-Primary)' : 'var(--Text-Secondary)', awardWeight: winners.length ? 500 : 400,
+          showChoose: isSplit && editing && awardView, chooseLabel: 'Choose winners for line ' + l.num,
+          choose: () => this._open('line', { pickLines: [l.id], pick: { ...(this.state.d.split[l.id] || {}) } }, 'Award Line Item panel opened for line ' + l.num),
+          included: !!d.included[l.id], inclLabel: 'Include line ' + l.num + ' in the award', inclText: d.included[l.id] ? 'Included' : 'Excluded',
+          toggleIncl: (c) => setD({ included: { ...this.state.d.included, [l.id]: onOff(c) } }, 'Line ' + l.num + (onOff(c) ? ' included' : ' excluded')) });
+      });
+    });
+    const bidSum = (b) => (isSplit ? L.filter((l) => (d.split[l.id] || {})[b.id]) : L.filter((l) => d.included[l.id])).reduce((n, l) => n + this._price(b, l), 0);
+    const bidCols = showBids ? visB.map((b) => ({ name: b.name, title: b.name, infoLabel: 'Bid details for ' + b.name, totalText: this._money(L.reduce((n, l) => n + this._price(b, l), 0)), rank: String(b.rank), resp: b.resp, showNotWon: isLump && !editing && !d.winners[b.id], meta: 'Total ' + this._money(L.reduce((n, l) => n + this._price(b, l), 0)) + ' • Rank ' + b.rank + ' • Responsive: ' + b.resp, sumText: this._money(bidSum(b)),
+      // Lump Sum winner choice in the column header.
+      canWin: isLump && editing, showWon: isLump && !editing && !!d.winners[b.id], win: !!d.winners[b.id], winLabel: 'Award to ' + b.name,
+      // Vendor header checkbox (Kenyon 11/30/2026; Split, Edit Mode): award every line item to this vendor, or remove all of them. Partial when some lines are awarded to the vendor.
+      ...(() => { const nOn = L.filter((l) => (d.split[l.id] || {})[b.id]).length; return { canAll: isSplit && editing, allOn: nOn > 0 && nOn === L.length, allPartial: nOn > 0 && nOn < L.length,
+        allLabel: (nOn === L.length ? 'Remove ' : 'Award all line items to ') + b.name + (nOn === L.length ? ' from all line items' : ''),
+        toggleAll: (c) => { const on = nOn !== L.length; const next = { ...this.state.d.split }; L.forEach((l) => { const cur = { ...(next[l.id] || {}) }; if (on) cur[b.id] = true; else delete cur[b.id]; next[l.id] = cur; }); setD({ split: next }, on ? 'All line items awarded to ' + b.name : b.name + ' removed from all line items'); } }; })(),
+      toggleWin: (c) => { const w = { ...this.state.d.winners, [b.id]: onOff(c) }; if (!w[b.id]) delete w[b.id]; setD({ winners: w }, b.name + (onOff(c) ? ' selected' : ' removed') + ' as a winning vendor. Award total ' + this._money(this._total({ ...this.state.d, winners: w }))); } })) : [];
+    const selN = Object.keys(s.sel).length;
+    const showSel = isSplit && editing;
+    // Bidder column (Kenyon 11/24/2026): only as wide as $##,###,###.## at Text M (about 97px) + the 20px marks slot + 4px gap + 12px cell padding each side = 145, rounded to 152 on the 8-point scale.
+    const W = { sel: 56, item: 80, desc: 280, uom: 88, qty: 96, bid: 170, /* bid +18px for the trailing lowest-bid feather slot (11/30/2026) */ award: 280, incl: 120 };
+    const colSpanAll = (showSel ? 1 : 0) + 2 + (!H.uom ? 1 : 0) + (!H.qty ? 1 : 0) + bidCols.length + (awardView || isLump ? 1 : 0);
+    const minW = (showSel ? W.sel : 0) + W.item + W.desc + (!H.uom ? W.uom : 0) + (!H.qty ? W.qty : 0) + bidCols.length * W.bid + (isLump ? W.incl : awardView ? W.award : 0);
+
+    // ---- Lump Sum: Winning Vendors ----
+    const lumpRows = B.map((b, i) => ({ alt: i % 2 === 1 ? 'true' : 'false', name: b.name, respText: b.resp, rank: b.rank, win: !!d.winners[b.id], notWin: !d.winners[b.id],
+      totalText: this._money(L.filter((l) => d.included[l.id]).reduce((n, l) => n + this._price(b, l), 0)), winLabel: 'Award to ' + b.name,
+      toggleWin: (c) => { const w = { ...this.state.d.winners, [b.id]: onOff(c) }; if (!w[b.id]) delete w[b.id]; setD({ winners: w }, b.name + (onOff(c) ? ' selected' : ' removed') + ' as a winning vendor'); } }));
+
+    // ---- Tool Bar ----
+    const live = stage === 'closed' || stage === 'awardPending';
+    // Stage changes (Kenyon 11/24/2026): shown only in Edit Mode. Tool Bar rule: Read Only shows only information and actions available to every user (view controls); permission-gated actions appear once an authorized user enters Edit Mode. Award is the happy path.
+    const stageTools = live && editing ? [
+      { key: 'cancelsol', type: 'button', label: 'Cancel Solicitation', icon: 'slash', keep: 2, haspopup: 'dialog', onClick: () => this.setState({ confirm: 'cancel', liveMsg: 'Confirm: Cancel Solicitation' }) },
+      { key: 'reject', type: 'button', label: 'Reject', icon: 'x-octagon', keep: 3, haspopup: 'dialog', onClick: () => this.setState({ confirm: 'reject', liveMsg: 'Confirm: Reject' }) },
+      { key: 'award', type: 'button', label: 'Award', icon: 'award', keep: 9, disabled: !complete, haspopup: 'dialog',
+        title: !complete ? (isSplit ? 'Award every line item first' : 'Choose a winning vendor and at least one included line item first') : undefined,
+        onClick: () => { if (complete) this.setState({ confirm: 'award', liveMsg: 'Confirm: Award Solicitation' }); } }
+    ] : [];
+    // Details (Kenyon 11/24/2026): one Tool Bar button, no icon, replacing Notes and Public Results. Opens the Details panel (Award, Internal Notes, Public Results). Available to every user.
+    const detailsTool = { key: 'details', type: 'button', label: 'Details', keep: 8, haspopup: 'dialog', controls: 'aw-panel', expanded: s.panel === 'details',
+      ariaLabel: 'Details: award, internal notes and public results', title: 'Award, internal notes and public results',
+      // Info preview (Kenyon 11/24/2026): circle-i in the button opens a read-only popover preview of the Details data; the rest of the button opens the panel.
+      info: { label: 'Preview details', title: 'Details',
+        rows: [
+          { label: 'Award Type', value: isSplit ? 'Split' : 'Lump Sum' },
+          { label: 'Award date', value: d.date ? this._fmtLocal(d.date) : 'Not set' },
+          { label: 'Internal notes', value: d.notes ? (d.notes.length > 90 ? d.notes.slice(0, 90).trim() + '…' : d.notes) : 'None' },
+          { label: 'Public results', value: d.pub.awards ? ('Awards shown' + (d.pub.amount ? ', with amounts' : ', amounts hidden')) : 'Not public' }
+        ], note: 'Select Details to view or edit.' },
+      onClick: () => this._open('details', { dtDraft: this._dtOf(this.state.d) }, 'Details panel opened') };
+    // Secondary Tool Bar (Kenyon 11/30/2026): stage actions and selection actions move off the Tool Bar into labelled target groups. The Tool Bar keeps Details.
+    const est = (l, icon) => Math.ceil(String(l).length * 8.4) + (icon ? 32 : 0) + 32 + 1;
+    const anyAwarded = isSplit && L.some((l) => awardedOn(l).length);
+    const sbSol = stageTools.filter((t) => t.key !== 'award');
+    const sbAwardT = stageTools.find((t) => t.key === 'award');
+    const sbSel = editing && isSplit ? [
+      { key: 'clear', type: 'button', label: 'Clear Selections', icon: 'x-circle', disabled: !anyAwarded && !selN, title: !anyAwarded && !selN ? 'Nothing selected' : 'Clear every award selection and line item selection',
+        onClick: () => { if (!anyAwarded && !selN) return; setD({ split: {} }, 'All award selections cleared'); this.setState({ sel: {} }); } },
+      { key: 'bulk', type: 'button', label: 'Award Selected' + (selN ? ' (' + selN + ')' : ''), disabled: !selN, title: selN ? undefined : 'Select line items to award', haspopup: 'dialog',
+        onClick: () => { if (selN) this._open('bulk', { pickLines: Object.keys(this.state.sel), pick: {} }, 'Award Selected panel opened'); } }
+    ] : [];
+    const sbMainW = (s.w || 1440) - ((s.w || 1440) >= 1024 && s.navOpen ? 260 : 0);
+    const grpW = (lbl, arr) => (arr.length ? Math.ceil(lbl.length * 8) + 40 + arr.reduce((n, t) => n + est(t.label, !!t.icon), 0) : 0);
+    const awardW = sbAwardT ? est(sbAwardT.label, true) : 0;
+    // Reduction order (Kenyon 12/01/2026, all tool bars): icon-only first (Clear Selections; destructive Cancel Solicitation / Reject and the primary Award keep their labels),
+    // then the Solicitation group moves into its menu, then Clear Selections / Award Selected into the Selection menu.
+    let solMenu = false, selMenu = false; const sbIcon = new Set();
+    const tW = (t) => (sbIcon.has(t.key) ? 57 : est(t.label, !!t.icon));
+    const gW = (lbl, arr) => (arr.length ? Math.ceil(lbl.length * 8) + 40 + arr.reduce((n, t) => n + tW(t), 0) : 0);
+    const need = () => (solMenu ? 150 + 40 : gW('Solicitation', sbSol)) + (selMenu ? 120 : gW('Award', sbSel)) + (sbSel.length ? 0 : 60) + awardW + 24;
+    sbSel.filter((t) => t.icon && !t.destructive).forEach((t) => { if (need() > sbMainW) sbIcon.add(t.key); });
+    if (need() > sbMainW && sbSol.length) solMenu = true;
+    if (need() > sbMainW && sbSel.length) selMenu = true;
+    const toItems = (arr) => arr.map((t) => ({ label: t.label, props: { disabled: !!t.disabled, onSelect: () => { if (!t.disabled && t.onClick) t.onClick(); } } }));
+    const sbVals = {
+      sbOpen: editing && (sbSol.length || sbSel.length || sbAwardT) ? 'true' : 'false',
+      sbInert: editing ? undefined : '', sbHidden: editing ? undefined : 'true',
+      sbHasSol: sbSol.length > 0, sbSolInline: !solMenu, sbSolMenu: solMenu, sbSol: sbSol.map((t) => ({ ...t, hasIcon: !!t.icon, showLabel: true, ariaLabel: undefined })), sbSolItems: toItems(sbSol),
+      sbSelInline: !selMenu, sbSelMenu: selMenu && sbSel.length > 0, sbSel: sbSel.map((t) => ({ ...t, hasIcon: !!t.icon, showLabel: !sbIcon.has(t.key), ariaLabel: sbIcon.has(t.key) ? t.label : undefined, title: t.title || (sbIcon.has(t.key) ? t.label : undefined) })), sbSelItems: toItems(sbSel),
+      sbHasAward: !!sbAwardT, sbAward: sbAwardT ? { ...sbAwardT, hasIcon: true } : { label: '', hasIcon: false },
+      menuProps: { modal: false },
+      sbTrig: {}, sbContent: { align: 'end', sideOffset: 2, collisionPadding: 8, style: { minWidth: '220px', zIndex: 50 } }
+    };
+    const toolbarTools = [
+      detailsTool
+    ];
+    const titleOutputs = [{ key: 'exportaward', label: 'Export Award', aria: 'Export Award (contains vendor and pricing data)', icon: 'download', onClick: () => this.setState({ liveMsg: 'Export Award (prototype: no file). The file contains vendor and pricing data.' }) }];
+
+    // ---- Pick Panel (bulk / one line) ----
+    const pl = L.filter((l) => (s.pickLines || []).includes(l.id));
+    const pickRows = B.map((b) => { const pr = pl.reduce((n, l) => n + this._price(b, l), 0); return { name: b.name, checked: !!(s.pick || {})[b.id], priceText: this._money(pr),
+      lowest: pl.length > 0 && pr === Math.min(...B.map((x) => pl.reduce((n, l) => n + this._price(x, l), 0))),
+      meta: 'Rank ' + b.rank + ' • Responsive: ' + b.resp + (pl.length === 1 ? ' • ' + this._money(this._price(b, pl[0]) / pl[0].qty) + ' / ' + this._uomShort(pl[0].uom) : ''),
+      toggle: (c) => { const n2 = { ...(this.state.pick || {}), [b.id]: onOff(c) }; if (!n2[b.id]) delete n2[b.id]; this.setState({ pick: n2 }); } }; });
+    const pickNone = !Object.keys(s.pick || {}).some((k) => s.pick[k]);
+    const pickApply = () => {
+      const next = { ...this.state.d.split }; const chosen = { ...this.state.pick };
+      (this.state.pickLines || []).forEach((id) => { next[id] = { ...chosen }; });
+      const names = B.filter((b) => chosen[b.id]).map((b) => b.name).join(', ');
+      this.setState({ d: { ...this.state.d, split: next }, panel: null, pick: null, sel: {}, liveMsg: pl.length + (pl.length === 1 ? ' line item' : ' line items') + ' awarded to ' + names + '. Applied; saved with Save.' });
+      this._focus(this.state.panel === 'bulk' ? '[data-tool="bulk"] button' : '#tabpanel-awards', 0);
+    };
+
+    // ---- Public Results ----
+    // ---- Details draft ----
+    const dt = s.dtDraft || this._dtOf(d); const setDt = (part) => this.setState({ dtDraft: { ...(this.state.dtDraft || this._dtOf(this.state.d)), ...part } });
+    const dtPubOn = {};
+    ['awards', 'amount'].forEach((k) => { dtPubOn[k] = (c) => setDt({ pub: { ...(this.state.dtDraft || this._dtOf(this.state.d)).pub, [k]: onOff(c) } }); });
+    dtPubOn.notes = (e) => setDt({ pub: { ...(this.state.dtDraft || this._dtOf(this.state.d)).pub, notes: val(e) } });
+    const nAwardedLines = L.filter((l) => awardedOn(l).length).length, nWinners = B.filter((b) => d.winners[b.id]).length;
+    const typeChanging = dt.type !== d.type;
+    const dtTypeWarnText = !typeChanging ? '' : d.type === 'split'
+      ? (nAwardedLines ? 'Changing to Lump Sum clears the ' + nAwardedLines + (nAwardedLines === 1 ? ' line item' : ' line items') + ' awarded.' : '')
+      : (nWinners ? 'Changing to Split clears the ' + nWinners + (nWinners === 1 ? ' winning vendor' : ' winning vendors') + ' chosen.' : '');
+
+    // Award Type in the Tool Bar (Kenyon 12/02/2026): changing it clears award choices, so it asks first when there are any.
+    const typeClearText = d.type === 'split'
+      ? 'Changing to Lump Sum clears the ' + nAwardedLines + (nAwardedLines === 1 ? ' line item' : ' line items') + ' awarded.'
+      : 'Changing to Split clears the ' + nWinners + (nWinners === 1 ? ' winning vendor' : ' winning vendors') + ' chosen.';
+    const applyType = (v) => this.setState({ d: { ...this.state.d, type: v, split: {}, winners: {} }, sel: {}, filters: { sec: {}, state: {} }, confirm: null, pendingType: null, liveMsg: 'Award type: ' + (v === 'split' ? 'Split' : 'Lump Sum') + '. Saved with Save.' });
+    const awardTypeSetting = { key: 'awardType', label: 'Award type', value: d.type, disabled: !editing,
+      options: [{ value: 'split', label: 'Split' }, { value: 'lump', label: 'Lump Sum' }],
+      onChange: (v) => { const t = v === 'split' ? 'split' : 'lump'; if (t === this.state.d.type) return; const has = this.state.d.type === 'split' ? nAwardedLines > 0 : nWinners > 0; if (has) this.setState({ confirm: 'type', pendingType: t }); else applyType(t); } };
+
+    // ---- Confirmations ----
+    const winnersList = isSplit
+      ? B.map((b) => ({ b, t: bidSum(b) })).filter((x) => x.t > 0).map((x) => x.b.name + ': ' + this._money(x.t) + ' (' + L.filter((l) => (d.split[l.id] || {})[x.b.id]).map((l) => 'line ' + l.num).join(', ') + ')')
+      : B.filter((b) => d.winners[b.id]).map((b) => b.name + ': ' + this._money(L.filter((l) => d.included[l.id]).reduce((n, l) => n + this._price(b, l), 0)));
+    const CF = {
+      award: { title: 'Award Solicitation?', sub: 'Award total ' + this._money(total), body: 'The solicitation moves to the Awarded stage with this award:', list: winnersList, note: (d.date ? 'Award date: ' + this._fmtLocal(d.date) + '.' : 'Award date will be set to ' + this._fmtLocal(this._stampUtc()) + ' (you can change it in Details).') + ' Your award changes are saved. Recorded in Activity (Overview) with your name and the time. [CONFIRM: vendor notifications]', ok: 'Award Solicitation', variant: 'primary', cancel: 'Cancel' },
+      cancel: { title: 'Cancel Solicitation?', sub: 'Stage: Canceled', body: 'The solicitation is canceled and no award is made. This changes the stage for every page of the solicitation.', list: [], note: 'Unsaved award changes are discarded. [CONFIRM: vendor notifications and whether a canceled solicitation can be reopened]', ok: 'Cancel Solicitation', variant: 'negative-outline', cancel: 'Keep Solicitation' },
+      reject: { title: 'Reject Solicitation?', sub: 'Stage: Rejected', body: 'All submissions are rejected and no award is made.', list: [], note: 'Unsaved award changes are discarded. [CONFIRM: exact meaning of Reject, notifications, and whether it can be reversed]', ok: 'Reject Solicitation', variant: 'negative-outline', cancel: 'Cancel' },
+      type: { title: 'Change Award Type?', sub: 'Award type: ' + (d.type === 'split' ? 'Split' : 'Lump Sum') + ' to ' + (s.pendingType === 'split' ? 'Split' : 'Lump Sum'), body: typeClearText, list: [], note: 'You can undo this with Cancel (discards all unsaved changes).', ok: 'Change Award Type', variant: 'primary', cancel: 'Keep ' + (d.type === 'split' ? 'Split' : 'Lump Sum') },
+      public: { title: 'Make Award Public?', sub: 'Public results', body: 'The award' + (d.pub.amount ? ' and award amounts' : '') + ' become visible to vendors and the public on the public site.', list: [], note: '', ok: 'Make Public', variant: 'primary', cancel: 'Cancel' }
+    }[s.confirm] || { title: '', sub: '', body: '', list: [], note: '', ok: '', variant: 'primary', cancel: 'Cancel' };
+    const commitSave = () => { this._snapshot = this.state.d; this.setState({ editing: false, sel: {}, panel: null, confirm: null, pubApplied: false, liveMsg: 'Edit Mode off. Changes saved. Award changes are recorded in Activity (Overview).' }); };
+    const confirmOk = () => {
+      const c = this.state.confirm;
+      if (c === 'public') return commitSave();
+      if (c === 'type') return applyType(this.state.pendingType);
+      const next = { award: 'awarded', cancel: 'canceled', reject: 'rejected' }[c];
+      // Award saves the award with the stage change; Cancel Solicitation and Reject discard unsaved award changes. Both leave Edit Mode.
+      if (c === 'award') { this.state.d = { ...this.state.d, date: this.state.d.date || this._stampUtc() }; this._snapshot = this.state.d; }
+      this.setState({ stage: next, confirm: null, editing: false, sel: {}, panel: null, d: c === 'award' ? this.state.d : this._snapshot, liveMsg: 'Edit Mode off. ' + 'Stage changed to ' + { awarded: 'Awarded', canceled: 'Canceled', rejected: 'Rejected' }[next] + '. Recorded in Activity (Overview).' });
+    };
+
+    const panelOn = !!s.panel;
+    const titles = { bulk: 'Award Selected Line Items', line: 'Award Line Item', details: 'Details' };
+    const subs = { bulk: pl.length + ' line items selected', line: pl[0] ? 'Line ' + pl[0].num + ': ' + pl[0].desc : '', details: 'Award, internal notes and public results' };
+
+    return {
+      ...sh,
+      editing, readOnly: !editing, liveMsg: s.liveMsg, yes: true, three: 3, five: 5, stage, d,
+      surface: editing ? 'var(--Surface-Edit-Mode)' : 'var(--Surface-L0)', modeAttr: editing ? 'edit' : 'read',
+      isSplit, isLump, showSel, show: { uom: !H.uom, qty: !H.qty },
+      typeLabels: ['Lump Sum', 'Split'], typeIndex: isSplit ? 'second' : 'first',
+      typeOptions: [{ label: 'Lump Sum', value: 'lump' }, { label: 'Split', value: 'split' }],
+      setType: (i) => { const v = val(i) === 'split' ? 'split' : 'lump'; if (v === this.state.d.type) return; setD({ type: v }, 'Award Type: ' + (v === 'split' ? 'Split' : 'Lump Sum')); this.setState({ sel: {}, filters: { sec: {}, state: {} } }); },
+      typeHelp: isSplit ? 'Each line item is awarded to one or more bidders.' : 'One or more vendors are each awarded every included line item.',
+      setNotes: (e) => setD({ notes: val(e) }),
+      totalText: this._money(total), totalHelp: isSplit ? 'Sum of the awarded prices.' : 'Sum of each winning vendor\'s total for the included line items.',
+      hiddenNote: '2 bidders are not shown: not responsive or withdrawn.',
+      lineIntro: isSplit ? (editing ? 'Check a bidder in each row to award that line; more than one bidder can win a line. To award several lines at once, select them and choose Award Selected.' : 'Prices are each bidder\'s total for the line (quantity × unit price).')
+        : (editing ? 'Check Award in a bidder\'s column header to choose a winning vendor (one or more). Use Included to choose the line items in the award.' : 'Each winning vendor is awarded every included line item.'),
+      lumpRows, lw: { win: { style: { width: '120px' } }, total: { style: { width: '200px' } }, resp: { style: { width: '144px' } }, rank: { style: { width: '88px' } } },
+      lumpTableProps: { style: { minWidth: '640px' } },
+      popMenuProps: { modal: false },
+      popTriggerProps: { style: { all: 'unset', flex: '0 0 auto', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '24px', height: '24px', borderRadius: 'var(--Border-Radius-XS)', cursor: 'pointer', color: 'var(--Icon-Secondary)' } },
+      popContentProps: { align: 'start', sideOffset: 4, collisionPadding: 8, style: { padding: 0, zIndex: 50 } },
+      // Empty states: nothing matches the search / filters; or Awarded only with nothing awarded yet (Read Only) -> point to Columns > Bid columns.
+      ...(() => { const noneAwarded = isSplit ? !L.some((l) => awardedOn(l).length) : !B.some((b) => d.winners[b.id]);
+        const awardEmpty = awardView && noneAwarded && !editing; const filteredEmpty = rowsOut.filter((x) => x.isLine).length === 0 && !rowsOut.length;
+        return { showRows: !awardEmpty && !filteredEmpty, emptyOn: awardEmpty || filteredEmpty,
+          emptyText: awardEmpty ? 'No line items are awarded yet. To see and compare every bid, open Columns and choose All under Bid columns.' : 'No line items match the search or filters.' }; })(),
+      tabRows: rowsOut, bidCols, colSpanAll, showAwardHead: isSplit && awardView, showInclHead: isLump, showAwardCol: awardView || isLump, showViewToggle: true,
+      viewLabels: ['All bids', 'Awarded'], viewIndex: awardView ? 'second' : 'first',
+      setView: (i) => { const v = (i === 'second' || i === 1 || (i && i.target && i.target.value === '1')) ? 'award' : 'bids'; this.setState({ view: v, liveMsg: v === 'award' ? 'Showing the Award column only' : 'Showing all bids' }); }, sumAlt: (alt % 2 === 1) ? 'true' : 'false',
+      sumLabel: isSplit ? 'Awarded subtotal' : 'Total (included items)',
+      // Fixed-format columns keep their width; Description (the variable column) takes any extra width, so bidder columns never stretch (Kenyon 11/24/2026). Table minWidth keeps Description at least 280px.
+      tw: Object.fromEntries(Object.entries(W).map(([k, v]) => [k, { ...(k === 'item' ? { className: 'aw-pin1' } : k === 'desc' ? { className: 'aw-pin2' } : {}), style: k === 'desc' ? {} : { width: v + 'px' } }])),
+      pin1: { className: 'aw-pin1' }, pin2: { className: 'aw-pin2' },
+      // Classes on Gravity components go through dc-props: a plain class attribute on <x-import> is not forwarded (verified 11/24/2026).
+      gcls: { winRow: { className: 'aw-winrow' }, sumRow: { className: 'aw-sum' }, secRow: { className: 'aw-secrow' } },
+      tabTableProps: { style: { minWidth: minW + 'px', '--aw-pin1': (showSel ? W.sel : 0) + 'px', '--aw-pin2': ((showSel ? W.sel : 0) + W.item) + 'px' } },
+      allSel: L.length > 0 && selN === L.length,
+      toggleAllSel: (c) => { const all = onOff(c); const next = {}; if (all) L.forEach((l) => { next[l.id] = true; }); this.setState({ sel: next, liveMsg: all ? 'All line items selected' : 'Selection cleared' }); },
+      incompleteNote: isSplit && (stage === 'closed' || stage === 'awardPending') && !complete,
+      incompleteHeading: 'Award not complete',
+      incompleteText: L.filter((l) => !awardedOn(l).length).length + ' of ' + L.length + ' line items are not awarded. Every line item must be awarded before you can choose Award.',
+      pubAlert: s.pubApplied,
+      progressText: L.filter((l) => awardedOn(l).length).length + ' of ' + L.length,
+      itemsText: (isSplit ? L.filter((l) => awardedOn(l).length).length : (Object.keys(d.winners).some((k) => d.winners[k]) ? L.filter((l) => d.included[l.id]).length : 0)) + ' of ' + L.length,
+      // View toggle (Kenyon 11/24/2026): Tool Bar toggle left of Columns (Gravity ToolbarButton active state), replaces the strip's All bids / Awarded control.
+      winnersText: B.filter((b) => d.winners[b.id]).map((b) => b.name).join(', ') || 'None selected',
+      typeText: isSplit ? 'Split' : 'Lump Sum', dateText: d.date ? this._fmtLocal(d.date) : 'Set when the award is finalized', dateIso: d.date || '',
+      typeHelp: 'Lump Sum awards all included line items to the winning vendors. Split awards each line item separately.',
+      isDetails: s.panel === 'details', dt, dtPubOn, dtTypeIndex: dt.type === 'split' ? 'second' : 'first',
+      dtSetType: (i) => setDt({ type: (i === 'second' || i === 1) ? 'split' : 'lump' }),
+      dtSetNotes: (e) => setDt({ notes: val(e) }),
+      dtTypeWarn: !!dtTypeWarnText, dtTypeWarnText,
+      dtSetDate: (v) => { const x = val(v); setDt({ dDate: x || '', ...(x && !(this.state.dtDraft || {}).dTime ? { dTime: '12:00 PM' } : {}) }); this.setState({ dtTimeErr: '' }); },
+      dtSetTime: (e) => { setDt({ dTime: val(e) }); if (this.state.dtTimeErr) this.setState({ dtTimeErr: '' }); },
+      dtTimeLabel: 'Award time (' + (new Intl.DateTimeFormat('en-US', { timeZoneName: 'short' }).formatToParts(new Date()).find((x) => x.type === 'timeZoneName') || { value: 'local' }).value + ')',
+      dtDateHelp: 'Your time zone. Leave empty to set it automatically when you confirm Award.',
+      dtTimeErr: s.dtTimeErr || '', dtTimeInvalid: s.dtTimeErr ? 'true' : undefined,
+      dtApply: () => {
+        const x = this.state.dtDraft || this._dtOf(this.state.d); const cur = this.state.d; const chg = x.type !== cur.type;
+        const iso = this._toUtc(x.dDate, x.dTime);
+        if (iso === undefined) { this.setState({ dtTimeErr: 'Enter the time as h:mm AM or PM, for example 2:15 PM.', liveMsg: 'Award time is not valid' }); return; }
+        const pubChg = JSON.stringify(x.pub) !== JSON.stringify(cur.pub);
+        this.setState({ dtTimeErr: '', d: { ...cur, type: x.type, notes: x.notes || '', pub: x.pub, date: iso, ...(chg ? { split: {}, winners: {} } : {}) }, ...(chg ? { sel: {}, filters: { sec: {}, state: {} } } : {}),
+          pubApplied: this.state.pubApplied || pubChg, panel: null, dtDraft: null, liveMsg: 'Details applied' + (chg ? '. Award Type: ' + (x.type === 'split' ? 'Split' : 'Lump Sum') + '; award choices cleared' : '') + '. Saved with Save.' });
+        this._focus('[data-tool="details"] button', 0);
+      },
+
+      toolbarTools, titleOutputs, ...sbVals, awardTypeSetting,
+      toolbarSearch: { label: 'Filter line items by number or description', placeholder: 'Filter by item # or description...', value: s.query, onChange: (v) => this.setState({ query: v || '' }) },
+      toolbarFilter: { count: fCount, menuLabel: 'Filter line items', groups, summary: fCount ? fCount + ' filters applied' : 'No filters applied', onClear: () => this.setState({ filters: { sec: {}, state: {} }, liveMsg: 'Filters cleared' }) },
+      // Columns menu (Kenyon 11/25/2026): "Bid columns" choice (All bids / Awarded only) at the top replaces the Tool Bar Show switch. In Awarded only the bidder columns are listed, unchecked and disabled.
+      toolbarColumns: { mode: { label: 'Bid columns', value: awardView ? 'award' : 'bids', options: [{ value: 'bids', label: 'All' }, { value: 'award', label: 'Awarded only' }],
+          onChange: (v) => { if ((v === 'award') === awardView) return; this.setState({ view: v === 'award' ? 'award' : 'bids', liveMsg: v === 'award' ? 'Bid columns: Awarded only' : 'Bid columns: All' }); } },
+        icon: awardView ? 'award' : 'table', modeText: awardView ? 'bid columns: Awarded only' : 'bid columns: All',
+        items: [['item', 'Item #', 'fixed'], ['desc', 'Description', 'fixed'], ['uom', 'UOM'], ['qty', 'Qty'], ...B.map((b) => [b.id, b.name, awardView ? 'off' : '']), ...(isSplit ? [['award', 'Award', awardView ? 'fixed' : 'off']] : [['incl', 'Included', 'fixed']])].map(([k, l2, fx]) => ({ key: k, label: l2, checked: fx === 'fixed' ? true : fx === 'off' ? false : !H[k], disabled: !!fx, onToggle: (c) => this.setState({ hidden: { ...(this.state.hidden || {}), [k]: !c }, liveMsg: l2 + (c ? ' column shown' : ' column hidden') }) })) },
+
+      startEdit: () => { this._snapshot = this.state.d; this.setState({ editing: true, sel: {}, panel: null, liveMsg: 'Edit Mode on' }); },
+      cancelEdit: () => this.setState({ editing: false, d: this._snapshot || this.state.d, sel: {}, panel: null, pubApplied: false, liveMsg: 'Edit Mode off. Changes discarded.' }),
+      saveEdit: () => { const was = this._snapshot.pub, now = this.state.d.pub; if ((!was.awards && now.awards) || (!was.amount && now.amount)) this.setState({ confirm: 'public', liveMsg: 'Confirm: Make Award Public' }); else commitSave(); },
+
+      panelOpenAttr: panelOn ? 'true' : 'false', pageInert: panelOn || !!s.confirm || s.dirtyOpen ? '' : undefined, panelInert: panelOn && !s.dirtyOpen ? undefined : '',
+      panelKey: (ev) => this._panelKey(ev), panelClose: () => this._close(false),
+      pTitle: titles[s.panel] || '', pSub: subs[s.panel] || '', pCloseLabel: 'Close ' + (titles[s.panel] || 'panel'),
+      isPick: s.panel === 'bulk' || s.panel === 'line', pickRows, pickNone, pickNoneTip: pickNone ? 'Choose at least one bidder' : undefined, pickApply,
+      pickIntro: s.panel === 'bulk' ? 'Award the selected line items to one or more bidders. This replaces any winners already chosen for those lines. Prices are each bidder\'s total for the selected lines.' : 'Choose one or more bidders for this line item.',
+      confirmOn: !!s.confirm, cf: { ...CF, hasList: CF.list.length > 0, hasNote: !!CF.note },
+      confirmOk, confirmCancel: () => this.setState({ confirm: null, pendingType: null, liveMsg: s.confirm === 'public' ? 'Save canceled. Still in Edit Mode.' : s.confirm === 'type' ? 'Award type unchanged' : 'Canceled' }),
+      dirtyOpen: s.dirtyOpen, dirtyStay: () => this.setState({ dirtyOpen: false }), dirtyDiscard: () => this._close(true)
+    };
+  }
+}
+</script>
+</body>
+</html>

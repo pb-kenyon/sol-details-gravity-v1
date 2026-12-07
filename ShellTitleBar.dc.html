@@ -1,0 +1,319 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--Text-Primary:#1a1a1a;--Text-Secondary:#404040;--Text-Tertiary:#666666;--Text-Subtle:#808080;--Text-Primary-Inverse:#e5e5e5;--Text-Secondary-Inverse:#d1d1d1;--Text-Tertiary-Inverse:#bfbfbf;--Text-Selected:#1b3b62;--Text-Disabled:#595959;--Text-Disabled-Read-Only:#404040;--Text-Brand:#2f5c96;--Text-Brand-Subtle:#1b3b62;--Text-Link:#3355ff;--Text-Link-Hover:#2945ce;--Text-Link-Pressed:#1f349d;--Text-Required:#ba1515;--Text-Attention:#daa20b;--Text-Warning:#954e08;--Text-Negative:#ba1515;--Text-Negative-Hover:#7a1f1f;--Text-Negative-Pressed:#491717;--Text-Positive:#007c29;--Text-Primary-Static:#1a1a1a;--Text-Secondary-Static:#333333;--Text-Tertiary-Static:#666666;--Text-Primary-Inverse-Static:#e5e5e5;--Text-Secondary-Inverse-Static:#dbdbdb;--Text-Tertiary-Inverse-Static:#cccccc;--Text-Canvas-Palette-Neutral-1:#757575;--Text-Canvas-Palette-Neutral-2:#4d4d4d;--Text-Canvas-Palette-Neutral-3:#333333;--Text-Canvas-Palette-Neutral-4:#191919;--Text-Canvas-Palette-Red-1:#ee0000;--Text-Canvas-Palette-Red-2:#b50505;--Text-Canvas-Palette-Red-3:#670505;--Text-Canvas-Palette-Red-4:#2c0808;--Text-Canvas-Palette-Orange-1:#b26000;--Text-Canvas-Palette-Orange-2:#763f00;--Text-Canvas-Palette-Orange-3:#4d2900;--Text-Canvas-Palette-Orange-4:#1a0e00;--Text-Canvas-Palette-Yellow-1:#767a00;--Text-Canvas-Palette-Yellow-2:#595c00;--Text-Canvas-Palette-Yellow-3:#3b3d00;--Text-Canvas-Palette-Yellow-4:#191a00;--Text-Canvas-Palette-Green-1:#258733;--Text-Canvas-Palette-Green-2:#1f702a;--Text-Canvas-Palette-Green-3:#14481b;--Text-Canvas-Palette-Green-4:#0b280f;--Text-Canvas-Palette-Blue-1:#1f44ff;--Text-Canvas-Palette-Blue-2:#0024d9;--Text-Canvas-Palette-Blue-3:#001892;--Text-Canvas-Palette-Blue-4:#000a3c;--Text-Canvas-Palette-Purple-1:#b028ff;--Text-Canvas-Palette-Purple-2:#8300cf;--Text-Canvas-Palette-Purple-3:#510080;--Text-Canvas-Palette-Purple-4:#1c002c;--Background-Primary:#ffffff;--Background-Hover:#e5e5e5;--Background-Pressed:#dbdbdb;--Background-Neutral:#dbdbdb;--Background-Neutral-Hover:#d1d1d1;--Background-Neutral-Pressed:#b3b3b3;--Background-Selected:#d9e4fc;--Background-Focus:#ecf1fc;--Background-Subtle:#e5e5e5;--Background-Very-Subtle:#f0f0f0;--Background-Subtlest:#fafafa;--Background-Inverse:#1a1a1a;--Background-Disabled:#dbdbdb;--Background-Table-Row:#ffffff;--Background-Table-Row-Alt:#f5f5f5;--Background-Brand:#2f5c96;--Background-Brand-Alt:#445872;--Background-Brand-Hover:#1b3b62;--Background-Brand-Pressed:#153254;--Background-Brand-Subtle:#b9d0ff;--Background-Brand-Subtlest:#ecf1fc;--Background-Brand-Subtle-Hover:#d9e4fc;--Background-Brand-Subtle-Pressed:#b9d0ff;--Background-Brand-Very-Subtle:#d9e4fc;--Background-Info:#5a76ff;--Background-Info-Subtle:#d0d8ff;--Background-Attention:#ffbd0a;--Background-Attention-Hover:#daa20b;--Background-Attention-Pressed:#a17a12;--Background-Attention-Subtle:#fef2d0;--Background-Attention-Very-Subtle:#fef8e6;--Background-Attention-Subtlest:#fffbf2;--Background-Warning:#f27f0d;--Background-Warning-Hover:#c4670b;--Background-Warning-Pressed:#954e08;--Background-Warning-Subtle:#fce1c7;--Background-Warning-Very-Subtle:#fff4e9;--Background-Warning-Subtlest:#fff8f2;--Background-Negative:#ba1515;--Background-Negative-Hover:#7a1f1f;--Background-Negative-Pressed:#491717;--Background-Negative-Subtle:#f9caca;--Background-Negative-Very-Subtle:#fbeaea;--Background-Negative-Subtlest:#fdfafa;--Background-Positive:#009933;--Background-Positive-Subtle:#c4e7d0;--Background-Positive-Very-Subtle:#e0f1e6;--Background-Positive-Subtlest:#f4f9f6;--Background-Positive-Chip:#3cb665;--Background-Mono:#1a1a1a;--Background-Mono-Hover:#333333;--Background-Mono-Pressed:#4c4c4c;--Background-Inverse-Static:#1a1a1a;--Background-System-Static:#000000;--Background-Comment-Important:#f07272;--Background-Comment:#f7b06a;--Background-Project-Intake:#fce1c7;--Background-Project-Initial-Sourcing:#f9c998;--Background-Project-Solicitation:#ecf1fc;--Background-Project-Tendering:#d9e4fc;--Background-Project-Evaluation:#b9d0ff;--Background-Project-Contracting:#e0f1e6;--Background-Project-Fullfillment:#a7dcb9;--Background-Project-Payments:#70c98e;--Background-Heatmap-Red-L10:#ff6161;--Background-Heatmap-Red-L9:#ff7c7c;--Background-Heatmap-Red-L8:#ff9595;--Background-Heatmap-Red-L7:#ffa4a4;--Background-Heatmap-Red-L6:#ffb3b3;--Background-Heatmap-Red-L5:#ffc3c3;--Background-Heatmap-Red-L4:#ffd2d2;--Background-Heatmap-Red-L3:#ffe1e1;--Background-Heatmap-Red-L2:#fff0f0;--Background-Heatmap-Red-L1:#fff5f5;--Background-Heatmap-Orange-L10:#f3811c;--Background-Heatmap-Orange-L9:#f59038;--Background-Heatmap-Orange-L8:#f6a055;--Background-Heatmap-Orange-L7:#f8b071;--Background-Heatmap-Orange-L6:#f9bf8c;--Background-Heatmap-Orange-L5:#facda5;--Background-Heatmap-Orange-L4:#fcdabd;--Background-Heatmap-Orange-L3:#fde6d3;--Background-Heatmap-Orange-L2:#fef0e4;--Background-Heatmap-Orange-L1:#fef7f1;--Background-Heatmap-Yellow-L10:#fdbd00;--Background-Heatmap-Yellow-L9:#fdc41a;--Background-Heatmap-Yellow-L8:#fdca33;--Background-Heatmap-Yellow-L7:#fed14d;--Background-Heatmap-Yellow-L6:#fed766;--Background-Heatmap-Yellow-L5:#fede80;--Background-Heatmap-Yellow-L4:#fee599;--Background-Heatmap-Yellow-L3:#feebb3;--Background-Heatmap-Yellow-L2:#fff2cc;--Background-Heatmap-Yellow-L1:#fff8e6;--Background-Heatmap-Green-L10:#009933;--Background-Heatmap-Green-L9:#18a447;--Background-Heatmap-Green-L8:#30af5a;--Background-Heatmap-Green-L7:#48b96e;--Background-Heatmap-Green-L6:#60c481;--Background-Heatmap-Green-L5:#78cf95;--Background-Heatmap-Green-L4:#90daa8;--Background-Heatmap-Green-L3:#a8e5bc;--Background-Heatmap-Green-L2:#c0f0d0;--Background-Heatmap-Green-L1:#d8fae3;--Background-Heatmap-Blue-L10:#77b2ff;--Background-Heatmap-Blue-L9:#86bbff;--Background-Heatmap-Blue-L8:#95c3ff;--Background-Heatmap-Blue-L7:#a4ccff;--Background-Heatmap-Blue-L6:#b3d4ff;--Background-Heatmap-Blue-L5:#c3ddff;--Background-Heatmap-Blue-L4:#d2e5ff;--Background-Heatmap-Blue-L3:#e1eeff;--Background-Heatmap-Blue-L2:#f0f6ff;--Background-Heatmap-Blue-L1:#f5f9ff;--Background-Heatmap-Purple-L10:#9471ff;--Background-Heatmap-Purple-L9:#9e81ff;--Background-Heatmap-Purple-L8:#a78fff;--Background-Heatmap-Purple-L7:#b19eff;--Background-Heatmap-Purple-L6:#bcacff;--Background-Heatmap-Purple-L5:#c6baff;--Background-Heatmap-Purple-L4:#d1c8ff;--Background-Heatmap-Purple-L3:#ddd5ff;--Background-Heatmap-Purple-L2:#e8e3ff;--Background-Heatmap-Purple-L1:#f4f0ff;--Icon-Primary:#1a1a1a;--Icon-Secondary:#404040;--Icon-Tertiary:#666666;--Icon-Subtle:#808080;--Icon-Inverse:#e5e5e5;--Icon-Selected:#1b3b62;--Icon-Disabled:#666666;--Icon-Link:#3355ff;--Icon-Link-Hover:#2945ce;--Icon-Link-Pressed:#1f349d;--Icon-Brand:#2f5c96;--Icon-Brand-2:#1b3b62;--Icon-Neutral:#1a1a1a;--Icon-Neutral-Secondary:#333333;--Icon-Neutral-Tertiary:#4c4c4c;--Icon-Info:#3355ff;--Icon-Warning:#954e08;--Icon-Attention:#daa20b;--Icon-Negative:#ba1515;--Icon-Positive:#007c29;--Icon-Primary-Static:#1a1a1a;--Icon-Inverse-Static:#e5e5e5;--Border-Primary:#b3b3b3;--Icon-Rating:#2f5c96;--Icon-VL-Brand:#2b5926;--Icon-PB-Brand:#0a1c33;--Border-Subtle:#dbdbdb;--Border-Very-Subtle:#e5e5e5;--Border-Subtlest:#f0f0f0;--Border-Focus:#3355ff;--Border-Inverse:#ffffff;--Border-Selected:#3355ff;--Border-Disabled:#cccccc;--Border-Brand:#2f5c96;--Border-Info:#3355ff;--Border-Attention:#bd8e0f;--Border-Warning:#954e08;--Border-Negative:#e61a1a;--Border-Positive:#009933;--Border-Project-Intake:#c4670b;--Border-Project-Initial-Sourcing:#c4670b;--Border-Project-Solicitation:#1b3b62;--Border-Project-Tendering:#1b3b62;--Border-Project-Evaluation:#1b3b62;--Border-Project-Contracting:#14632e;--Border-Project-Fulfillment:#14632e;--Border-Project-Payments:#14632e;--Surface-L0:#ebebeb;--Surface-L1:#f0f0f0;--Surface-L2:#f5f5f5;--Surface-L3:#fafafa;--Surface-L4:#fafafa;--Surface-L5:#fafafa;--Surface-L6:#fafafa;--Surface-Edit-Mode:#d0d6e3;--Overlay-30:#ffffff4d;--Border-Mono:#1a1a1a;--Overlay-30-Static:#ffffff4d;--Overlay-30-Inverse:#0000004d;--Overlay-30-Inverse-Static:#0000004d;--Overlay-70:#ffffffb3;--Overlay-70-Static:#ffffffb3;--Overlay-70-Inverse:#000000b3;--Overlay-70-Inverse-Static:#000000b3;--Border-Comment-Important:#f07272;--Border-Comment:#f7b06a;--Brand-PB-Primary-Navy:#0a1c33;--Brand-PB-Primary-Blue:#0066ff;--Brand-PB-Primary-Light:#d6e0e5;--Brand-PB-Logo-Planet-Text:#ffffff;--Brand-PB-Logo-Planet-Background:#0a1c33;--Brand-PB-Logo-Bids-Background:#0066ff;--Brand-PB-Logo-Bids-Text:#ffffff;--Brand-VL-Primary-Navy:#141e2f;--Brand-VL-Primary-Blue:#5bb9eb;--Brand-VL-Primary-Green:#73c82c;--Brand-VL-Primary-Light:#797a7b;--Brand-VL-Logo-Text-Primary:#141e2f;--Brand-VL-Logo-Text-Secondary:#797a7b;--Brand-VL-Accessible-Background:#2b5926;--Brand-VL-Accessible-Text:#377b00;--Neutral-0:#ffffff;--Neutral-10:#fafafa;--Neutral-20:#f5f5f5;--Neutral-30:#f0f0f0;--Neutral-40:#ebebeb;--Neutral-50:#e5e5e5;--Neutral-75:#e0e0e0;--Neutral-100:#dbdbdb;--Neutral-125:#d6d6d6;--Neutral-150:#d1d1d1;--Neutral-200:#cccccc;--Neutral-250:#bfbfbf;--Neutral-300:#b3b3b3;--Neutral-350:#a6a6a6;--Neutral-400:#999999;--Neutral-450:#8c8c8c;--Neutral-500:#808080;--Neutral-550:#737373;--Neutral-600:#666666;--Neutral-650:#595959;--Neutral-700:#4c4c4c;--Neutral-750:#404040;--Neutral-800:#333333;--Neutral-850:#262626;--Neutral-900:#1a1a1a;--Neutral-950:#0d0d0d;--Neutral-975:#050505;--Neutral-1000:#000000;--Neutral-0--30:#ffffff4d;--Neutral-0--70:#ffffffb3;--Neutral-1000--30:#0000004d;--Neutral-1000--70:#000000b3;--Brand-50:#f3f7ff;--Brand-100:#ecf1fc;--Brand-150:#d9e4fc;--Brand-200:#b9d0ff;--Brand-250:#76a0f5;--Brand-300:#78a5ed;--Brand-400:#4380cd;--Brand-500:#2f5c96;--Brand-600:#1b3b62;--Brand-700:#153254;--Brand-800:#112945;--Brand-PB-Secondary-Yellow-25:#fffbf2;--Brand-850:#0e233c;--Brand-PB-Secondary-Blue-50:#ecf8fe;--Brand-900:#0b1a2b;--Brand-PB-Secondary-Yellow-50:#fef8e6;--Brand-950:#091523;--Brand-975:#050d16;--Brand-1000:#02080f;--Brand-PB-Secondary-Yellow-100:#fef2d0;--Brand-PB-Secondary-Blue-100:#d9f1fc;--Brand-PB-Secondary-Green-50:#f1faef;--Brand-Gravity-Black:#1c1c1c;--Brand-Gravity-Gray:#7d7d7d;--Brand-PB-Secondary-Green-100:#ddf3d9;--Brand-PB-Secondary-Green-200:#bbe7b4;--Brand-PB-Secondary-Green-300:#9adb8e;--Brand-PB-Secondary-Green-400:#7ad06a;--Brand-PB-Secondary-Green-500:#4ac43d;--Brand-PB-Secondary-Green-600:#3e9735;--Brand-PB-Secondary-Green-700:#398131;--Brand-PB-Secondary-Green-750:#377b00;--Brand-PB-Secondary-Green-800:#2b5926;--Brand-PB-Secondary-Green-850:#23471f;--Brand-PB-Secondary-Green-900:#152b12;--Brand-PB-Secondary-Green-950:#0e1d0c;--Brand-PB-Secondary-Green-1000:#070e06;--Brand-PB-Secondary-Yellow-200:#fde5a1;--Brand-PB-Secondary-Yellow-300:#fcd774;--Brand-PB-Secondary-Yellow-400:#fbca4b;--Brand-PB-Secondary-Yellow-500:#ffbd0a;--Brand-PB-Secondary-Yellow-600:#daa20b;--Brand-PB-Secondary-Yellow-650:#bd8e0f;--Brand-PB-Secondary-Yellow-700:#a17a12;--Brand-PB-Secondary-Yellow-750:#866713;--Brand-PB-Secondary-Yellow-800:#6b520f;--Brand-PB-Secondary-Yellow-850:#503e0b;--Brand-PB-Secondary-Yellow-900:#362908;--Brand-PB-Secondary-Yellow-950:#241b05;--Brand-PB-Secondary-Yellow-1000:#120e03;--Brand-PB-Secondary-Blue-200:#b3e3f9;--Brand-PB-Secondary-Blue-300:#8dd5f6;--Brand-PB-Secondary-Blue-400:#6ac8f3;--Brand-PB-Secondary-Blue-500:#33baf2;--Brand-PB-Secondary-Blue-600:#20a7df;--Brand-PB-Secondary-Blue-700:#1986b2;--Brand-PB-Secondary-Blue-750:#16759c;--Brand-PB-Secondary-Blue-800:#0f668a;--Brand-PB-Secondary-Blue-850:#0d5573;--Brand-PB-Secondary-Blue-900:#063447;--Brand-PB-Secondary-Blue-950:#05222e;--Brand-PB-Secondary-Blue-1000:#041016;--Brand-PB-Accessible-Background:#0a1c33;--Purple-100:#dcd0ff;--Purple-200:#bea9ff;--Purple-300:#a181ff;--Purple-400:#835aff;--Purple-500:#6633ff;--Purple-600:#5229ce;--Purple-700:#3f1f9d;--Purple-800:#2b166c;--Purple-900:#180c3b;--Blue-25:#eef1ff;--Blue-50:#e2e7ff;--Blue-100:#d0d8ff;--Blue-200:#a9b7ff;--Blue-300:#8196ff;--Blue-400:#5a76ff;--Blue-500:#3355ff;--Blue-600:#2945ce;--Blue-700:#1f349d;--Blue-800:#16246c;--Green-25:#f4f9f6;--Blue-900:#0c133b;--Green-50:#e0f1e6;--Green-100:#c4e7d0;--Green-150:#a7dcb9;--Green-200:#8ad1a2;--Green-250:#70c98e;--Green-300:#62c081;--Green-400:#31ad5a;--Green-500:#009933;--Green-600:#007c29;--Green-700:#14632e;--Green-800:#10361d;--Green-900:#091b0f;--Orange-25:#fff8f2;--Green-1000:#0a140d;--Orange-50:#fff4e9;--Orange-100:#fce1c7;--Orange-200:#f9c998;--Orange-300:#f7b06a;--Orange-400:#f4983b;--Orange-500:#f27f0d;--Orange-600:#c4670b;--Orange-700:#954e08;--Orange-800:#673606;--Red-25:#fdfafa;--Orange-900:#381d03;--Red-50:#fbeaea;--Red-100:#f9caca;--Red-200:#f49e9e;--Red-300:#f07272;--Red-400:#fb4949;--Red-500:#e61a1a;--Red-600:#ba1515;--Red-700:#7a1f1f;--Red-800:#491717;--Red-900:#290d0d;--Red-1000:#1d0f0f;--Orange-950:#211101;--Effects-Focus:#3355ff;--Effects-Shadow:#0909091a;--Border-Width-None:0px;--Border-Width-XS:0.5px;--Border-Width-S:1px;--Border-Width-M:1.5px;--Desktop-1920px:1920px;--Desktop-1440px:1440px;--Tablet-1024px:1024px;--Tablet-768px:768px;--Mobile-393px:393px;--Size-XS:10px;--Size-S:12px;--Size-M:14px;--Size-L:16px;--Size-XL:18px;--Size-2XL:20px;--Size-3XL:24px;--Size-4XL:28px;--Size-5XL:32px;--Size-6XL:40px;--Size-7XL:48px;--Size-8XL:56px;--Size-9XL:64px;--Size-10XL:72px;--Heading-5XL-Regular-Size:72px;--Heading-5XL-Light-Size:72px;--Heading-5XL-Semi-Bold-Size:72px;--Heading-3XL-Light-Size:56px;--Heading-3XL-Regular-Size:56px;--Heading-3XL-Semi-Bold-Size:56px;--Heading-4XL-Light-Size:64px;--Heading-4XL-Regular-Size:64px;--Heading-4XL-Semi-Bold-Size:64px;--Heading-2XL-Light-Size:48px;--Heading-2XL-Regular-Size:48px;--Heading-2XL-Semi-Bold-Size:48px;--Heading-XL-Light-Size:40px;--Heading-XL-Regular-Size:40px;--Heading-XL-Semi-Bold-Size:40px;--Heading-S-Light-Size:20px;--Heading-S-Regular-Size:20px;--Heading-S-Semi-Bold-Size:20px;--Heading-M-Light-Size:24px;--Heading-M-Regular-Size:24px;--Heading-M-Semi-Bold-Size:24px;--Heading-L-Regular-Size:32px;--Heading-L-Light-Size:32px;--Heading-L-Semi-Bold-Size:32px;--Heading-XS-Light-Size:16px;--Heading-XS-Regular-Size:16px;--Heading-XS-Semi-Bold-Size:16px;--Link-M-Semi-Bold-Size:14px;--Link-L-Semi-Bold-Size:16px;--Link-S-Semi-Bold-Size:12px;--Label-M-Semi-Bold-Size:14px;--Label-L-Semi-Bold-Size:16px;--Label-S-Semi-Bold-Size:12px;--Heading-2XS-Light-Size:14px;--Heading-2XS-Semi-Bold-Size:14px;--Heading-2XS-Regular-Size:14px;--Space-None:0px;--Border-Radius-None:0px;--Border-Radius-XS:4px;--Border-Radius-S:8px;--Border-Radius-M:12px;--Border-Radius-L:16px;--Border-Radius-XL:24px;--Border-Radius-2XL:32px;--Border-Radius-3XL:40px;--Border-Radius-4XL:48px;--Border-Radius-5XL:56px;--Border-Radius-6XL:64px;--Border-Radius-Pill:999px;--Border-Width-L:2px;--Border-Width-XL:4px;--Border-Width-2XL:8px;--Breakpoint-Width:1440px;--Family-Main:Ubuntu;--Family-Secondary:Noto Sans Mono;--Weight-Light:300;--Weight-Regular:400;--Weight-Semi-Bold:500;--Weight-Bold:700;--Heading-5XL-Light-Weight:300;--Heading-5XL-Regular-Weight:400;--Heading-5XL-Semi-Bold-Weight:500;--Heading-4XL-Light-Weight:300;--Heading-3XL-Light-Weight:300;--Heading-3XL-Regular-Weight:400;--Heading-3XL-Semi-Bold-Weight:500;--Heading-4XL-Regular-Weight:400;--Heading-4XL-Semi-Bold-Weight:500;--Heading-2XL-Light-Weight:300;--Heading-2XL-Regular-Weight:400;--Heading-2XL-Semi-Bold-Weight:500;--Heading-XL-Light-Weight:300;--Heading-XL-Regular-Weight:400;--Heading-XL-Semi-Bold-Weight:500;--Heading-L-Light-Weight:300;--Heading-M-Light-Weight:300;--Heading-S-Light-Weight:300;--Heading-S-Regular-Weight:400;--Heading-S-Semi-Bold-Weight:500;--Heading-M-Regular-Weight:400;--Heading-M-Semi-Bold-Weight:500;--Heading-L-Regular-Weight:400;--Heading-L-Semi-Bold-Weight:500;--Heading-XS-Light-Weight:300;--Heading-XS-Regular-Weight:400;--Heading-XS-Semi-Bold-Weight:500;--Text-2XL-Regular-Weight:400;--Text-XL-Regular-Weight:400;--Text-L-Regular-Weight:400;--Text-M-Regular-Weight:400;--Text-S-Regular-Weight:400;--Text-2XL-Semi-Bold-Weight:500;--Text-XL-Semi-Bold-Weight:500;--Text-L-Semi-Bold-Weight:500;--Text-M-Semi-Bold-Weight:500;--Text-S-Semi-Bold-Weight:500;--Link-L-Semi-Bold-Weight:500;--Link-M-Semi-Bold-Weight:500;--Link-S-Semi-Bold-Weight:500;--Label-L-Semi-Bold-Weight:500;--Label-M-Semi-Bold-Weight:500;--Label-S-Semi-Bold-Weight:500;--Heading-2XS-Light-Weight:300;--Heading-2XS-Regular-Weight:400;--Heading-2XS-Semi-Bold-Weight:500;--Text-XS-Regular-Weight:400;--Text-XS-Semi-Bold-Weight:500;--Line-Height-XS:12px;--Line-Height-S:16px;--Line-Height-M:20px;--Line-Height-L:24px;--Line-Height-XL:26px;--Line-Height-2XL:28px;--Line-Height-3XL:32px;--Line-Height-4XL:36px;--Line-Height-5XL:40px;--Line-Height-6XL:48px;--Line-Height-7XL:56px;--Line-Height-8XL:64px;--Line-Height-9XL:72px;--Line-Height-10XL:80px;--Heading-5XL-Regular-Line-Height:80px;--Heading-5XL-Light-Line-Height:80px;--Heading-5XL-Semi-Bold-Line-Height:80px;--Heading-3XL-Light-Line-Height:64px;--Heading-3XL-Regular-Line-Height:64px;--Heading-3XL-Semi-Bold-Line-Height:64px;--Heading-4XL-Light-Line-Height:72px;--Heading-4XL-Regular-Line-Height:72px;--Heading-4XL-Semi-Bold-Line-Height:72px;--Heading-2XL-Light-Line-Height:56px;--Heading-2XL-Regular-Line-Height:56px;--Heading-2XL-Semi-Bold-Line-Height:56px;--Heading-XL-Light-Line-Height:48px;--Heading-XL-Regular-Line-Height:48px;--Heading-XL-Semi-Bold-Line-Height:48px;--Heading-S-Light-Line-Height:28px;--Heading-S-Regular-Line-Height:28px;--Heading-S-Semi-Bold-Line-Height:28px;--Heading-M-Light-Line-Height:32px;--Heading-M-Regular-Line-Height:32px;--Heading-M-Semi-Bold-Line-Height:32px;--Heading-L-Regular-Line-Height:40px;--Heading-L-Light-Line-Height:40px;--Heading-L-Semi-Bold-Line-Height:40px;--Heading-XS-Light-Line-Height:24px;--Heading-XS-Regular-Line-Height:24px;--Heading-XS-Semi-Bold-Line-Height:24px;--Text-2XL-Regular-Line-Height:32px;--Text-XL-Regular-Line-Height:28px;--Text-L-Regular-Line-Height:24px;--Text-M-Regular-Line-Height:20px;--Text-S-Regular-Line-Height:16px;--Text-2XL-Semi-Bold-Line-Height:32px;--Text-XL-Semi-Bold-Line-Height:28px;--Text-L-Semi-Bold-Line-Height:24px;--Text-M-Semi-Bold-Line-Height:20px;--Text-S-Semi-Bold-Line-Height:16px;--Link-M-Semi-Bold-Line-Height:20px;--Link-L-Semi-Bold-Line-Height:24px;--Link-S-Semi-Bold-Line-Height:16px;--Label-M-Semi-Bold-Line-Height:20px;--Label-L-Semi-Bold-Line-Height:24px;--Label-S-Semi-Bold-Line-Height:16px;--Heading-2XS-Light-Line-Height:20px;--Heading-2XS-Semi-Bold-Line-Height:20px;--Heading-2XS-Regular-Line-Height:20px;--Letter-Spacing-XS:-1px;--Letter-Spacing-S:-0.5px;--Letter-Spacing-None:0px;--Heading-5XL-Regular-Letter-Spacing:-1px;--Heading-5XL-Light-Letter-Spacing:-1px;--Heading-5XL-Semi-Bold-Letter-Spacing:-1px;--Heading-3XL-Light-Letter-Spacing:-1px;--Heading-3XL-Regular-Letter-Spacing:-1px;--Heading-3XL-Semi-Bold-Letter-Spacing:-1px;--Heading-4XL-Light-Letter-Spacing:-1px;--Heading-4XL-Regular-Letter-Spacing:-1px;--Heading-4XL-Semi-Bold-Letter-Spacing:-1px;--Heading-2XL-Light-Letter-Spacing:-1px;--Heading-2XL-Regular-Letter-Spacing:-1px;--Heading-2XL-Semi-Bold-Letter-Spacing:-1px;--Heading-XL-Light-Letter-Spacing:-1px;--Heading-XL-Regular-Letter-Spacing:-1px;--Heading-XL-Semi-Bold-Letter-Spacing:-1px;--Heading-S-Light-Letter-Spacing:-0.5px;--Heading-S-Regular-Letter-Spacing:-0.5px;--Heading-S-Semi-Bold-Letter-Spacing:-0.5px;--Heading-M-Light-Letter-Spacing:-0.5px;--Heading-M-Regular-Letter-Spacing:-0.5px;--Heading-M-Semi-Bold-Letter-Spacing:-0.5px;--Heading-L-Regular-Letter-Spacing:-1px;--Heading-L-Light-Letter-Spacing:-1px;--Heading-L-Semi-Bold-Letter-Spacing:-1px;--Heading-XS-Light-Letter-Spacing:-0.5px;--Heading-XS-Regular-Letter-Spacing:-0.5px;--Heading-XS-Semi-Bold-Letter-Spacing:-0.5px;--Text-2XL-Regular-Letter-Spacing:0px;--Text-XL-Regular-Letter-Spacing:0px;--Text-L-Regular-Letter-Spacing:0px;--Text-M-Regular-Letter-Spacing:0px;--Text-S-Regular-Letter-Spacing:0px;--Text-2XL-Semi-Bold-Letter-Spacing:0px;--Text-XL-Semi-Bold-Letter-Spacing:0px;--Text-L-Semi-Bold-Letter-Spacing:0px;--Text-M-Semi-Bold-Letter-Spacing:0px;--Text-S-Semi-Bold-Letter-Spacing:0px;--Link-M-Semi-Bold-Letter-Spacing:0px;--Link-L-Semi-Bold-Letter-Spacing:0px;--Link-S-Semi-Bold-Letter-Spacing:0px;--Label-M-Semi-Bold-Letter-Spacing:0px;--Label-L-Semi-Bold-Letter-Spacing:0px;--Label-S-Semi-Bold-Letter-Spacing:0px;--Heading-2XS-Light-Letter-Spacing:0px;--Heading-2XS-Semi-Bold-Letter-Spacing:0px;--Heading-2XS-Regular-Letter-Spacing:0px;--Text-XS-Regular-Letter-Spacing:0px;--Text-XS-Semi-Bold-Letter-Spacing:-0.5px;--Text-2XL-Regular-Size:24px;--Text-XL-Regular-Size:20px;--Text-L-Regular-Size:16px;--Text-M-Regular-Size:14px;--Text-S-Regular-Size:12px;--Text-2XL-Semi-Bold-Size:24px;--Text-XL-Semi-Bold-Size:20px;--Text-L-Semi-Bold-Size:16px;--Text-M-Semi-Bold-Size:14px;--Text-S-Semi-Bold-Size:12px;--Text-XS-Regular-Size:10px;--Text-XS-Semi-Bold-Size:10px;--font-ubuntu:Ubuntu;--font-messina:Noto Sans Mono;--font-source-code-pro:Source Code Pro;--font-roboto:Roboto;}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Title Bar</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/planetbidsgravity/tokens.css">
+<link rel="stylesheet" href="ds/planetbidsgravity/components/bundle.css">
+<script src="ds/planetbidsgravity/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+/* Status rail (approved for all screens, Kenyon 10/28/2026; modelled on Vendor Compliance › Document Health size="strip").
+   Rest: a 4px segmented rail on the Title Bar's bottom edge (replaces the 1px bottom rule). Hover / keyboard focus thickens it to 8px.
+   Open: the panel rises from the rail to cover the whole Title Bar (clip-path from the bottom edge), 300ms ease-in-out; immediate with reduced motion. */
+[data-rail-vis]{transition:height 150ms ease-in-out}
+[data-rail-rest]:hover [data-rail-vis],[data-rail-rest]:focus-visible [data-rail-vis]{height:8px}
+[data-rail-rest]:focus-visible{outline:2px solid var(--Border-Focus);outline-offset:-2px}
+[data-rail-panel]{clip-path:inset(calc(100% - 4px) 0 0 0);visibility:hidden;transition:clip-path 300ms ease-in-out,visibility 0s linear 300ms}
+[data-rail-root][data-open="true"] [data-rail-panel]{clip-path:inset(0 0 0 0);visibility:visible;transition:clip-path 300ms ease-in-out,visibility 0s}
+[data-rail-panel]:focus-visible{outline:2px solid var(--Border-Focus);outline-offset:-2px}
+.rail-link{display:inline-flex;align-items:center;gap:var(--Space-XS);min-height:24px;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);font-weight:500;color:var(--Text-Link);white-space:nowrap}
+@media (prefers-reduced-motion: reduce){[data-rail-panel],[data-rail-vis]{transition:none!important}}
+/* Subtitle breadcrumb (12/01/2026): same type and color as the former subtitle (Text M Regular, Text/Secondary); links Text/Link; 24px min target (WCAG 2.2 2.5.8). */
+.stb-bc{min-width:0;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);font-weight:400;color:var(--Text-Secondary)}
+.stb-bc-ol{list-style:none;margin:0;padding:0;display:flex;align-items:center;min-width:0;white-space:nowrap}
+.stb-bc-li{display:flex;align-items:center;min-width:0;flex:0 0 auto}
+.stb-bc-li+.stb-bc-li::before{content:"\2022" / "";padding:0 var(--Space-S);color:var(--Text-Secondary)}
+.stb-bc-li[data-role="record"]{flex:0 100 auto}
+.stb-bc-li[data-role="current"]{flex:0 1 auto}
+.stb-bc-t{overflow:hidden;text-overflow:ellipsis;min-width:0}
+.stb-bc-a{display:inline-flex;align-items:center;min-height:24px;color:var(--Text-Link);text-decoration:none;border-radius:2px}
+.stb-bc-a:hover{color:var(--Text-Link-Hover, var(--Text-Link));text-decoration:underline}
+.stb-bc-a:focus-visible{outline:2px solid var(--Border-Focus);outline-offset:2px}
+</style>
+</helmet>
+<!-- Shared Title Bar (every Solicitation Details page). Title Bar / Desktop 72px, Title Bar/Tablet 56px (Tablet + Phone).
+     APPROVED EXCEPTION (Kenyon 10/28/2026, replaces the 10/22 Title Bar progress bar): workflow progress is a status rail on the Title Bar's bottom edge.
+     The record actions keep their normal size and position. Interacting with the rail (click / tap / Enter / Space), or clicking an empty part of the Title Bar,
+     raises the progress panel over the whole Title Bar, covering the actions; everything under it is inert. Close: X button, Escape, or a click outside. -->
+<div ref="{{rootRef}}" data-rail-root="" data-open="{{openAttr}}" onClick="{{barClick}}" style="position: relative; height: {{barH}}; box-sizing: border-box; background: var(--Surface-L3); font-family: Ubuntu, sans-serif; color: var(--Text-Primary); cursor: default">
+
+<!-- Normal Title Bar content: title + subtitle left, record actions right. Inert while the panel is open.
+     Record actions act on the whole solicitation: right-aligned, neutral outline (outline-mono), never filled Primary.
+     Order (Kenyon 11/04/2026): Archive, Re-issue, [Import], Export, left to right. Export (rightmost) is the Split Button default.
+     Import (Kenyon 11/04/2026): Line Items page only (showImport prop); Edit permission only; both modes. Approved exception to Gravity §3.5 (Import is a content action).
+     Labels: "Export" (accessible name "Export Solicitation"), "Re-issue" (accessible name "Re-issue Solicitation"), "Archive". Group name "Solicitation actions".
+     Visibility (Kenyon 11/04/2026): Export = every user, Read Only and Edit Mode. Archive and Re-issue = users with Edit permission only (canEdit), in both modes. Never hidden or disabled by Edit Mode.
+     Overflow: below 1100px of Title Bar width (1200px with Import) and at Tablet/Phone, one Split Button (default Export; dropdown Archive, Re-issue, [Import]). Without Edit permission only Export shows, as a single button.
+     Page outputs (Kenyon 11/16/2026): optional `outputs` prop, page-specific reports/exports (Prospective Bidders: Status Reasons Report, Export Bidders) between [Import] and Export; every user, both modes; Split Button dropdown items after Re-issue / Import.
+     OPEN: which stages allow Archive and Re-issue; Archive vs Unarchive; what Export produces; Archive / Re-issue during unsaved Edit Mode changes. -->
+<div ref="{{contentRef}}" style="height: 100%; box-sizing: border-box; padding: {{barPad}}; display: flex; align-items: center; justify-content: space-between; gap: var(--Space-L)">
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column">
+<h1 title="{{title}}" style="margin: 0; font-size: {{titleSize}}; line-height: {{titleLine}}; font-weight: 500; color: var(--Text-Primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{title}}</h1>
+<!-- SUBTITLE BREADCRUMB (Kenyon 12/01/2026; cross-module standard): Record ID • Page [• Sub-page or Child ID]. Separator " • ".
+     Record ID is never a link. The Page (Side Nav label) is a link only when a sub-page or child record is shown (returns to the page, same as Back); otherwise plain text.
+     The last location is plain text with aria-current="page". Narrow: the Record ID truncates first. Gravity Breadcrumb is not in the React bundle: native nav/ol stand-in (gap). -->
+<nav aria-label="Breadcrumb" class="stb-bc" title="{{subtitle}}" style="margin: {{subMargin}}"><ol class="stb-bc-ol"><sc-for list="{{crumbs}}" as="b" hint-placeholder-count="2"><li class="stb-bc-li" data-role="{{b.role}}"><sc-if value="{{b.isLink}}" hint-placeholder-val="{{false}}"><a href="#" class="stb-bc-a" onClick="{{b.go}}">{{b.label}}</a></sc-if><sc-if value="{{b.isText}}" hint-placeholder-val="{{true}}"><span class="stb-bc-t" aria-current="{{b.current}}">{{b.label}}</span></sc-if></li></sc-for></ol></nav>
+</div>
+<!-- Child record (optional `titleText`, `subtitleText`, `actions`, `actionsLabel`; Submissions › Vendor Submission Details 11/19/2026): the record's own actions replace the
+     solicitation actions (e.g. Print Submission; group "Submission actions"). Outline Buttons, right-aligned. The status rail stays. -->
+<sc-if value="{{customActions}}" hint-placeholder-val="{{false}}">
+<div role="group" aria-label="{{actionsLabel}}" style="flex: 0 0 auto; display: flex; align-items: center; gap: var(--Space-S)">
+<sc-for list="{{actions}}" as="o" hint-placeholder-count="1">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="outline-mono" size="md" aria-label="{{o.aria}}" on-click="{{o.onClick}}">{{o.label}} <x-import component-from-global-scope="PlanetbidsGravity.Icon" name="{{o.icon}}" size="sm" aria-hidden="true"></x-import></x-import>
+</sc-for>
+</div>
+</sc-if>
+<sc-if value="{{defaultActions}}" hint-placeholder-val="{{true}}">
+<div role="group" aria-label="Solicitation actions" style="flex: 0 0 auto; display: flex; align-items: center; gap: var(--Space-S)">
+<!-- Overflow ONE ACTION AT A TIME (Kenyon 11/19/2026, all toolbars): actions move leftmost-first into the Split Button (default = Export, the rightmost, happy-path action)
+     one by one, only while the Title Bar still doesn't fit. The Split Button appears only once the first action has moved. Tablet/Phone: all actions in the Split Button (registry). -->
+<sc-for list="{{visActs}}" as="o" hint-placeholder-count="2">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="outline-mono" size="md" aria-label="{{o.aria}}" on-click="{{o.onClick}}">{{o.label}} <x-import component-from-global-scope="PlanetbidsGravity.Icon" name="{{o.icon}}" size="sm" aria-hidden="true"></x-import></x-import>
+</sc-for>
+<sc-if value="{{showExportBtn}}" hint-placeholder-val="{{true}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="outline-mono" size="md" aria-label="Export Solicitation" on-click="{{exportRec}}">Export <x-import component-from-global-scope="PlanetbidsGravity.Icon" name="download" size="sm" aria-hidden="true"></x-import></x-import>
+</sc-if>
+<sc-if value="{{showSplit}}" hint-placeholder-val="{{false}}">
+<!-- Menu items: Gravity SplitButton.Item (Gravity Dropdown menu item, role menuitem) holding a Gravity Button. The wrapper runs the chosen action for mouse and keyboard (Enter/Space on the menu item). -->
+<span onClick="{{splitAct}}" style="display: inline-flex">
+<x-import component-from-global-scope="PlanetbidsGravity.SplitButton" primary-variant="outline-mono" size="md" primary-label="Export" on-primary-click="{{exportRec}}" dropdown-aria-label="More solicitation actions">
+<sc-for list="{{splitActs}}" as="o" hint-placeholder-count="1">
+<x-import component-from-global-scope="PlanetbidsGravity.SplitButton.Item"><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="tertiary-mono" size="md" tabindex="-1" aria-label="{{o.aria}}" data-sb-action="{{o.key}}">{{o.label}}</x-import></x-import>
+</sc-for>
+</x-import>
+</span>
+</sc-if>
+</div>
+</sc-if>
+</div>
+
+<!-- Rest state: the rail. A real button (keyboard + screen reader). Visible bar 4px on the bottom edge; hit area 16px tall, inside the Title Bar's bottom padding so it never overlaps the title or the actions.
+     Segments: one per workflow step, width proportional to planned days; Completed = Background/Brand, In Progress = Background/Attention, Pending = Background/Neutral (same mapping as the Workflow page). -->
+<button type="button" data-rail-rest="" aria-expanded="{{open}}" aria-controls="tb-rail-panel" aria-label="{{restLabel}}" title="{{restTip}}" tabindex="{{restTab}}" onClick="{{toggle}}" style="position: absolute; left: 0; right: 0; bottom: 0; height: 16px; margin: 0; padding: 0; border: 0; background: transparent; cursor: pointer; display: flex; align-items: flex-end">
+<span data-rail-vis="" aria-hidden="true" style="flex: 1 1 auto; height: 4px; display: flex; gap: 2px; background: var(--Surface-L3)">
+<sc-for list="{{segments}}" as="seg" hint-placeholder-count="6">
+<span style="flex: {{seg.days}} 1 0; min-width: 4px; height: 100%; background: {{seg.bg}}"></span>
+</sc-for>
+</span>
+</button>
+
+<!-- Open state: the progress panel, covering the whole Title Bar (same height). -->
+<div id="tb-rail-panel" ref="{{panelRef}}" data-rail-panel="" role="region" aria-label="Workflow progress" tabindex="-1" style="position: absolute; inset: 0; box-sizing: border-box; padding: {{panelPad}}; display: flex; align-items: center; gap: var(--Space-L); background: var(--Surface-L3); border-bottom: 1px solid var(--Border-Subtle)">
+
+<sc-if value="{{wide}}" hint-placeholder-val="{{true}}">
+<!-- Desktop: current step | full segmented bar with counts and legend | Go to Workflow | Close -->
+<div style="flex: 0 1 300px; min-width: 0; display: flex; flex-direction: column">
+<span style="font-size: var(--Label-S-Semi-Bold-Size); line-height: var(--Label-S-Semi-Bold-Line-Height); font-weight: 500; color: var(--Text-Secondary)">Current step · {{stepOf}}</span>
+<span title="{{current}}" style="font-size: var(--Text-L-Regular-Size); line-height: var(--Text-L-Regular-Line-Height); font-weight: 500; color: var(--Text-Primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{current}}</span>
+<span style="font-size: var(--Text-S-Regular-Size); line-height: 16px; color: var(--Text-Secondary); white-space: nowrap">{{currentDays}} days planned</span>
+</div>
+<div style="flex: 1 1 auto; min-width: 200px; display: flex; flex-direction: column; gap: 4px">
+<div aria-hidden="true" style="display: flex; justify-content: space-between; align-items: baseline; gap: var(--Space-S); font-size: var(--Text-S-Regular-Size); line-height: 16px; color: var(--Text-Secondary); white-space: nowrap">
+<span style="display: flex; gap: var(--Space-M)">
+<span style="display: inline-flex; align-items: center; gap: var(--Space-XS)"><span style="width: 8px; height: 8px; border-radius: 2px; background: var(--Background-Brand)"></span>Completed</span>
+<span style="display: inline-flex; align-items: center; gap: var(--Space-XS)"><span style="width: 8px; height: 8px; border-radius: 2px; background: var(--Background-Attention)"></span>In progress</span>
+<span style="display: inline-flex; align-items: center; gap: var(--Space-XS)"><span style="width: 8px; height: 8px; border-radius: 2px; background: var(--Background-Neutral)"></span>Pending</span>
+</span>
+<span style="font-family: var(--Family-Secondary), 'Noto Sans Mono', monospace">{{elapsed}} of {{totalDays}} days · {{done}} of {{stepCount}} steps · <b style="color: var(--Text-Primary)">{{pct}}%</b></span>
+</div>
+<div role="progressbar" aria-label="Workflow progress" aria-valuemin="0" aria-valuemax="{{totalDays}}" aria-valuenow="{{elapsed}}" aria-valuetext="{{valueText}}" style="height: 12px; display: flex; gap: 2px">
+<sc-for list="{{segments}}" as="seg" hint-placeholder-count="6">
+<div title="{{seg.tip}}" style="flex: {{seg.days}} 1 0; min-width: 4px; height: 12px; border-radius: 2px; background: {{seg.bg}}"></div>
+</sc-for>
+</div>
+</div>
+<sc-if value="{{showWfLink}}" hint-placeholder-val="{{true}}"><a class="rail-link" href="Main.dc.html" style="flex: 0 0 auto">Go to Workflow <x-import component-from-global-scope="PlanetbidsGravity.Icon" name="arrow-right" size="sm" aria-hidden="true"></x-import></a></sc-if>
+</sc-if>
+
+<sc-if value="{{compact}}" hint-placeholder-val="{{false}}">
+<!-- Tablet / Phone (56px): current step + percentage over an 8px bar | Close -->
+<div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: var(--Space-S); min-width: 0">
+<span title="{{current}}" style="min-width: 0; font-size: var(--Text-M-Regular-Size); line-height: var(--Text-M-Regular-Line-Height); font-weight: 500; color: var(--Text-Primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{stepOf}}: {{current}}</span>
+<span style="flex: 0 0 auto; font-family: var(--Family-Secondary), 'Noto Sans Mono', monospace; font-size: var(--Text-S-Regular-Size); line-height: 16px; font-weight: 700; color: var(--Text-Primary)">{{pct}}%</span>
+</div>
+<div role="progressbar" aria-label="Workflow progress" aria-valuemin="0" aria-valuemax="{{totalDays}}" aria-valuenow="{{elapsed}}" aria-valuetext="{{valueText}}" style="height: 8px; display: flex; gap: 2px">
+<sc-for list="{{segments}}" as="seg" hint-placeholder-count="6">
+<div style="flex: {{seg.days}} 1 0; min-width: 3px; height: 8px; border-radius: 2px; background: {{seg.bg}}"></div>
+</sc-for>
+</div>
+</div>
+</sc-if>
+
+<x-import component-from-global-scope="PlanetbidsGravity.ButtonIcon" icon="x" variant="tertiary-mono" size="md" aria-label="Hide workflow progress" title="Hide workflow progress" on-click="{{closeBtn}}" style="flex: 0 0 auto"></x-import>
+</div>
+
+<span aria-live="polite" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">{{announce}}</span>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"tier":{"editor":"enum","default":"","options":["","widescreen","desktop","tablet","phone"],"section":"Responsive"},"section":{"editor":"text","default":""},"editing":{"editor":"boolean","default":false},"canEdit":{"editor":"boolean","default":true,"section":"Permissions"},"showImport":{"editor":"boolean","default":false},"importLabel":{"editor":null},"onImport":{"editor":null},"outputs":{"editor":null},"titleText":{"editor":null},"subtitleText":{"editor":null},"recordId":{"editor":null},"subpage":{"editor":null},"childId":{"editor":null},"onSection":{"editor":null},"actions":{"editor":null},"actionsLabel":{"editor":null},"startOpen":{"editor":"boolean","default":false,"section":"States"},"$preview":{"width":1440,"height":72}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { w: 1440, open: !!(props && props.startOpen), announce: '' };
+    this._rootRef = (el) => { this._root = el; };
+    this._contentRef = (el) => { this._content = el; this.syncInert(); };
+    this._panelRef = (el) => { this._panel = el; };
+  }
+  _crumbs(section) {
+    const p = this.props; const rec = p.recordId || 'RFQ-00-000';
+    const T = (label, role, current) => ({ label, role, isText: true, isLink: false, current: current ? 'page' : undefined });
+    const L = (label) => ({ label, role: 'page', isText: false, isLink: true, go: (e) => { if (e && e.preventDefault) e.preventDefault(); if (p.onSection) p.onSection(); } });
+    let crumbs;
+    // Order is always Record ID • Page • deeper level (Kenyon 12/01/2026): a child record (e.g. Bid 10001) is the last, current segment.
+    if (p.childId) crumbs = [T(rec, 'record', false), ...(section ? [p.onSection ? L(section) : T(section, 'page', false)] : []), T(p.childId, 'current', true)];
+    else if (p.subpage) crumbs = [T(rec, 'record', false), ...(section ? [p.onSection ? L(section) : T(section, 'page', false)] : []), T(p.subpage, 'current', true)];
+    else if (p.subtitleText && !section) crumbs = [T(p.subtitleText, 'current', true)];
+    else crumbs = [T(rec, 'record', !section), ...(section ? [T(section, 'current', true)] : [])];
+    const subtitle = crumbs.map((c) => c.label).join(' \u2022 ');
+    this._docTitle = crumbs.map((c) => c.label).reverse().concat('Solicitations').join(' \u2022 ');
+    return { crumbs, subtitle };
+  }
+  _setDocTitle() { try { if (this._docTitle && document.title !== this._docTitle) document.title = this._docTitle; } catch (e) {} }
+  componentDidMount() {
+    setTimeout(() => this._setDocTitle(), 0);
+    if (this._root && typeof ResizeObserver !== 'undefined') {
+      this._ro = new ResizeObserver((entries) => {
+        const w = Math.round(entries[0].contentRect.width);
+        if (w && w !== this.state.w) this.setState({ w });
+      });
+      this._ro.observe(this._root);
+    }
+    // Close on Escape (focus returns to the rail) or on a pointer press outside the Title Bar.
+    this._onKey = (e) => { if (e.key === 'Escape' && this.state.open) this.close(true); };
+    this._onDown = (e) => { if (this.state.open && this._root && !this._root.contains(e.target)) this.close(false); };
+    document.addEventListener('keydown', this._onKey);
+    document.addEventListener('pointerdown', this._onDown, true);
+    this.syncInert();
+  }
+  componentDidUpdate(prevProps) {
+    this._setDocTitle();
+    if (prevProps.startOpen !== this.props.startOpen) this.setState({ open: !!this.props.startOpen });
+    this.syncInert();
+  }
+  componentWillUnmount() {
+    if (this._ro) this._ro.disconnect();
+    document.removeEventListener('keydown', this._onKey);
+    document.removeEventListener('pointerdown', this._onDown, true);
+    clearTimeout(this._ft);
+  }
+  // While the panel is up, the title and actions underneath are covered and inert (not focusable, not announced).
+  syncInert() {
+    if (!this._content) return;
+    if (this.state.open) this._content.setAttribute('inert', ''); else this._content.removeAttribute('inert');
+  }
+  open() {
+    if (this.state.open) return;
+    this.setState({ open: true, announce: 'Workflow progress shown' }, () => {
+      clearTimeout(this._ft);
+      this._ft = setTimeout(() => { if (this._panel) this._panel.focus({ preventScroll: true }); }, 50);
+    });
+  }
+  close(returnFocus) {
+    if (!this.state.open) return;
+    this.setState({ open: false, announce: 'Workflow progress hidden' }, () => {
+      if (!returnFocus || !this._root) return;
+      const rest = this._root.querySelector('[data-rail-rest]');
+      if (rest) rest.focus({ preventScroll: true });
+    });
+  }
+  renderVals() {
+    const w = this.state.w;
+    const tier = this.props.tier || (w >= 1440 ? 'widescreen' : w >= 1024 ? 'desktop' : w >= 768 ? 'tablet' : 'phone');
+    const small = tier === 'tablet' || tier === 'phone';
+    // Same workflow as the Workflow page (Main.dc.html). Keep these two lists identical (Gravity §3.2: one shared value). Sample data only.
+    const steps = [
+      { name: 'Sole-source justification', days: 2 },
+      { name: 'Contract drafting', days: 5 },
+      { name: 'Legal — draft the contract', days: 10 },
+      { name: 'Approval — Contract Execution', days: 4 },
+      { name: 'Contract securities', days: 5 },
+      { name: 'Publish award notice', days: 2 }
+    ];
+    const active = 2;
+    const totalDays = steps.reduce((s, x) => s + x.days, 0);
+    const elapsed = steps.slice(0, active).reduce((s, x) => s + x.days, 0);
+    const pct = Math.round((elapsed / totalDays) * 100);
+    const segments = steps.map((s, i) => {
+      const state = i < active ? 'completed' : i === active ? 'in progress' : 'pending';
+      return {
+        days: s.days,
+        bg: state === 'completed' ? 'var(--Background-Brand)' : state === 'in progress' ? 'var(--Background-Attention)' : 'var(--Background-Neutral)',
+        tip: s.name + ' · ' + s.days + ' days · ' + state
+      };
+    });
+    const current = steps[active].name;
+    const stepOf = 'Step ' + (active + 1) + ' of ' + steps.length;
+    const valueText = elapsed + ' of ' + totalDays + ' days, ' + active + ' of ' + steps.length + ' steps complete, ' + pct + ' percent. Current step: ' + current + ', ' + steps[active].days + ' days planned.';
+    const canEdit = this.props.canEdit !== false;
+    const importOn = !!this.props.showImport && canEdit;
+    const outputs = Array.isArray(this.props.outputs) ? this.props.outputs : [];
+    // Actions left to right; Export (rightmost, happy path) is the Split Button default. Estimated widths: label × 8.4 + icon 24 + padding/gap 40.
+    const acts = [
+      ...(canEdit ? [{ key: 'archive', label: 'Archive', aria: 'Archive', icon: 'archive', onClick: () => {} }, { key: 'reissue', label: 'Re-issue', aria: 'Re-issue Solicitation', icon: 'refresh-cw', onClick: () => {} }] : []),
+      ...(importOn ? [{ key: 'import', label: 'Import', aria: this.props.importLabel || 'Import', icon: 'upload', onClick: () => { if (this.props.onImport) this.props.onImport(); } }] : []),
+      ...outputs
+    ];
+    const bw = (l) => Math.ceil(String(l).length * 8.4) + 24 + 40;
+    const availActs = w - 2 * 16 - 360; // Title Bar padding and a minimum title width (360px) before actions move
+    let moved = small ? acts.length : 0;
+    const fits = (m) => acts.slice(m).reduce((n, a) => n + bw(a.label), 0) + (m ? bw('Export') + 40 : bw('Export')) <= availActs;
+    while (!small && moved < acts.length && !fits(moved)) moved++;
+    const split = moved > 0;
+    const open = this.state.open;
+    const section = this.props.section || '';
+    return {
+      rootRef: this._rootRef, contentRef: this._contentRef, panelRef: this._panelRef,
+      open, openAttr: open ? 'true' : 'false', restTab: open ? -1 : 0,
+      barH: small ? '56px' : '72px',
+      barPad: small ? 'var(--Space-M)' : 'var(--Space-L)',
+      panelPad: small ? '0 var(--Space-S) 0 var(--Space-M)' : '0 var(--Space-M) 0 var(--Space-L)',
+      titleSize: small ? 'var(--Heading-S-Semi-Bold-Size)' : 'var(--Heading-L-Semi-Bold-Size)',
+      titleLine: small ? 'var(--Heading-S-Semi-Bold-Line-Height)' : 'var(--Heading-L-Semi-Bold-Line-Height)',
+      subMargin: small ? '0' : '-4px 0 0',
+      // Title = solicitation name; subtitle = Invitation #. Below Desktop the subtitle also mirrors the active Side Nav item (Side Nav hidden there). Neutral placeholders.
+      title: this.props.titleText || 'Sample Water Services RFQ',
+      // Subtitle breadcrumb (Kenyon 12/01/2026): props recordId (default 'RFQ-00-000'), section (Side Nav label), optional subpage, optional childId, onSection (return to the page).
+      ...this._crumbs(section),
+      customActions: Array.isArray(this.props.actions), defaultActions: !Array.isArray(this.props.actions), actions: Array.isArray(this.props.actions) ? this.props.actions : [], actionsLabel: this.props.actionsLabel || 'Record actions',
+      yes: true,
+      // Record actions never change with Edit Mode. Permission: Export for everyone; Archive and Re-issue only with Edit permission (canEdit, default true).
+      canEdit, importOn, outputs,
+      importLabel: this.props.importLabel || 'Import',
+      importAct: () => { if (this.props.onImport) this.props.onImport(); },
+      visActs: acts.slice(moved), splitActs: acts.slice(0, moved), showExportBtn: !split, showSplit: split,
+      splitAct: (e) => { const item = e && e.target && e.target.closest ? e.target.closest('[role="menuitem"]') : null; const tag = item ? (item.matches('[data-sb-action]') ? item : item.querySelector('[data-sb-action]')) : null; const a = tag && acts.find((x) => x.key === tag.getAttribute('data-sb-action')); if (a && a.onClick) a.onClick(); },
+      // Prototype: Archive, Export and Re-issue flows are out of scope; the click is a no-op.
+      exportRec: () => {}, reissue: () => {}, archive: () => {},
+      // "Go to Workflow" is omitted on the Workflow page itself.
+      showWfLink: section !== 'Workflow',
+      wide: !small, compact: small,
+      segments, totalDays, elapsed, pct, done: active, stepCount: steps.length,
+      current, currentDays: steps[active].days, stepOf, valueText,
+      restLabel: 'Show workflow progress: ' + pct + ' percent, ' + stepOf.toLowerCase() + ', ' + current,
+      restTip: 'Workflow progress: ' + pct + '% · ' + current + '. Select to show details.',
+      announce: this.state.announce,
+      toggle: (e) => { if (e && e.stopPropagation) e.stopPropagation(); this.state.open ? this.close(true) : this.open(); },
+      closeBtn: () => this.close(true),
+      // A click on an empty part of the Title Bar (not on a control) also raises the panel.
+      barClick: (e) => {
+        if (this.state.open) return;
+        const t = e && e.target;
+        if (t && t.closest && t.closest('a, button, input, select, textarea, [role="button"], [role="menuitem"], [tabindex]')) return;
+        this.open();
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>

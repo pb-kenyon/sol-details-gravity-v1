@@ -1,0 +1,718 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--Text-Primary:#1a1a1a;--Text-Secondary:#404040;--Text-Tertiary:#666666;--Text-Subtle:#808080;--Text-Primary-Inverse:#e5e5e5;--Text-Secondary-Inverse:#d1d1d1;--Text-Tertiary-Inverse:#bfbfbf;--Text-Selected:#1b3b62;--Text-Disabled:#595959;--Text-Disabled-Read-Only:#404040;--Text-Brand:#2f5c96;--Text-Brand-Subtle:#1b3b62;--Text-Link:#3355ff;--Text-Link-Hover:#2945ce;--Text-Link-Pressed:#1f349d;--Text-Required:#ba1515;--Text-Attention:#daa20b;--Text-Warning:#954e08;--Text-Negative:#ba1515;--Text-Negative-Hover:#7a1f1f;--Text-Negative-Pressed:#491717;--Text-Positive:#007c29;--Text-Primary-Static:#1a1a1a;--Text-Secondary-Static:#333333;--Text-Tertiary-Static:#666666;--Text-Primary-Inverse-Static:#e5e5e5;--Text-Secondary-Inverse-Static:#dbdbdb;--Text-Tertiary-Inverse-Static:#cccccc;--Text-Canvas-Palette-Neutral-1:#757575;--Text-Canvas-Palette-Neutral-2:#4d4d4d;--Text-Canvas-Palette-Neutral-3:#333333;--Text-Canvas-Palette-Neutral-4:#191919;--Text-Canvas-Palette-Red-1:#ee0000;--Text-Canvas-Palette-Red-2:#b50505;--Text-Canvas-Palette-Red-3:#670505;--Text-Canvas-Palette-Red-4:#2c0808;--Text-Canvas-Palette-Orange-1:#b26000;--Text-Canvas-Palette-Orange-2:#763f00;--Text-Canvas-Palette-Orange-3:#4d2900;--Text-Canvas-Palette-Orange-4:#1a0e00;--Text-Canvas-Palette-Yellow-1:#767a00;--Text-Canvas-Palette-Yellow-2:#595c00;--Text-Canvas-Palette-Yellow-3:#3b3d00;--Text-Canvas-Palette-Yellow-4:#191a00;--Text-Canvas-Palette-Green-1:#258733;--Text-Canvas-Palette-Green-2:#1f702a;--Text-Canvas-Palette-Green-3:#14481b;--Text-Canvas-Palette-Green-4:#0b280f;--Text-Canvas-Palette-Blue-1:#1f44ff;--Text-Canvas-Palette-Blue-2:#0024d9;--Text-Canvas-Palette-Blue-3:#001892;--Text-Canvas-Palette-Blue-4:#000a3c;--Text-Canvas-Palette-Purple-1:#b028ff;--Text-Canvas-Palette-Purple-2:#8300cf;--Text-Canvas-Palette-Purple-3:#510080;--Text-Canvas-Palette-Purple-4:#1c002c;--Background-Primary:#ffffff;--Background-Hover:#e5e5e5;--Background-Pressed:#dbdbdb;--Background-Neutral:#dbdbdb;--Background-Neutral-Hover:#d1d1d1;--Background-Neutral-Pressed:#b3b3b3;--Background-Selected:#d9e4fc;--Background-Focus:#ecf1fc;--Background-Subtle:#e5e5e5;--Background-Very-Subtle:#f0f0f0;--Background-Subtlest:#fafafa;--Background-Inverse:#1a1a1a;--Background-Disabled:#dbdbdb;--Background-Table-Row:#ffffff;--Background-Table-Row-Alt:#f5f5f5;--Background-Brand:#2f5c96;--Background-Brand-Alt:#445872;--Background-Brand-Hover:#1b3b62;--Background-Brand-Pressed:#153254;--Background-Brand-Subtle:#b9d0ff;--Background-Brand-Subtlest:#ecf1fc;--Background-Brand-Subtle-Hover:#d9e4fc;--Background-Brand-Subtle-Pressed:#b9d0ff;--Background-Brand-Very-Subtle:#d9e4fc;--Background-Info:#5a76ff;--Background-Info-Subtle:#d0d8ff;--Background-Attention:#ffbd0a;--Background-Attention-Hover:#daa20b;--Background-Attention-Pressed:#a17a12;--Background-Attention-Subtle:#fef2d0;--Background-Attention-Very-Subtle:#fef8e6;--Background-Attention-Subtlest:#fffbf2;--Background-Warning:#f27f0d;--Background-Warning-Hover:#c4670b;--Background-Warning-Pressed:#954e08;--Background-Warning-Subtle:#fce1c7;--Background-Warning-Very-Subtle:#fff4e9;--Background-Warning-Subtlest:#fff8f2;--Background-Negative:#ba1515;--Background-Negative-Hover:#7a1f1f;--Background-Negative-Pressed:#491717;--Background-Negative-Subtle:#f9caca;--Background-Negative-Very-Subtle:#fbeaea;--Background-Negative-Subtlest:#fdfafa;--Background-Positive:#009933;--Background-Positive-Subtle:#c4e7d0;--Background-Positive-Very-Subtle:#e0f1e6;--Background-Positive-Subtlest:#f4f9f6;--Background-Positive-Chip:#3cb665;--Background-Mono:#1a1a1a;--Background-Mono-Hover:#333333;--Background-Mono-Pressed:#4c4c4c;--Background-Inverse-Static:#1a1a1a;--Background-System-Static:#000000;--Background-Comment-Important:#f07272;--Background-Comment:#f7b06a;--Background-Project-Intake:#fce1c7;--Background-Project-Initial-Sourcing:#f9c998;--Background-Project-Solicitation:#ecf1fc;--Background-Project-Tendering:#d9e4fc;--Background-Project-Evaluation:#b9d0ff;--Background-Project-Contracting:#e0f1e6;--Background-Project-Fullfillment:#a7dcb9;--Background-Project-Payments:#70c98e;--Background-Heatmap-Red-L10:#ff6161;--Background-Heatmap-Red-L9:#ff7c7c;--Background-Heatmap-Red-L8:#ff9595;--Background-Heatmap-Red-L7:#ffa4a4;--Background-Heatmap-Red-L6:#ffb3b3;--Background-Heatmap-Red-L5:#ffc3c3;--Background-Heatmap-Red-L4:#ffd2d2;--Background-Heatmap-Red-L3:#ffe1e1;--Background-Heatmap-Red-L2:#fff0f0;--Background-Heatmap-Red-L1:#fff5f5;--Background-Heatmap-Orange-L10:#f3811c;--Background-Heatmap-Orange-L9:#f59038;--Background-Heatmap-Orange-L8:#f6a055;--Background-Heatmap-Orange-L7:#f8b071;--Background-Heatmap-Orange-L6:#f9bf8c;--Background-Heatmap-Orange-L5:#facda5;--Background-Heatmap-Orange-L4:#fcdabd;--Background-Heatmap-Orange-L3:#fde6d3;--Background-Heatmap-Orange-L2:#fef0e4;--Background-Heatmap-Orange-L1:#fef7f1;--Background-Heatmap-Yellow-L10:#fdbd00;--Background-Heatmap-Yellow-L9:#fdc41a;--Background-Heatmap-Yellow-L8:#fdca33;--Background-Heatmap-Yellow-L7:#fed14d;--Background-Heatmap-Yellow-L6:#fed766;--Background-Heatmap-Yellow-L5:#fede80;--Background-Heatmap-Yellow-L4:#fee599;--Background-Heatmap-Yellow-L3:#feebb3;--Background-Heatmap-Yellow-L2:#fff2cc;--Background-Heatmap-Yellow-L1:#fff8e6;--Background-Heatmap-Green-L10:#009933;--Background-Heatmap-Green-L9:#18a447;--Background-Heatmap-Green-L8:#30af5a;--Background-Heatmap-Green-L7:#48b96e;--Background-Heatmap-Green-L6:#60c481;--Background-Heatmap-Green-L5:#78cf95;--Background-Heatmap-Green-L4:#90daa8;--Background-Heatmap-Green-L3:#a8e5bc;--Background-Heatmap-Green-L2:#c0f0d0;--Background-Heatmap-Green-L1:#d8fae3;--Background-Heatmap-Blue-L10:#77b2ff;--Background-Heatmap-Blue-L9:#86bbff;--Background-Heatmap-Blue-L8:#95c3ff;--Background-Heatmap-Blue-L7:#a4ccff;--Background-Heatmap-Blue-L6:#b3d4ff;--Background-Heatmap-Blue-L5:#c3ddff;--Background-Heatmap-Blue-L4:#d2e5ff;--Background-Heatmap-Blue-L3:#e1eeff;--Background-Heatmap-Blue-L2:#f0f6ff;--Background-Heatmap-Blue-L1:#f5f9ff;--Background-Heatmap-Purple-L10:#9471ff;--Background-Heatmap-Purple-L9:#9e81ff;--Background-Heatmap-Purple-L8:#a78fff;--Background-Heatmap-Purple-L7:#b19eff;--Background-Heatmap-Purple-L6:#bcacff;--Background-Heatmap-Purple-L5:#c6baff;--Background-Heatmap-Purple-L4:#d1c8ff;--Background-Heatmap-Purple-L3:#ddd5ff;--Background-Heatmap-Purple-L2:#e8e3ff;--Background-Heatmap-Purple-L1:#f4f0ff;--Icon-Primary:#1a1a1a;--Icon-Secondary:#404040;--Icon-Tertiary:#666666;--Icon-Subtle:#808080;--Icon-Inverse:#e5e5e5;--Icon-Selected:#1b3b62;--Icon-Disabled:#666666;--Icon-Link:#3355ff;--Icon-Link-Hover:#2945ce;--Icon-Link-Pressed:#1f349d;--Icon-Brand:#2f5c96;--Icon-Brand-2:#1b3b62;--Icon-Neutral:#1a1a1a;--Icon-Neutral-Secondary:#333333;--Icon-Neutral-Tertiary:#4c4c4c;--Icon-Info:#3355ff;--Icon-Warning:#954e08;--Icon-Attention:#daa20b;--Icon-Negative:#ba1515;--Icon-Positive:#007c29;--Icon-Primary-Static:#1a1a1a;--Icon-Inverse-Static:#e5e5e5;--Border-Primary:#b3b3b3;--Icon-Rating:#2f5c96;--Icon-VL-Brand:#2b5926;--Icon-PB-Brand:#0a1c33;--Border-Subtle:#dbdbdb;--Border-Very-Subtle:#e5e5e5;--Border-Subtlest:#f0f0f0;--Border-Focus:#3355ff;--Border-Inverse:#ffffff;--Border-Selected:#3355ff;--Border-Disabled:#cccccc;--Border-Brand:#2f5c96;--Border-Info:#3355ff;--Border-Attention:#bd8e0f;--Border-Warning:#954e08;--Border-Negative:#e61a1a;--Border-Positive:#009933;--Border-Project-Intake:#c4670b;--Border-Project-Initial-Sourcing:#c4670b;--Border-Project-Solicitation:#1b3b62;--Border-Project-Tendering:#1b3b62;--Border-Project-Evaluation:#1b3b62;--Border-Project-Contracting:#14632e;--Border-Project-Fulfillment:#14632e;--Border-Project-Payments:#14632e;--Surface-L0:#ebebeb;--Surface-L1:#f0f0f0;--Surface-L2:#f5f5f5;--Surface-L3:#fafafa;--Surface-L4:#fafafa;--Surface-L5:#fafafa;--Surface-L6:#fafafa;--Surface-Edit-Mode:#d0d6e3;--Overlay-30:#ffffff4d;--Border-Mono:#1a1a1a;--Overlay-30-Static:#ffffff4d;--Overlay-30-Inverse:#0000004d;--Overlay-30-Inverse-Static:#0000004d;--Overlay-70:#ffffffb3;--Overlay-70-Static:#ffffffb3;--Overlay-70-Inverse:#000000b3;--Overlay-70-Inverse-Static:#000000b3;--Border-Comment-Important:#f07272;--Border-Comment:#f7b06a;--Brand-PB-Primary-Navy:#0a1c33;--Brand-PB-Primary-Blue:#0066ff;--Brand-PB-Primary-Light:#d6e0e5;--Brand-PB-Logo-Planet-Text:#ffffff;--Brand-PB-Logo-Planet-Background:#0a1c33;--Brand-PB-Logo-Bids-Background:#0066ff;--Brand-PB-Logo-Bids-Text:#ffffff;--Brand-VL-Primary-Navy:#141e2f;--Brand-VL-Primary-Blue:#5bb9eb;--Brand-VL-Primary-Green:#73c82c;--Brand-VL-Primary-Light:#797a7b;--Brand-VL-Logo-Text-Primary:#141e2f;--Brand-VL-Logo-Text-Secondary:#797a7b;--Brand-VL-Accessible-Background:#2b5926;--Brand-VL-Accessible-Text:#377b00;--Neutral-0:#ffffff;--Neutral-10:#fafafa;--Neutral-20:#f5f5f5;--Neutral-30:#f0f0f0;--Neutral-40:#ebebeb;--Neutral-50:#e5e5e5;--Neutral-75:#e0e0e0;--Neutral-100:#dbdbdb;--Neutral-125:#d6d6d6;--Neutral-150:#d1d1d1;--Neutral-200:#cccccc;--Neutral-250:#bfbfbf;--Neutral-300:#b3b3b3;--Neutral-350:#a6a6a6;--Neutral-400:#999999;--Neutral-450:#8c8c8c;--Neutral-500:#808080;--Neutral-550:#737373;--Neutral-600:#666666;--Neutral-650:#595959;--Neutral-700:#4c4c4c;--Neutral-750:#404040;--Neutral-800:#333333;--Neutral-850:#262626;--Neutral-900:#1a1a1a;--Neutral-950:#0d0d0d;--Neutral-975:#050505;--Neutral-1000:#000000;--Neutral-0--30:#ffffff4d;--Neutral-0--70:#ffffffb3;--Neutral-1000--30:#0000004d;--Neutral-1000--70:#000000b3;--Brand-50:#f3f7ff;--Brand-100:#ecf1fc;--Brand-150:#d9e4fc;--Brand-200:#b9d0ff;--Brand-250:#76a0f5;--Brand-300:#78a5ed;--Brand-400:#4380cd;--Brand-500:#2f5c96;--Brand-600:#1b3b62;--Brand-700:#153254;--Brand-800:#112945;--Brand-PB-Secondary-Yellow-25:#fffbf2;--Brand-850:#0e233c;--Brand-PB-Secondary-Blue-50:#ecf8fe;--Brand-900:#0b1a2b;--Brand-PB-Secondary-Yellow-50:#fef8e6;--Brand-950:#091523;--Brand-975:#050d16;--Brand-1000:#02080f;--Brand-PB-Secondary-Yellow-100:#fef2d0;--Brand-PB-Secondary-Blue-100:#d9f1fc;--Brand-PB-Secondary-Green-50:#f1faef;--Brand-Gravity-Black:#1c1c1c;--Brand-Gravity-Gray:#7d7d7d;--Brand-PB-Secondary-Green-100:#ddf3d9;--Brand-PB-Secondary-Green-200:#bbe7b4;--Brand-PB-Secondary-Green-300:#9adb8e;--Brand-PB-Secondary-Green-400:#7ad06a;--Brand-PB-Secondary-Green-500:#4ac43d;--Brand-PB-Secondary-Green-600:#3e9735;--Brand-PB-Secondary-Green-700:#398131;--Brand-PB-Secondary-Green-750:#377b00;--Brand-PB-Secondary-Green-800:#2b5926;--Brand-PB-Secondary-Green-850:#23471f;--Brand-PB-Secondary-Green-900:#152b12;--Brand-PB-Secondary-Green-950:#0e1d0c;--Brand-PB-Secondary-Green-1000:#070e06;--Brand-PB-Secondary-Yellow-200:#fde5a1;--Brand-PB-Secondary-Yellow-300:#fcd774;--Brand-PB-Secondary-Yellow-400:#fbca4b;--Brand-PB-Secondary-Yellow-500:#ffbd0a;--Brand-PB-Secondary-Yellow-600:#daa20b;--Brand-PB-Secondary-Yellow-650:#bd8e0f;--Brand-PB-Secondary-Yellow-700:#a17a12;--Brand-PB-Secondary-Yellow-750:#866713;--Brand-PB-Secondary-Yellow-800:#6b520f;--Brand-PB-Secondary-Yellow-850:#503e0b;--Brand-PB-Secondary-Yellow-900:#362908;--Brand-PB-Secondary-Yellow-950:#241b05;--Brand-PB-Secondary-Yellow-1000:#120e03;--Brand-PB-Secondary-Blue-200:#b3e3f9;--Brand-PB-Secondary-Blue-300:#8dd5f6;--Brand-PB-Secondary-Blue-400:#6ac8f3;--Brand-PB-Secondary-Blue-500:#33baf2;--Brand-PB-Secondary-Blue-600:#20a7df;--Brand-PB-Secondary-Blue-700:#1986b2;--Brand-PB-Secondary-Blue-750:#16759c;--Brand-PB-Secondary-Blue-800:#0f668a;--Brand-PB-Secondary-Blue-850:#0d5573;--Brand-PB-Secondary-Blue-900:#063447;--Brand-PB-Secondary-Blue-950:#05222e;--Brand-PB-Secondary-Blue-1000:#041016;--Brand-PB-Accessible-Background:#0a1c33;--Purple-100:#dcd0ff;--Purple-200:#bea9ff;--Purple-300:#a181ff;--Purple-400:#835aff;--Purple-500:#6633ff;--Purple-600:#5229ce;--Purple-700:#3f1f9d;--Purple-800:#2b166c;--Purple-900:#180c3b;--Blue-25:#eef1ff;--Blue-50:#e2e7ff;--Blue-100:#d0d8ff;--Blue-200:#a9b7ff;--Blue-300:#8196ff;--Blue-400:#5a76ff;--Blue-500:#3355ff;--Blue-600:#2945ce;--Blue-700:#1f349d;--Blue-800:#16246c;--Green-25:#f4f9f6;--Blue-900:#0c133b;--Green-50:#e0f1e6;--Green-100:#c4e7d0;--Green-150:#a7dcb9;--Green-200:#8ad1a2;--Green-250:#70c98e;--Green-300:#62c081;--Green-400:#31ad5a;--Green-500:#009933;--Green-600:#007c29;--Green-700:#14632e;--Green-800:#10361d;--Green-900:#091b0f;--Orange-25:#fff8f2;--Green-1000:#0a140d;--Orange-50:#fff4e9;--Orange-100:#fce1c7;--Orange-200:#f9c998;--Orange-300:#f7b06a;--Orange-400:#f4983b;--Orange-500:#f27f0d;--Orange-600:#c4670b;--Orange-700:#954e08;--Orange-800:#673606;--Red-25:#fdfafa;--Orange-900:#381d03;--Red-50:#fbeaea;--Red-100:#f9caca;--Red-200:#f49e9e;--Red-300:#f07272;--Red-400:#fb4949;--Red-500:#e61a1a;--Red-600:#ba1515;--Red-700:#7a1f1f;--Red-800:#491717;--Red-900:#290d0d;--Red-1000:#1d0f0f;--Orange-950:#211101;--Effects-Focus:#3355ff;--Effects-Shadow:#0909091a;--Border-Width-None:0px;--Border-Width-XS:0.5px;--Border-Width-S:1px;--Border-Width-M:1.5px;--Desktop-1920px:1920px;--Desktop-1440px:1440px;--Tablet-1024px:1024px;--Tablet-768px:768px;--Mobile-393px:393px;--Size-XS:10px;--Size-S:12px;--Size-M:14px;--Size-L:16px;--Size-XL:18px;--Size-2XL:20px;--Size-3XL:24px;--Size-4XL:28px;--Size-5XL:32px;--Size-6XL:40px;--Size-7XL:48px;--Size-8XL:56px;--Size-9XL:64px;--Size-10XL:72px;--Heading-5XL-Regular-Size:72px;--Heading-5XL-Light-Size:72px;--Heading-5XL-Semi-Bold-Size:72px;--Heading-3XL-Light-Size:56px;--Heading-3XL-Regular-Size:56px;--Heading-3XL-Semi-Bold-Size:56px;--Heading-4XL-Light-Size:64px;--Heading-4XL-Regular-Size:64px;--Heading-4XL-Semi-Bold-Size:64px;--Heading-2XL-Light-Size:48px;--Heading-2XL-Regular-Size:48px;--Heading-2XL-Semi-Bold-Size:48px;--Heading-XL-Light-Size:40px;--Heading-XL-Regular-Size:40px;--Heading-XL-Semi-Bold-Size:40px;--Heading-S-Light-Size:20px;--Heading-S-Regular-Size:20px;--Heading-S-Semi-Bold-Size:20px;--Heading-M-Light-Size:24px;--Heading-M-Regular-Size:24px;--Heading-M-Semi-Bold-Size:24px;--Heading-L-Regular-Size:32px;--Heading-L-Light-Size:32px;--Heading-L-Semi-Bold-Size:32px;--Heading-XS-Light-Size:16px;--Heading-XS-Regular-Size:16px;--Heading-XS-Semi-Bold-Size:16px;--Link-M-Semi-Bold-Size:14px;--Link-L-Semi-Bold-Size:16px;--Link-S-Semi-Bold-Size:12px;--Label-M-Semi-Bold-Size:14px;--Label-L-Semi-Bold-Size:16px;--Label-S-Semi-Bold-Size:12px;--Heading-2XS-Light-Size:14px;--Heading-2XS-Semi-Bold-Size:14px;--Heading-2XS-Regular-Size:14px;--Space-None:0px;--Border-Radius-None:0px;--Border-Radius-XS:4px;--Border-Radius-S:8px;--Border-Radius-M:12px;--Border-Radius-L:16px;--Border-Radius-XL:24px;--Border-Radius-2XL:32px;--Border-Radius-3XL:40px;--Border-Radius-4XL:48px;--Border-Radius-5XL:56px;--Border-Radius-6XL:64px;--Border-Radius-Pill:999px;--Border-Width-L:2px;--Border-Width-XL:4px;--Border-Width-2XL:8px;--Breakpoint-Width:1440px;--Family-Main:Ubuntu;--Family-Secondary:Noto Sans Mono;--Weight-Light:300;--Weight-Regular:400;--Weight-Semi-Bold:500;--Weight-Bold:700;--Heading-5XL-Light-Weight:300;--Heading-5XL-Regular-Weight:400;--Heading-5XL-Semi-Bold-Weight:500;--Heading-4XL-Light-Weight:300;--Heading-3XL-Light-Weight:300;--Heading-3XL-Regular-Weight:400;--Heading-3XL-Semi-Bold-Weight:500;--Heading-4XL-Regular-Weight:400;--Heading-4XL-Semi-Bold-Weight:500;--Heading-2XL-Light-Weight:300;--Heading-2XL-Regular-Weight:400;--Heading-2XL-Semi-Bold-Weight:500;--Heading-XL-Light-Weight:300;--Heading-XL-Regular-Weight:400;--Heading-XL-Semi-Bold-Weight:500;--Heading-L-Light-Weight:300;--Heading-M-Light-Weight:300;--Heading-S-Light-Weight:300;--Heading-S-Regular-Weight:400;--Heading-S-Semi-Bold-Weight:500;--Heading-M-Regular-Weight:400;--Heading-M-Semi-Bold-Weight:500;--Heading-L-Regular-Weight:400;--Heading-L-Semi-Bold-Weight:500;--Heading-XS-Light-Weight:300;--Heading-XS-Regular-Weight:400;--Heading-XS-Semi-Bold-Weight:500;--Text-2XL-Regular-Weight:400;--Text-XL-Regular-Weight:400;--Text-L-Regular-Weight:400;--Text-M-Regular-Weight:400;--Text-S-Regular-Weight:400;--Text-2XL-Semi-Bold-Weight:500;--Text-XL-Semi-Bold-Weight:500;--Text-L-Semi-Bold-Weight:500;--Text-M-Semi-Bold-Weight:500;--Text-S-Semi-Bold-Weight:500;--Link-L-Semi-Bold-Weight:500;--Link-M-Semi-Bold-Weight:500;--Link-S-Semi-Bold-Weight:500;--Label-L-Semi-Bold-Weight:500;--Label-M-Semi-Bold-Weight:500;--Label-S-Semi-Bold-Weight:500;--Heading-2XS-Light-Weight:300;--Heading-2XS-Regular-Weight:400;--Heading-2XS-Semi-Bold-Weight:500;--Text-XS-Regular-Weight:400;--Text-XS-Semi-Bold-Weight:500;--Line-Height-XS:12px;--Line-Height-S:16px;--Line-Height-M:20px;--Line-Height-L:24px;--Line-Height-XL:26px;--Line-Height-2XL:28px;--Line-Height-3XL:32px;--Line-Height-4XL:36px;--Line-Height-5XL:40px;--Line-Height-6XL:48px;--Line-Height-7XL:56px;--Line-Height-8XL:64px;--Line-Height-9XL:72px;--Line-Height-10XL:80px;--Heading-5XL-Regular-Line-Height:80px;--Heading-5XL-Light-Line-Height:80px;--Heading-5XL-Semi-Bold-Line-Height:80px;--Heading-3XL-Light-Line-Height:64px;--Heading-3XL-Regular-Line-Height:64px;--Heading-3XL-Semi-Bold-Line-Height:64px;--Heading-4XL-Light-Line-Height:72px;--Heading-4XL-Regular-Line-Height:72px;--Heading-4XL-Semi-Bold-Line-Height:72px;--Heading-2XL-Light-Line-Height:56px;--Heading-2XL-Regular-Line-Height:56px;--Heading-2XL-Semi-Bold-Line-Height:56px;--Heading-XL-Light-Line-Height:48px;--Heading-XL-Regular-Line-Height:48px;--Heading-XL-Semi-Bold-Line-Height:48px;--Heading-S-Light-Line-Height:28px;--Heading-S-Regular-Line-Height:28px;--Heading-S-Semi-Bold-Line-Height:28px;--Heading-M-Light-Line-Height:32px;--Heading-M-Regular-Line-Height:32px;--Heading-M-Semi-Bold-Line-Height:32px;--Heading-L-Regular-Line-Height:40px;--Heading-L-Light-Line-Height:40px;--Heading-L-Semi-Bold-Line-Height:40px;--Heading-XS-Light-Line-Height:24px;--Heading-XS-Regular-Line-Height:24px;--Heading-XS-Semi-Bold-Line-Height:24px;--Text-2XL-Regular-Line-Height:32px;--Text-XL-Regular-Line-Height:28px;--Text-L-Regular-Line-Height:24px;--Text-M-Regular-Line-Height:20px;--Text-S-Regular-Line-Height:16px;--Text-2XL-Semi-Bold-Line-Height:32px;--Text-XL-Semi-Bold-Line-Height:28px;--Text-L-Semi-Bold-Line-Height:24px;--Text-M-Semi-Bold-Line-Height:20px;--Text-S-Semi-Bold-Line-Height:16px;--Link-M-Semi-Bold-Line-Height:20px;--Link-L-Semi-Bold-Line-Height:24px;--Link-S-Semi-Bold-Line-Height:16px;--Label-M-Semi-Bold-Line-Height:20px;--Label-L-Semi-Bold-Line-Height:24px;--Label-S-Semi-Bold-Line-Height:16px;--Heading-2XS-Light-Line-Height:20px;--Heading-2XS-Semi-Bold-Line-Height:20px;--Heading-2XS-Regular-Line-Height:20px;--Letter-Spacing-XS:-1px;--Letter-Spacing-S:-0.5px;--Letter-Spacing-None:0px;--Heading-5XL-Regular-Letter-Spacing:-1px;--Heading-5XL-Light-Letter-Spacing:-1px;--Heading-5XL-Semi-Bold-Letter-Spacing:-1px;--Heading-3XL-Light-Letter-Spacing:-1px;--Heading-3XL-Regular-Letter-Spacing:-1px;--Heading-3XL-Semi-Bold-Letter-Spacing:-1px;--Heading-4XL-Light-Letter-Spacing:-1px;--Heading-4XL-Regular-Letter-Spacing:-1px;--Heading-4XL-Semi-Bold-Letter-Spacing:-1px;--Heading-2XL-Light-Letter-Spacing:-1px;--Heading-2XL-Regular-Letter-Spacing:-1px;--Heading-2XL-Semi-Bold-Letter-Spacing:-1px;--Heading-XL-Light-Letter-Spacing:-1px;--Heading-XL-Regular-Letter-Spacing:-1px;--Heading-XL-Semi-Bold-Letter-Spacing:-1px;--Heading-S-Light-Letter-Spacing:-0.5px;--Heading-S-Regular-Letter-Spacing:-0.5px;--Heading-S-Semi-Bold-Letter-Spacing:-0.5px;--Heading-M-Light-Letter-Spacing:-0.5px;--Heading-M-Regular-Letter-Spacing:-0.5px;--Heading-M-Semi-Bold-Letter-Spacing:-0.5px;--Heading-L-Regular-Letter-Spacing:-1px;--Heading-L-Light-Letter-Spacing:-1px;--Heading-L-Semi-Bold-Letter-Spacing:-1px;--Heading-XS-Light-Letter-Spacing:-0.5px;--Heading-XS-Regular-Letter-Spacing:-0.5px;--Heading-XS-Semi-Bold-Letter-Spacing:-0.5px;--Text-2XL-Regular-Letter-Spacing:0px;--Text-XL-Regular-Letter-Spacing:0px;--Text-L-Regular-Letter-Spacing:0px;--Text-M-Regular-Letter-Spacing:0px;--Text-S-Regular-Letter-Spacing:0px;--Text-2XL-Semi-Bold-Letter-Spacing:0px;--Text-XL-Semi-Bold-Letter-Spacing:0px;--Text-L-Semi-Bold-Letter-Spacing:0px;--Text-M-Semi-Bold-Letter-Spacing:0px;--Text-S-Semi-Bold-Letter-Spacing:0px;--Link-M-Semi-Bold-Letter-Spacing:0px;--Link-L-Semi-Bold-Letter-Spacing:0px;--Link-S-Semi-Bold-Letter-Spacing:0px;--Label-M-Semi-Bold-Letter-Spacing:0px;--Label-L-Semi-Bold-Letter-Spacing:0px;--Label-S-Semi-Bold-Letter-Spacing:0px;--Heading-2XS-Light-Letter-Spacing:0px;--Heading-2XS-Semi-Bold-Letter-Spacing:0px;--Heading-2XS-Regular-Letter-Spacing:0px;--Text-XS-Regular-Letter-Spacing:0px;--Text-XS-Semi-Bold-Letter-Spacing:-0.5px;--Text-2XL-Regular-Size:24px;--Text-XL-Regular-Size:20px;--Text-L-Regular-Size:16px;--Text-M-Regular-Size:14px;--Text-S-Regular-Size:12px;--Text-2XL-Semi-Bold-Size:24px;--Text-XL-Semi-Bold-Size:20px;--Text-L-Semi-Bold-Size:16px;--Text-M-Semi-Bold-Size:14px;--Text-S-Semi-Bold-Size:12px;--Text-XS-Regular-Size:10px;--Text-XS-Semi-Bold-Size:10px;--font-ubuntu:Ubuntu;--font-messina:Noto Sans Mono;--font-source-code-pro:Source Code Pro;--font-roboto:Roboto;}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tool Bar</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/planetbidsgravity/tokens.css">
+<link rel="stylesheet" href="ds/planetbidsgravity/components/bundle.css">
+<script src="ds/planetbidsgravity/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+/* Tool Bar dividers are drawn by the plain cells below; the Filler's native right border would double the left divider of the right-side group. */
+[data-testid="gravity-toolbar-filler"]{border-right:0!important}
+/* Edit, Cancel and Save: min-width 148px (Kenyon 11/04/2026) so the mode swap keeps one button width. Set through CSS on the rendered <button>: inline style on the ToolbarButton x-import does not reach it. */
+[data-modebtn] button{min-width:148px!important;justify-content:space-between!important;box-sizing:border-box}
+/* Mode button layout (Kenyon 11/27/2026): fixed width; the icon sits at the right edge with the normal right padding, and the label is centered in the remaining space (it does not hug the icon). Edit, Cancel and Save only; other Tool Bar buttons hug their content. */
+[data-modebtn] .tb-mode-lbl{flex:1 1 auto;text-align:center}
+/* Mode buttons fill their Tool Bar cell (Kenyon 11/30/2026): no margin or padding around Edit / Cancel / Save (plain and Split Button forms); the button is the full 48px height of the bar, square corners, so its fill meets the cell dividers. */
+*:has(> [data-modebtn]){padding:0!important;margin:0!important}
+[data-modebtn]{align-items:stretch!important;padding:0!important}
+[data-modebtn] [data-testid="gravity-toolbar-button"],[data-modebtn] button{height:48px!important;min-height:48px!important;margin:0!important;border-radius:0!important}
+/* Split Save / Edit (Kenyon 11/30/2026): one 148px cell = main segment (flex) + 48px chevron segment, both full 48px height, square corners. */
+.tb-menubtn [data-tb="menubtn"]:hover{background:var(--Background-Hover)!important}
+.tb-menubtn [data-tb="menubtn"]:active,.tb-menubtn [data-tb="menubtn"][data-state="open"]{background:var(--Background-Pressed)!important}
+.tb-menubtn [data-tb="menubtn"]:focus-visible{outline:2px solid var(--Border-Focus);outline-offset:-2px}
+.tb-split{box-sizing:border-box;width:149px;flex:0 0 149px;height:48px;display:flex;border-left:1px solid var(--Border-Subtle)}
+.tb-split button{height:48px!important;min-width:0!important;margin:0!important;border-radius:0!important}
+.tb-split>button,.tb-split>[data-testid="gravity-toolbar-button"]{flex:1 1 auto;justify-content:space-between}
+.tb-split .tb-mode-lbl{flex:1 1 auto;text-align:center}
+.tb-split :is([data-tb="splittrig"],[aria-haspopup]){flex:0 0 48px!important;width:48px!important;height:48px!important;display:flex!important;align-items:center!important;justify-content:center!important;padding:0!important;margin:0!important;border-radius:0!important;opacity:1!important;visibility:visible!important}
+.tb-split[data-variant="primary"] :is([data-tb="splittrig"],[aria-haspopup]){background:var(--Background-Brand)!important;color:var(--Text-Primary-Inverse, #fff)!important;border-left:1px solid var(--Border-Inverse, rgba(255,255,255,.4))!important}
+.tb-split[data-variant="secondary"] :is([data-tb="splittrig"],[aria-haspopup]){background:var(--Background-Neutral)!important;color:var(--Text-Primary)!important;border-left:1px solid var(--Border-Subtle)!important}
+.tb-split :is([data-tb="splittrig"],[aria-haspopup]) svg{color:inherit!important;stroke:currentColor}
+/* The Save / Edit segment fills everything the 48px chevron leaves (whatever element wraps the ToolbarButton). */
+.tb-split>:first-child{flex:1 1 auto!important;min-width:0!important;width:auto!important;display:flex!important;align-items:stretch!important}
+.tb-split>:first-child [data-testid="gravity-toolbar-button"],.tb-split>:first-child button,.tb-split>button:first-child{flex:1 1 auto!important;width:100%!important;justify-content:center!important;padding:0 var(--Space-S)!important}
+.tb-split[data-variant="primary"] :is([data-tb="splittrig"],[aria-haspopup]):hover{background:var(--Background-Brand-Hover)!important}
+.tb-split[data-variant="primary"] :is([data-tb="splittrig"],[aria-haspopup]):active{background:var(--Background-Brand-Pressed)!important}
+.tb-split[data-variant="secondary"] :is([data-tb="splittrig"],[aria-haspopup]):hover{background:var(--Background-Neutral-Hover)!important}
+.tb-split [data-tb="splittrig"]:focus-visible{outline:2px solid var(--Border-Focus);outline-offset:-2px}
+[data-modebtn] button>svg,[data-modebtn] button>[data-testid="gravity-icon"]{flex:0 0 auto}
+/* Table controls: same as the Vault Documents page (Kenyon 11/16/2026). */
+.tb-stoggle{box-sizing:border-box;width:56px;flex:0 0 56px;height:48px;display:flex;align-items:stretch;justify-content:center;border-right:1px solid var(--Border-Very-Subtle)}
+.tb-search{box-sizing:border-box;width:340px;flex:0 0 340px;height:48px;display:flex;align-items:center;gap:var(--Space-S);padding-right:var(--Space-S);background:var(--Background-Primary);border-right:1px solid var(--Border-Very-Subtle)}
+.tb-sinput{flex:1 1 auto;min-width:0;height:48px;box-sizing:border-box;padding:var(--Space-M) var(--Space-L);border:none;border-radius:0;outline:none;background:var(--Background-Primary);font-family:Ubuntu,sans-serif;font-size:16px;line-height:24px;color:var(--Text-Primary)}
+.tb-sinput:focus-visible{box-shadow:inset 0 0 0 2px var(--Border-Focus)}
+[data-tb="filter"]:hover,[data-tb="columns"]:hover{background:var(--Background-Hover)!important;color:var(--Text-Primary)!important}
+[data-tb="filter"]:hover .tb-tc-ic,[data-tb="columns"]:hover .tb-tc-ic{color:var(--Icon-Primary)}
+[data-tb="filter"]:active,[data-tb="columns"]:active,[data-tb="filter"][data-state="open"],[data-tb="columns"][data-state="open"]{background:var(--Background-Pressed)!important}
+/* Back button fills its cell (Kenyon 11/27/2026): hover and press fill the whole Back cell (inline style on the x-import does not reach the button). */
+.tb-back{align-self:stretch}
+.tb-back [data-testid="gravity-toolbar-button"]{width:100%;height:100%;justify-content:flex-start}
+.tb-back-ic [data-testid="gravity-toolbar-button"]{justify-content:center}
+.tb-tc-txt{white-space:nowrap}
+.tb-tc-ic{display:flex;align-items:center;flex-shrink:0;color:var(--Icon-Secondary)}
+.tb-fx{display:flex;align-items:center;justify-content:center;width:16px;height:16px;flex-shrink:0;cursor:pointer;color:var(--Text-Secondary)}
+/* Gravity menu-item rule recolours the checkbox check; restore Icon-Inverse (same fix as Vault). */
+[role="menuitemcheckbox"] [class*="checkbox-module__icon"] svg{color:var(--Icon-Inverse)}
+[role="menuitemcheckbox"]{overflow:visible}
+/* Page settings cells (Documents 11/13/2026): label inline, left of the Yes/No Toggle (Kenyon 11/16/2026: not above); compact numeric Input. */
+.tb-set{box-sizing:border-box;height:48px;display:flex;flex-direction:row;align-items:center;gap:var(--Space-S);padding:0 var(--Space-L);border-left:1px solid var(--Border-Subtle);white-space:nowrap}
+.tb-set-menu{padding:0}
+/* Left setting (Kenyon 12/02/2026): dividers on both edges in Edit Mode. Menus show no heading: the trigger already shows "Label: Value" (menu keeps aria-label). */
+.tb-set-left{border-right:1px solid var(--Border-Subtle)}
+/* Radio in a menu item (Kenyon 12/02/2026): Gravity Dropdown styles every span in a menu item with overflow:hidden + text metrics, which cropped the Radio. Reset inside the radio slot. */
+.tb-radio-slot{display:flex;align-items:center;justify-content:center;flex:0 0 24px;width:24px;height:24px;pointer-events:none;overflow:visible!important}
+[role="menuitemradio"] .tb-radio-slot,[role="menuitemradio"] .tb-radio-slot *{overflow:visible!important;line-height:normal!important;text-overflow:clip!important}
+/* Radio shape (Kenyon 12/02/2026): the Gravity Radio rendered as a rounded square inside menus (its Pill radius did not apply there). Force a true circle and a centered dot. */
+.tb-radio-slot [class*="radio-module__radioVisual"]{border-radius:50%!important;width:24px!important;height:24px!important;box-sizing:border-box!important;display:block!important}
+.tb-radio-slot [class*="radio-module__radioVisual"]::after{border-radius:50%!important}
+.tb-radio-slot [data-radio-wrapper]{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:24px!important;height:24px!important}
+.tb-set-menu [data-tb="setmenu"]:hover{background:var(--Background-Hover)!important}
+.tb-set-label{font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Primary)}
+/* Money cell (Kenyon 11/16/2026): Gravity Input variant="toolbar" (stock: no border, no radius) fills the 48px cell edge to edge, no L-R cell padding.
+   ◐ override: the floated label stays inside the cell (top 4px, no translate, no background notch) instead of sitting on the border; the value sits below it. */
+.tb-money{box-sizing:border-box;height:48px;display:flex;align-items:stretch;padding:0;border-left:1px solid var(--Border-Subtle)}
+.tb-money>div{display:flex}
+.tb-money [class*="gravity-input-module__container"]{height:100%!important;min-height:0!important;border-radius:0!important}
+.tb-money [class*="gravity-input-module__container"]:focus-within{outline:2px solid var(--Border-Focus);outline-offset:-2px}
+.tb-money input{text-align:right;padding-top:14px!important}
+.tb-money [class*="gravity-input-module__control"]:not([readonly]):focus+[class*="gravity-input-module__floatingLabel"],.tb-money [class*="gravity-input-module__control"]:not(:placeholder-shown)+[class*="gravity-input-module__floatingLabel"]{top:4px!important;transform:none!important}
+.tb-money [class*="gravity-input-module__floatingLabelText"]::before{display:none!important}
+.tb-money [class*="gravity-input-module__floatingLabelText"]{padding:0!important}
+/* Read Only (Kenyon 11/16/2026): the value reads as plain text, not a field: no field fill, no focus outline, no text cursor, value in Text-Secondary weight-normal. Edit Mode keeps the Background-Primary field. */
+.tb-money [class*="gravity-input-module__container"]:has(input[readonly]){background-color:transparent!important;outline:none!important}
+.tb-money input[readonly]{cursor:default;color:var(--Text-Primary)}
+.tb-money [class*="gravity-input-module__container"]:has(input[readonly]) [class*="gravity-input-module__floatingLabelText"]{color:var(--Text-Secondary)}
+.tb-money [class*="gravity-input-module__container"]:not(:has(input[readonly])){box-shadow:inset 0 -2px 0 var(--Border-Primary)}
+/* Tool Bar toggle caption (Kenyon 11/24/2026): Text/XS label in the top-left corner of the toggle cell, e.g. "Show". */
+/* Fixed width (Kenyon 11/24/2026): the longest label is laid out invisibly in the same grid cell, so the button keeps one width whichever state shows. */
+.tb-vt-lbl{display:inline-grid;justify-items:start}
+.tb-vt-lbl>*{grid-area:1/1}
+.tb-vt-ghost{visibility:hidden}
+.tb-vt-cap{position:absolute;z-index:1;top:3px;left:var(--Space-L);font-size:var(--Text-XS-Regular-Size);line-height:1.2;font-weight:var(--Text-XS-Regular-Weight);letter-spacing:var(--Text-XS-Regular-Letter-Spacing);color:var(--Text-Secondary);pointer-events:none;white-space:nowrap}
+/* Tool info preview popover (Kenyon 11/24/2026). */
+.tb-pop{box-sizing:border-box;width:320px;padding:var(--Space-L);display:flex;flex-direction:column;gap:var(--Space-S);font-family:Ubuntu,sans-serif;color:var(--Text-Primary);white-space:normal}
+.tb-pop-title{margin:0;font-size:var(--Label-L-Semi-Bold-Size);line-height:var(--Label-L-Semi-Bold-Line-Height);font-weight:500}
+.tb-pop-dl{margin:0;display:flex;flex-direction:column;gap:var(--Space-XS);font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height)}
+.tb-pop-dl>div{display:flex;gap:var(--Space-S)}
+.tb-pop-dl dt{flex:0 0 112px;color:var(--Text-Secondary)}
+.tb-pop-dl dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.tb-pop-note{margin:0;font-size:var(--Text-S-Regular-Size, 12px);line-height:var(--Text-S-Regular-Line-Height, 16px);color:var(--Text-Secondary)}
+[data-tool] [aria-haspopup="menu"]:focus-visible{outline:2px solid var(--Border-Focus);outline-offset:-2px}
+/* Button with an info preview (Kenyon 11/25/2026): the whole cell (label + circle-i) takes the hover / pressed fill, so the fill never covers the icon. */
+.tb-tool[data-info="true"]:hover{background-color:var(--Background-Hover)}
+.tb-tool[data-info="true"]:has([data-testid="gravity-toolbar-button"]:active){background-color:var(--Background-Pressed)}
+.tb-tool[data-info="true"] [data-testid="gravity-toolbar-button"]{background-color:transparent!important}
+.tb-tool[data-info="true"]:hover [data-testid="gravity-toolbar-button"]{color:var(--Text-Primary)}
+.tb-tool[data-info="true"] [aria-haspopup="menu"]:hover{color:var(--Icon-Primary)!important}
+</style>
+</helmet>
+<!-- Tool Bar/Desktop (Widescreen + Desktop) and Tool Bar/Tablet (Tablet + Phone). Width-driven reduction, approved 10/22/2026:
+     Back: "← Back to Solicitations" (Desktop) → "← Back" (Tablet) → "←" (Phone; accessible name keeps the destination).
+     Sol Type / Sol Stage chips: shown Desktop + Tablet, hidden on Phone (omitted, never moved).
+     Edit keeps its label at every tier. Edit Mode on Phone: Cancel + Save collapse into a Split Button (Type = Toolbar), Save the default.
+     Save and Edit (Kenyon 11/04/2026): label "Save" (was "Save Changes"); both min-width 148px so the mode swap keeps the same button width. -->
+<!-- z-index 10 (11/16/2026): above page content (sticky table headers use 3-4, Splitter handle 1) so the Filter menu is never covered; below the Side Nav overlay (15-20) and modal Panels (40). -->
+<div ref="{{rootRef}}" style="position: relative; z-index: 10; border-bottom: 1px solid var(--Border-Subtle); box-shadow: 0 0 2px var(--Effects-Shadow), 0 2px 3.1px var(--Effects-Shadow); font-family: Ubuntu, sans-serif; color: var(--Text-Primary)">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar" aria-label="Solicitation tools" role="group">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<div style="box-sizing: border-box; height: 48px; display: flex; align-items: center; width: 56px; justify-content: center; border-right: 1px solid var(--Border-Subtle)"><x-import component-from-global-scope="PlanetbidsGravity.ToolbarButton" variant="tertiary" size="lg" aria-label="{{toggleLabel}}" title="{{toggleLabel}}" aria-expanded="{{navOpen}}" aria-controls="solicitation-side-nav" on-click="{{toggleNav}}" style="width: 100%"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="{{toggleIcon}}" size="md" aria-hidden="true"></x-import></x-import></div>
+</x-import>
+
+<!-- Button dividers (Kenyon 10/28/2026): a 1px Border/Subtle divider between adjacent buttons and on any button edge that faces non-button content (text, chips, empty filler). The Tool Bar's own outer left and right edges get none.
+     Border/Subtle = the token Gravity's Toolbar uses for its own item dividers and its top/bottom rules (Border/Very Subtle was too faint to see on Surface/L3).
+     Implementation: each Toolbar.Item holds a plain 48px cell div that carries the divider and spacing. Inline style on the Toolbar.Item x-import did not reach the rendered item, so borders and padding set there never showed.
+     Toolbar.Filler's native right border is turned off (helmet CSS) so the right-side group's own left divider isn't doubled.
+     Spacing: 16px (Space-L) between the Back divider and Sol Type, and 16px between Sol Type and the Stage chip (chip's own left padding removed so the gap is exactly 16px). -->
+<!-- Back: Desktop width pairs with the toggle to match the 260px Side Nav (kept when the Side Nav is hidden). Not applied to Tool Bar/Tablet. -->
+<sc-if value="{{backFull}}" hint-placeholder-val="{{true}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<div class="tb-back" style="box-sizing: border-box; height: 48px; display: flex; align-items: center; min-width: 204px; justify-content: flex-start; border-right: 1px solid var(--Border-Subtle)"><x-import component-from-global-scope="PlanetbidsGravity.ToolbarButton" variant="tertiary" size="lg" aria-label="{{backLabel}}" on-click="{{back}}" style="width: 100%; justify-content: flex-start"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="arrow-left" size="md" aria-hidden="true"></x-import> {{backLabel}}</x-import></div>
+</x-import>
+</sc-if>
+<sc-if value="{{backShort}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<div class="tb-back" style="box-sizing: border-box; height: 48px; display: flex; align-items: center; border-right: 1px solid var(--Border-Subtle)"><x-import component-from-global-scope="PlanetbidsGravity.ToolbarButton" variant="tertiary" size="lg" aria-label="{{backLabel}}" title="{{backLabel}}" on-click="{{back}}"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="arrow-left" size="md" aria-hidden="true"></x-import> Back</x-import></div>
+</x-import>
+</sc-if>
+<sc-if value="{{backIcon}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<div class="tb-back tb-back-ic" style="box-sizing: border-box; height: 48px; display: flex; align-items: center; width: 56px; justify-content: center; border-right: 1px solid var(--Border-Subtle)"><x-import component-from-global-scope="PlanetbidsGravity.ToolbarButton" variant="tertiary" size="lg" aria-label="{{backLabel}}" title="{{backLabel}}" on-click="{{back}}" style="width: 100%"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="arrow-left" size="md" aria-hidden="true"></x-import></x-import></div>
+</x-import>
+</sc-if>
+
+<!-- TABLE CONTROLS (optional `search` / `filter` props). Same implementation as the Vault Documents page (Kenyon 11/16/2026), placed right of Back:
+     SEARCH: a 56px icon-only Toolbar Button (active when a search is applied) opens a 340px inline search cell (no border, no radius, Background/Primary) with
+     a circle-x Clear Search (when text) and an x Close Search (closing clears the search).
+     FILTER BY + COLUMNS (TRIAL, Kenyon 11/25/2026): side by side in the left group (search, Filter by, Columns). Each is a Gravity Dropdown trigger with a TRAILING icon (filter / columns, no chevron)
+     and three responsive sizes: Wide "Filter by (n)" / "Columns (v/t)" + icon; Medium "(n)" / "(v/t)" + icon; Small icon only. Filter by shows no count when nothing is applied
+     (Wide "Filter by"; Medium = icon only). Quick-clear circle-x removed: "Clear all filters" is in the menu footer. When the bar is crowded they shrink FIRST, fully one at a time:
+     Columns Wide -> Medium -> Small, then Filter by Wide -> Medium -> Small, before any page tool moves into the Split Button. Phone: Small. Accessible names keep the full text.
+     Filter by title summarises the active filters. Content 300px: Dropdown.Label per group, Dropdown.CheckboxItem rows "Label (count)" with the Checkbox on the right, Dropdown.Separator between groups,
+     a scrolling body, and a fixed Dropdown.Item footer "Clear all filters (n)" (disabled when none). Selections apply live and keep the menu open.
+     search: { label, placeholder, value, onChange }. filter: { count, summary, groups: [{ key, label, items: [{ key, label, count, checked, onToggle }] }], onClear }. -->
+<sc-if value="{{hasSearch}}" hint-placeholder-val="{{false}}">
+<sc-if value="{{searchClosed}}" hint-placeholder-val="{{true}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<div class="tb-stoggle"><x-import component-from-global-scope="PlanetbidsGravity.ToolbarButton" variant="tertiary" size="lg" is-active="{{searchActive}}" aria-pressed="{{searchActive}}" aria-label="{{searchToggleLabel}}" title="{{searchToggleLabel}}" on-click="{{openSearch}}" dc-props="{{searchToggleProps}}"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="search" size="20"></x-import></x-import></div>
+</x-import>
+</sc-if>
+<sc-if value="{{searchOpen}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<div class="tb-search" data-tb="search">
+<input type="text" class="tb-sinput" placeholder="{{searchPlaceholder}}" title="{{searchLabel}}" aria-label="{{searchLabel}}" value="{{searchValue}}" onInput="{{searchChange}}" onKeyDown="{{searchKey}}" ref="{{searchRef}}">
+<sc-if value="{{hasSearchText}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.ButtonIcon" icon="x-circle" size="sm" variant="tertiary-mono" aria-label="Clear Search" title="Clear Search" on-click="{{searchClear}}"></x-import></sc-if>
+<x-import component-from-global-scope="PlanetbidsGravity.ButtonIcon" icon="x" size="sm" variant="tertiary-mono" aria-label="Close Search" title="Close Search" on-click="{{closeSearch}}"></x-import>
+</div>
+</x-import>
+</sc-if>
+</sc-if>
+<sc-if value="{{hasFilter}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown" dc-props="{{filterMenuProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Trigger" dc-props="{{filterTriggerProps}}" data-tb="filter">
+<sc-if value="{{filterShowText}}" hint-placeholder-val="{{true}}"><span class="tb-tc-txt">{{filterText}}</span></sc-if><span class="tb-tc-ic"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="filter" size="md" aria-hidden="true"></x-import></span>
+</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Content" dc-props="{{filterContentProps}}">
+<div style="flex: 1 1 auto; min-height: 0; max-height: min(60vh, 440px); overflow-y: auto">
+<sc-for list="{{filterGroups}}" as="g" hint-placeholder-count="3">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Label">{{g.label}}</x-import>
+<sc-for list="{{g.items}}" as="it" hint-placeholder-count="2">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.CheckboxItem" dc-props="{{it.props}}">
+<span style="flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{it.text}}</span>
+<span style="display: flex; align-items: center; flex-shrink: 0; pointer-events: none"><x-import component-from-global-scope="PlanetbidsGravity.Checkbox" checked="{{it.checked}}" on-change="{{noop}}"></x-import></span>
+</x-import>
+</sc-for>
+<sc-if value="{{g.notLast}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Separator"></x-import></sc-if>
+</sc-for>
+</div>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Item" dc-props="{{clearAllProps}}"><span style="flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{filterClearText}}</span></x-import>
+</x-import>
+</x-import>
+</x-import>
+</sc-if>
+<!-- COLUMNS selector (TRIAL, Kenyon 11/25/2026): left group, immediately right of Filter by (was the first control of the right group). Same compact style as Filter by. -->
+<sc-if value="{{hasColumns}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown" dc-props="{{filterMenuProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Trigger" dc-props="{{colTriggerProps}}" data-tb="columns">
+<sc-if value="{{colShowText}}" hint-placeholder-val="{{true}}"><span class="tb-tc-txt">{{colText}}</span></sc-if><!-- Table columns icon (Kenyon 11/25/2026): header row over three columns. Gravity has no such icon (gap); hand-drawn to the Gravity icon spec (24px, 1.5 stroke, round caps and joins, currentColor), based on Gravity "layout". -->
+<span class="tb-tc-ic"><sc-if value="{{colIconDefault}}" hint-placeholder-val="{{true}}"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 9H21M9 9V21M15 9V21M5 3H19C20.1046 3 21 3.89543 21 5V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V5C3 3.89543 3.89543 3 5 3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></sc-if><sc-if value="{{colIconAward}}" hint-placeholder-val="{{false}}"><!-- Awarded-only icon (Kenyon 11/25/2026): same frame and header row, a check mark in place of the columns. Hand-drawn to the Gravity icon spec (gap). --><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 9H21M8.5 15L11 17.5L15.5 13M5 3H19C20.1046 3 21 3.89543 21 5V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V5C3 3.89543 3.89543 3 5 3Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></sc-if></span>
+</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Content" dc-props="{{colContentProps}}">
+<!-- Optional column mode (`columns.mode`, Awards 11/25/2026): a single-choice group at the top of the Columns menu, e.g. Bid columns: All bids / Awarded only. Gravity Dropdown.RadioGroup + RadioItem, Radio on the right like the checkboxes. -->
+<sc-if value="{{hasColMode}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Label">{{colMode.label}}</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.RadioGroup" dc-props="{{colMode.groupProps}}">
+<sc-for list="{{colMode.items}}" as="mo" hint-placeholder-count="2">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.RadioItem" dc-props="{{mo.props}}">
+<span style="flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{mo.label}}</span>
+<span class="tb-radio-slot"><x-import component-from-global-scope="PlanetbidsGravity.Radio" checked="{{mo.checked}}" on-change="{{noop}}" tabindex="-1" aria-hidden="true"></x-import></span>
+</x-import>
+</sc-for>
+</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Separator"></x-import>
+</sc-if>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Label">Show columns</x-import>
+<sc-for list="{{colItems}}" as="it" hint-placeholder-count="4">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.CheckboxItem" dc-props="{{it.props}}">
+<span style="flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{it.label}}</span>
+<span style="display: flex; align-items: center; flex-shrink: 0; pointer-events: none"><x-import component-from-global-scope="PlanetbidsGravity.Checkbox" checked="{{it.checked}}" disabled="{{it.disabled}}" on-change="{{noop}}"></x-import></span>
+</x-import>
+</sc-for>
+</x-import>
+</x-import>
+</x-import>
+</sc-if>
+<sc-if value="{{showChips}}" hint-placeholder-val="{{true}}">
+<!-- Solicitation type: plain text cell, no border (text cells carry no dividers, Gravity §3.5). Hidden on a child record page (`status` prop), which shows that record's status instead. -->
+<sc-if value="{{showType}}" hint-placeholder-val="{{true}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<div style="box-sizing: border-box; height: 48px; display: flex; align-items: center; padding: 0 var(--Space-L)"><span style="font-size: var(--Text-L-Regular-Size); line-height: var(--Text-L-Regular-Line-Height); color: var(--Text-Primary); white-space: nowrap"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Solicitation type: </span>{{solType}}</span></div>
+</x-import>
+</sc-if>
+<!-- Stage: Chip, Style = Minimal, Status from the Bid Stage mapping (Bidding = Positive, Planning = Attention). The label text carries the meaning; the dot color is secondary (WCAG 1.4.1). -->
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<div style="box-sizing: border-box; height: 48px; display: flex; align-items: center; padding: 0"><x-import component-from-global-scope="PlanetbidsGravity.Chip" dc-props="{{stageChip}}" aria-label="{{stageAria}}">{{stageLabel}}</x-import></div>
+</x-import>
+</sc-if>
+<!-- LEFT SETTING (optional `leftSetting` prop; Awards 12/02/2026): a record setting that describes how the content works (e.g. "Award type: Split"), always visible, left group after the Stage chip.
+     Shape: { key, label, value, options: [{ value, label }], onChange, disabled }. Never folds into the settings menu.
+     Read Only (disabled): plain text cell "Label: Value" (text cells carry no divider). Edit Mode: menu setting (same trigger and menu as the right-group menu setting) with a 1px left divider.
+     Tablet / Phone: the visible "Label:" is dropped (value + chevron only); the accessible name keeps "Label: Value". -->
+<sc-if value="{{hasLeftSet}}" hint-placeholder-val="{{false}}">
+<sc-if value="{{ls.ro}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<div data-set="{{ls.key}}" style="box-sizing: border-box; height: 48px; display: flex; align-items: center; gap: var(--Space-S); padding: 0 var(--Space-L); white-space: nowrap; font-size: var(--Text-L-Regular-Size); line-height: var(--Text-L-Regular-Line-Height)"><sc-if value="{{ls.showLabel}}" hint-placeholder-val="{{true}}"><span style="color: var(--Text-Secondary)">{{ls.label}}:</span></sc-if><sc-if value="{{ls.hideLabel}}" hint-placeholder-val="{{false}}"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">{{ls.label}}: </span></sc-if><span style="color: var(--Text-Primary)">{{ls.valueLabel}}</span></div>
+</x-import>
+</sc-if>
+<sc-if value="{{ls.rw}}" hint-placeholder-val="{{true}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<div class="tb-set tb-set-menu tb-set-left" data-set="{{ls.key}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown" dc-props="{{filterMenuProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Trigger" dc-props="{{ls.trigProps}}" data-tb="setmenu"><sc-if value="{{ls.showLabel}}" hint-placeholder-val="{{true}}"><span class="tb-set-label" style="color: var(--Text-Secondary)">{{ls.label}}:</span></sc-if><span class="tb-tc-txt">{{ls.valueLabel}}</span><span class="tb-tc-ic"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="chevron-down" size="sm" aria-hidden="true"></x-import></span></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Content" dc-props="{{ls.contentProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.RadioGroup" dc-props="{{ls.groupProps}}">
+<sc-for list="{{ls.items}}" as="mi" hint-placeholder-count="2">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.RadioItem" dc-props="{{mi.props}}"><span style="flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{mi.label}}</span><span class="tb-radio-slot"><x-import component-from-global-scope="PlanetbidsGravity.Radio" checked="{{mi.checked}}" on-change="{{noop}}" tabindex="-1" aria-hidden="true"></x-import></span></x-import>
+</sc-for>
+</x-import>
+</x-import>
+</x-import>
+</div>
+</x-import>
+</sc-if>
+</sc-if>
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Filler"></x-import>
+
+<!-- PAGE TOOLS (optional `tools` prop; Line Items 11/04/2026). A page passes its content-view actions; pages without tools are unchanged.
+     Item shape: { key, type: 'text' | 'button', label, icon (optional; omit for a text-only button), onClick, keep (higher = collapses later), haspopup, controls, expanded }.
+     Width-driven reduction (Gravity Tool Bar responsive rule): when the bar runs out of width, the lowest-priority buttons move into one
+     Split Button (Type = Toolbar); its default is the highest-priority collapsed action, the rest keep their full labels in its menu.
+     Each button sits in a plain 48px cell with a 1px Border/Subtle left divider (Tool Bar button divider rule); text cells carry none. -->
+<!-- PAGE SETTINGS (optional `settings` prop; Documents 11/13/2026): record-level inputs shown in the Tool Bar right group, left of the page tools.
+     Shapes: { key, type: 'toggle', label (inline, left of the Toggle), ariaLabel, checked, disabled, onChange, width } and { key, type: 'money', label, value, readOnly, onChange, onBlur, width }.
+     When the bar is too narrow (always at Tablet/Phone), they fold into one "settingsFold" action: a menu item in the page's Split Button in Edit Mode,
+     otherwise a Toolbar Button. The page opens a Modal with the same fields. -->
+<!-- Columns selector (optional `columns` prop; Submissions 11/19/2026): FIRST (leftmost) control of the right-side group on every table Tool Bar (Kenyon 11/20/2026); the primary button stays rightmost. Gravity Dropdown (non-modal),
+     same trigger and menu styling as Filter by. Items: { key, label, checked, disabled, onToggle }; optional `mode: { label, value, options: [{ value, label }], onChange }` adds a single-choice group at the top. No Saved views (Kenyon 11/25/2026): pages remember only the last filter and column settings, in localStorage. -->
+<!-- Tool Bar toggle (optional `viewToggle` prop; Awards 11/24/2026): an on/off view control immediately LEFT of the Columns selector. Gravity ToolbarButton in its active state
+     (Gravity: on/off Tool Bar controls use the Toolbar Button active state), aria-pressed, 1px divider like every Tool Bar button. Shape: { label, caption (optional Text/XS label, top-left), icon (optional), active, stateLabel (two-state switch: label shows the current state), widthLabel (the longest label: the button is fixed to its width), ariaLabel, title, onClick }. -->
+<sc-if value="{{hasViewToggle}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<div data-tool="__view" style="position: relative; box-sizing: border-box; height: 48px; display: flex; align-items: center; border-left: 1px solid var(--Border-Subtle)"><sc-if value="{{vt.hasCaption}}" hint-placeholder-val="{{false}}"><span class="tb-vt-cap" aria-hidden="true">{{vt.caption}}</span></sc-if><x-import component-from-global-scope="PlanetbidsGravity.ToolbarButton" variant="tertiary" size="lg" is-active="{{vt.active}}" aria-pressed="{{vt.pressed}}" aria-label="{{vt.ariaLabel}}" title="{{vt.title}}" on-click="{{vt.onClick}}" dc-props="{{vt.btnProps}}"><span class="tb-vt-lbl"><span>{{vt.label}}</span><span class="tb-vt-ghost" aria-hidden="true">{{vt.widthLabel}}</span></span><sc-if value="{{vt.hasIcon}}" hint-placeholder-val="{{false}}"> <x-import component-from-global-scope="PlanetbidsGravity.Icon" name="{{vt.icon}}" size="md" aria-hidden="true"></x-import></sc-if></x-import></div>
+</x-import>
+</sc-if>
+
+<sc-for list="{{settingCells}}" as="s" hint-placeholder-count="0">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<sc-if value="{{s.isToggle}}" hint-placeholder-val="{{false}}">
+<div class="tb-set" data-set="{{s.key}}"><span class="tb-set-label" aria-hidden="true">{{s.label}}</span><x-import component-from-global-scope="PlanetbidsGravity.Toggle" size="sm" variant="normal" show-text-labels="{{yes}}" text-labels="{{yn}}" checked="{{s.checked}}" disabled="{{s.disabled}}" on-change="{{s.onChange}}" aria-label="{{s.ariaLabel}}"></x-import></div>
+</sc-if>
+<!-- Menu setting (`type: 'menu'`, Reports 11/27/2026): a single-choice view control, e.g. "Group: Notified Vendors". Gravity Dropdown with RadioGroup / RadioItem (Radio on the right). -->
+<sc-if value="{{s.isMenu}}" hint-placeholder-val="{{false}}">
+<div class="tb-set tb-set-menu" data-set="{{s.key}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown" dc-props="{{filterMenuProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Trigger" dc-props="{{s.trigProps}}" data-tb="setmenu"><span class="tb-set-label" style="color: var(--Text-Secondary)">{{s.label}}:</span><span class="tb-tc-txt">{{s.valueLabel}}</span><span class="tb-tc-ic"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="chevron-down" size="sm" aria-hidden="true"></x-import></span></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Content" dc-props="{{s.contentProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.RadioGroup" dc-props="{{s.groupProps}}">
+<sc-for list="{{s.items}}" as="mi" hint-placeholder-count="4">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.RadioItem" dc-props="{{mi.props}}"><span style="flex: 1 1 auto; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{mi.label}}</span><span class="tb-radio-slot"><x-import component-from-global-scope="PlanetbidsGravity.Radio" checked="{{mi.checked}}" on-change="{{noop}}" tabindex="-1" aria-hidden="true"></x-import></span></x-import>
+</sc-for>
+</x-import>
+</x-import>
+</x-import>
+</div>
+</sc-if>
+<sc-if value="{{s.isMoney}}" hint-placeholder-val="{{false}}">
+<div class="tb-money" data-set="{{s.key}}" style="width: {{s.cellW}}"><div style="width: 100%"><x-import component-from-global-scope="PlanetbidsGravity.Input" variant="toolbar" label="{{s.label}}" value="{{s.value}}" read-only="{{s.readOnly}}" on-change="{{s.onChange}}" on-blur="{{s.onBlur}}" inputmode="decimal" autocomplete="off"></x-import></div></div>
+</sc-if>
+</x-import>
+</sc-for>
+<sc-for list="{{toolCells}}" as="t" hint-placeholder-count="0">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<sc-if value="{{t.isText}}" hint-placeholder-val="{{false}}">
+<div style="box-sizing: border-box; height: 48px; display: flex; align-items: center; padding: 0 var(--Space-L); white-space: nowrap; font-size: var(--Text-M-Regular-Size); line-height: var(--Text-M-Regular-Line-Height); color: var(--Text-Secondary)">{{t.label}}</div>
+</sc-if>
+<sc-if value="{{t.isSplit}}" hint-placeholder-val="{{false}}">
+<div data-tool="{{t.key}}" style="box-sizing: border-box; height: 48px; display: flex; align-items: center; padding: 0 var(--Space-S); border-left: 1px solid var(--Border-Subtle)"><span onClick="{{t.menuAct}}" style="display: inline-flex">
+<x-import component-from-global-scope="PlanetbidsGravity.SplitButton" primary-variant="toolbar-secondary" primary-label="{{t.label}}" on-primary-click="{{t.onClick}}" dropdown-aria-label="{{t.menuLabel}}">
+<sc-for list="{{t.items}}" as="c" hint-placeholder-count="2">
+<x-import component-from-global-scope="PlanetbidsGravity.SplitButton.Item"><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="tertiary-mono" size="md" tabindex="-1" data-sb-action="{{c.key}}">{{c.label}}</x-import></x-import>
+</sc-for>
+</x-import>
+</span></div>
+</sc-if>
+<!-- Menu tool (`type: 'menu'`, Documents 11/30/2026): a dropdown button, label + chevron-down (e.g. "Add Document"), opening a menu of options.
+     When it no longer fits, the whole button moves into the Save / Edit dropdown as its options under a label. -->
+<sc-if value="{{t.isMenuBtn}}" hint-placeholder-val="{{false}}">
+<div data-tool="{{t.key}}" class="tb-tool tb-menubtn" style="box-sizing: border-box; height: 48px; display: flex; align-items: stretch; border-left: 1px solid var(--Border-Subtle)">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown" dc-props="{{filterMenuProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Trigger" dc-props="{{t.trigProps}}" data-tb="menubtn"><span>{{t.label}}</span><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="chevron-down" size="md" aria-hidden="true"></x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Content" dc-props="{{t.contentProps}}">
+<sc-for list="{{t.menuItems}}" as="mi" hint-placeholder-count="3">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Item" dc-props="{{mi.props}}">{{mi.label}}</x-import>
+</sc-for>
+</x-import>
+</x-import>
+</div>
+</sc-if>
+<sc-if value="{{t.isButton}}" hint-placeholder-val="{{true}}">
+<div data-tool="{{t.key}}" data-info="{{t.infoAttr}}" class="tb-tool" style="box-sizing: border-box; height: 48px; display: flex; align-items: center; border-left: 1px solid var(--Border-Subtle)"><x-import component-from-global-scope="PlanetbidsGravity.ToolbarButton" variant="tertiary" size="lg" disabled="{{t.disabled}}" is-active="{{t.active}}" aria-pressed="{{t.pressed}}" aria-label="{{t.ariaLabel}}" title="{{t.title}}" aria-haspopup="{{t.haspopup}}" aria-controls="{{t.controls}}" aria-expanded="{{t.expanded}}" on-click="{{t.onClick}}"><sc-if value="{{t.showLabel}}" hint-placeholder-val="{{true}}">{{t.label}}</sc-if><sc-if value="{{t.hasIcon}}" hint-placeholder-val="{{true}}"> <x-import component-from-global-scope="PlanetbidsGravity.Icon" name="{{t.icon}}" size="md" aria-hidden="true"></x-import></sc-if></x-import><sc-if value="{{t.hasInfo}}" hint-placeholder-val="{{false}}">
+<!-- Info preview (optional tool `info`; Awards Details 11/24/2026): a circle-i icon at the right end of the button opens a non-modal popover previewing the data; the rest of the button opens the panel.
+     Separate control (no button inside a button): its own tab stop and accessible name. Popover stand-in: Gravity Dropdown (Esc / outside click closes), until Gravity ships a Popover. -->
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown" dc-props="{{infoMenuProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Trigger" dc-props="{{infoTriggerProps}}" aria-label="{{t.info.label}}" title="{{t.info.label}}"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="info" size="sm" aria-hidden="true"></x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Content" dc-props="{{infoContentProps}}">
+<div class="tb-pop" role="group" aria-label="{{t.info.label}}">
+<p class="tb-pop-title">{{t.info.title}}</p>
+<dl class="tb-pop-dl"><sc-for list="{{t.info.rows}}" as="ir" hint-placeholder-count="3"><div><dt>{{ir.label}}</dt><dd>{{ir.value}}</dd></div></sc-for></dl>
+<sc-if value="{{t.info.hasNote}}" hint-placeholder-val="{{false}}"><p class="tb-pop-note">{{t.info.note}}</p></sc-if>
+</div>
+</x-import>
+</x-import>
+</sc-if></div>
+</sc-if>
+</x-import>
+</sc-for>
+<sc-if value="{{toolSplitOn}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<div data-tool="{{toolSplitKey}}" style="box-sizing: border-box; height: 48px; display: flex; align-items: center; padding: 0 var(--Space-S); border-left: 1px solid var(--Border-Subtle)"><span onClick="{{toolSplitAction}}" style="display: inline-flex">
+<x-import component-from-global-scope="PlanetbidsGravity.SplitButton" primary-variant="toolbar-secondary" primary-label="{{toolSplitLabel}}" on-primary-click="{{toolSplitPrimary}}" dropdown-aria-label="More actions">
+<sc-for list="{{toolSplitItems}}" as="c" hint-placeholder-count="2">
+<x-import component-from-global-scope="PlanetbidsGravity.SplitButton.Item"><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="tertiary-mono" size="md" tabindex="-1" data-sb-action="{{c.key}}">{{c.label}}</x-import></x-import>
+</sc-for>
+</x-import>
+</span></div>
+</x-import>
+</sc-if>
+
+
+
+<!-- Mode buttons (Kenyon 11/19/2026): the PRIMARY button (Edit in Read Only, Save in Edit Mode) is always the rightmost control and the ONLY Split Button.
+     When the bar narrows, other Tool Bar buttons move into its dropdown one at a time (lowest priority first, Cancel last). Items: Gravity SplitButton.Item holding a Gravity Button. -->
+<sc-if value="{{showCancel}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<div data-modebtn="" style="box-sizing: border-box; height: 48px; display: flex; align-items: center; border-left: 1px solid var(--Border-Subtle); border-right: none"><x-import component-from-global-scope="PlanetbidsGravity.ToolbarButton" variant="tertiary" size="lg" on-click="{{cancel}}"><span class="tb-mode-lbl">Cancel</span><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="rotate-ccw" size="md" aria-hidden="true"></x-import></x-import></div>
+</x-import>
+</sc-if>
+<sc-if value="{{primaryPlain}}" hint-placeholder-val="{{true}}">
+<sc-if value="{{editing}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<div data-modebtn="" style="box-sizing: border-box; height: 48px; display: flex; align-items: center; border-left: 1px solid var(--Border-Subtle)"><x-import component-from-global-scope="PlanetbidsGravity.ToolbarButton" variant="primary" size="lg" on-click="{{save}}"><span class="tb-mode-lbl">Save</span><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="save" size="md" aria-hidden="true"></x-import></x-import></div>
+</x-import>
+</sc-if>
+<sc-if value="{{readOnly}}" hint-placeholder-val="{{true}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<div data-modebtn="" style="box-sizing: border-box; height: 48px; display: flex; align-items: center; border-left: 1px solid var(--Border-Subtle)"><x-import component-from-global-scope="PlanetbidsGravity.ToolbarButton" variant="secondary" size="lg" on-click="{{edit}}"><span class="tb-mode-lbl">Edit</span><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="edit" size="md" aria-hidden="true"></x-import></x-import></div>
+</x-import>
+</sc-if>
+</sc-if>
+<sc-if value="{{primarySplit}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Toolbar.Item">
+<!-- Split mode (Kenyon 11/30/2026): same ToolbarButton as the plain Edit / Save (label + icon) plus a 48px chevron segment that opens the overflow menu.
+     The cell is exactly as wide as the Edit and Cancel cells (148px + 1px divider); the main segment takes what the chevron leaves. -->
+<div data-tool="primary" class="tb-split" data-variant="{{primaryTbVariant}}">
+<x-import component-from-global-scope="PlanetbidsGravity.ToolbarButton" variant="{{primaryTbVariant}}" size="lg" on-click="{{primaryClick}}"><span class="tb-mode-lbl">{{primaryLabel}}</span></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown" dc-props="{{filterMenuProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Trigger" dc-props="{{splitTrigProps}}" data-tb="splittrig" data-variant="{{primaryTbVariant}}"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="chevron-down" size="md" aria-hidden="true"></x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Content" dc-props="{{splitContentProps}}">
+<sc-for list="{{primaryItems}}" as="c" hint-placeholder-count="2">
+<sc-if value="{{c.isLabel}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Label">{{c.label}}</x-import></sc-if>
+<sc-if value="{{c.isItem}}" hint-placeholder-val="{{true}}"><x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Item" dc-props="{{c.props}}">{{c.label}}</x-import></sc-if>
+</sc-for>
+</x-import>
+</x-import>
+</div>
+</x-import>
+</sc-if>
+</x-import>
+<!-- Module Edit Mode, Cancel (Kenyon 11/30/2026): Edit Mode is one state for the whole Solicitation Details module. When any page has unsaved changes,
+     Cancel asks once and lists the pages; confirming discards every page's changes and returns the module to Read Only. -->
+<sc-if value="{{discardOpen}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Modal" is-open="{{discardOpen}}" on-close="{{discardKeep}}" display-close-icon="{{discardOpen}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Header" title="Discard unsaved changes?" subtitle="Solicitation Details"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Body">
+<p style="margin: 0 0 var(--Space-S)">You have unsaved changes on these pages:</p>
+<ul style="margin: 0 0 var(--Space-S); padding-left: var(--Space-XL)"><sc-for list="{{discardPages}}" as="pg" hint-placeholder-count="2"><li>{{pg}}</li></sc-for></ul>
+<p style="margin: 0">Discarding returns every page to its last saved state and turns off Edit Mode.</p>
+</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Footer">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="secondary" size="md" on-click="{{discardKeep}}">Keep Editing</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="negative-outline" size="md" on-click="{{discardConfirm}}">Discard Changes</x-import>
+</x-import>
+</x-import>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;tier&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;&quot;,&quot;options&quot;:[&quot;&quot;,&quot;widescreen&quot;,&quot;desktop&quot;,&quot;tablet&quot;,&quot;phone&quot;],&quot;section&quot;:&quot;Responsive&quot;},&quot;navOpen&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true},&quot;editing&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true},&quot;stage&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;bidding&quot;,&quot;options&quot;:[&quot;bidding&quot;,&quot;planning&quot;,&quot;closed&quot;,&quot;awardPending&quot;,&quot;awarded&quot;,&quot;canceled&quot;,&quot;rejected&quot;]},&quot;columns&quot;:{&quot;editor&quot;:null},&quot;noEdit&quot;:{&quot;editor&quot;:null},&quot;settingsNoFold&quot;:{&quot;editor&quot;:null},&quot;viewToggle&quot;:{&quot;editor&quot;:null},&quot;status&quot;:{&quot;editor&quot;:null},&quot;backLabel&quot;:{&quot;editor&quot;:null},&quot;onBack&quot;:{&quot;editor&quot;:null},&quot;solType&quot;:{&quot;editor&quot;:null},&quot;onToggleNav&quot;:{&quot;editor&quot;:null},&quot;onEdit&quot;:{&quot;editor&quot;:null},&quot;onCancel&quot;:{&quot;editor&quot;:null},&quot;onSave&quot;:{&quot;editor&quot;:null},&quot;tools&quot;:{&quot;editor&quot;:null},&quot;settings&quot;:{&quot;editor&quot;:null},&quot;settingsFold&quot;:{&quot;editor&quot;:null},&quot;search&quot;:{&quot;editor&quot;:null},&quot;filter&quot;:{&quot;editor&quot;:null},&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:48}}">
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { localNav: true, localEditing: false, w: 1440, searchOpen: !!(props.search && props.search.value) };
+    this._rootRef = (el) => { this._root = el; };
+    this._searchFocused = !!(props.search && props.search.value); // no autofocus when a page opens with a search applied
+  }
+  // ---- Module Edit Mode (Kenyon 11/30/2026): Read Only / Edit Mode is ONE state for the whole Solicitation Details module (every Side Nav page).
+  // Navigating keeps the mode; only Edit, Save and Cancel change it, and the change applies to every page. Stored like the Side Nav preference
+  // (sessionStorage + window.name) and broadcast so pages already open (canvas artboards) follow live. A page that opens pinned in Edit Mode while the
+  // module is Read Only (a state artboard such as Awards Edit) keeps its pinned mode. Unsaved-change tracking is a prototype stand-in (any input or change
+  // on a page in Edit Mode marks it); production tracks real field changes per page.
+  _modeRead() { try { const v = sessionStorage.getItem('pb-sol-mode'); if (v) return v; } catch (e) {} try { const m = /pbSolMode=(edit|read)/.exec(window.name || ''); if (m) return m[1]; } catch (e) {} return 'read'; }
+  _modeWrite(v, act) {
+    try { sessionStorage.setItem('pb-sol-mode', v); } catch (e) {}
+    try { window.name = (window.name || '').replace(/pbSolMode=(edit|read);?/g, '') + 'pbSolMode=' + v + ';'; } catch (e) {}
+    if (v === 'read' || act === 'edit') this._dirtyClear();
+    try { if (this._modeBc) this._modeBc.postMessage({ mode: v, act, src: this._id }); } catch (e) {}
+  }
+  _dirtyRead() { try { return JSON.parse(sessionStorage.getItem('pb-sol-dirty') || '{}') || {}; } catch (e) { return {}; } }
+  _dirtyMark() { const d = this._dirtyRead(); const k = String(document.title || 'This page').replace(/^Solicitation /, '').replace(/ and /g, ' & '); if (d[k]) return; d[k] = 1; try { sessionStorage.setItem('pb-sol-dirty', JSON.stringify(d)); } catch (e) {} }
+  _dirtyClear() { try { sessionStorage.removeItem('pb-sol-dirty'); } catch (e) {} }
+  _modeApply(mode, act) {
+    const q = this.props;
+    if (q.noEdit) { if (!!this.state.modEdit !== (mode === 'edit')) this.setState({ modEdit: mode === 'edit' }); return; }
+    if (this._pinned) return;
+    if (mode === 'edit' && q.editing === false && q.onEdit) q.onEdit();
+    else if (mode === 'read' && q.editing === true) { if (act === 'save' && q.onSave) q.onSave(); else if (q.onCancel) q.onCancel(); }
+  }
+  componentDidMount() {
+    this._id = Math.random().toString(36).slice(2);
+    const m0 = this._modeRead();
+    this._pinned = !this.props.noEdit && this.props.editing === true && m0 !== 'edit';
+    this._modeApply(m0, 'load');
+    if (typeof BroadcastChannel !== 'undefined') { try { this._modeBc = new BroadcastChannel('pb-sol-mode'); this._modeBc.onmessage = (ev) => { const d = (ev && ev.data) || {}; if (d.src === this._id || !d.mode) return; this._modeApply(d.mode, d.act); }; } catch (e) {} }
+    this._modeFocus = () => this._modeApply(this._modeRead(), 'load');
+    this._onEditInput = (e) => { const t = e && e.target; if (!this._editingNow || !t || !t.closest) return; if ((this._root && this._root.contains(t)) || t.closest('[role="menu"],[role="listbox"],[data-radix-popper-content-wrapper]')) return; this._dirtyMark(); };
+    try { window.addEventListener('pageshow', this._modeFocus); window.addEventListener('focus', this._modeFocus); document.addEventListener('input', this._onEditInput, true); document.addEventListener('change', this._onEditInput, true); } catch (e) {}
+    if (this._root && typeof ResizeObserver !== 'undefined') {
+      this._ro = new ResizeObserver((entries) => {
+        const w = Math.round(entries[0].contentRect.width);
+        if (w && w !== this.state.w) this.setState({ w });
+      });
+      this._ro.observe(this._root);
+    }
+  }
+  componentWillUnmount() { if (this._ro) this._ro.disconnect(); try { if (this._modeBc) this._modeBc.close(); window.removeEventListener('pageshow', this._modeFocus); window.removeEventListener('focus', this._modeFocus); document.removeEventListener('input', this._onEditInput, true); document.removeEventListener('change', this._onEditInput, true); } catch (e) {} }
+  renderVals() {
+    const p = this.props;
+    const w = this.state.w;
+    const tier = p.tier || (w >= 1440 ? 'widescreen' : w >= 1024 ? 'desktop' : w >= 768 ? 'tablet' : 'phone');
+    const desk = tier === 'widescreen' || tier === 'desktop';
+    const phone = tier === 'phone';
+    const navOpen = typeof p.navOpen === 'boolean' ? p.navOpen : this.state.localNav;
+    // Pages without their own Edit Mode (Summary, Reports) still show Cancel / Save while the module is in Edit Mode (Kenyon 11/30/2026).
+    const editing = p.noEdit ? !!this.state.modEdit : (typeof p.editing === 'boolean' ? p.editing : this.state.localEditing);
+    this._editingNow = editing;
+    // canEdit === false (Kenyon 12/02/2026): user without edit access; Edit is not shown (Read Only only).
+    const hideMode = (!!p.noEdit && !editing) || (p.canEdit === false && !editing);
+    const doCancel = () => { if (p.noEdit) this.setState({ modEdit: false }); else if (p.onCancel) p.onCancel(); else this.setState({ localEditing: false }); this._modeWrite('read', 'cancel'); };
+    const cancel = () => { const pages = Object.keys(this._dirtyRead()); if (pages.length) this.setState({ discardOpen: true, discardPages: pages }); else doCancel(); };
+    const doSave = () => { if (p.noEdit) this.setState({ modEdit: false }); else if (p.onSave) p.onSave(); else this.setState({ localEditing: false }); this._modeWrite('read', 'save'); };
+    const doEdit = () => { if (p.noEdit) this.setState({ modEdit: true }); else if (p.onEdit) p.onEdit(); else this.setState({ localEditing: true }); this._modeWrite('edit', 'edit'); };
+    // Page tools: fit as many as the width allows (estimated from label lengths); the rest collapse into one Split Button.
+    const est = (l, icon) => Math.ceil(String(l).length * 8.4) + (icon === false ? 0 : 24 + 8) + 32 + 1;
+    const estT = (t) => est(t.label, !!t.icon) + (t.info ? 20 : 0);
+    // Page settings fold first (before any button collapses): when they don't fit, or always at Tablet/Phone.
+    const settings = Array.isArray(p.settings) ? p.settings : [];
+    // ONE Split Button only (Kenyon 11/19/2026): a page tool given as a Split Button is flattened into separate tools (its default, then its items, just below it in priority).
+    let tools = (Array.isArray(p.tools) ? p.tools : []).flatMap((t) => (t.type === 'split'
+      ? [{ ...t, type: 'button', items: undefined }, ...(t.items || []).map((it, k) => ({ key: it.key, type: 'button', label: it.label, onClick: it.onClick, keep: (t.keep || 0) - 0.01 * (k + 1), menuOnly: true }))]
+      : [t]));
+    const setW = settings.reduce((n, s) => n + (s.width || 180) + 1, 0);
+    // A former Split Button's own menu items stay in the primary's dropdown (they were never visible buttons), so they never widen the bar.
+    const allToolsW = tools.reduce((n, t) => n + (t.type === 'text' || t.menuOnly ? 0 : estT(t)), 0);
+    const backW = desk ? Math.max(205, Math.ceil(String(p.backLabel || 'Back to Solicitations').length * 8.8) + 72) : 0;
+    const leftW = 57 + (desk ? backW : tier === 'tablet' ? 96 : 57) + (phone ? 0 : Math.ceil(String(p.solType || '[Sol Type]').length * 8.8) + 32 + 120) + (p.search && !phone ? (this.state.searchOpen ? 340 : 56) : 0);
+    // Filter by / Columns sizes (TRIAL 11/25/2026): 0 Wide, 1 Medium, 2 Small. Widths from the label text + 24px icon + 8px gap + 32px padding + 1px divider.
+    const fCount = p.filter ? (p.filter.count || 0) : 0;
+    const cItems = p.columns ? (p.columns.items || []) : []; const cVis = cItems.filter((it) => it.checked).length, cTot = cItems.length;
+    const fText = (lv) => (lv === 0 ? (fCount ? 'Filter by (' + fCount + ')' : 'Filter by') : lv === 1 && fCount ? '(' + fCount + ')' : '');
+    const cText = (lv) => (lv === 0 ? 'Columns (' + cVis + '/' + cTot + ')' : lv === 1 ? '(' + cVis + '/' + cTot + ')' : '');
+    const tcW = (t) => (t ? Math.ceil(t.length * 8.6) + 8 : 0) + 24 + 32 + 1;
+    let fLv = phone ? 2 : 0, cLv = phone ? 2 : 0;
+    const tcTotal = () => (p.filter ? tcW(fText(fLv)) : 0) + (p.columns ? tcW(cText(cLv)) : 0);
+    const colW = (p.viewToggle ? est(p.viewToggle.widthLabel || p.viewToggle.label || '', !!p.viewToggle.icon) : 0);
+    const primW = hideMode ? 0 : 149, cancelW = 149, splitTrigW = 41;
+    // COLLAPSE ORDER (Kenyon 11/30/2026, every screen): Filter by and Columns are ALWAYS the first to collapse (to icon only, Columns then Filter by);
+    // only then do page settings fold, and the buttons in the right-side group (page tools, then Cancel) are always the last to collapse (into Save / Edit).
+    const needW = () => allToolsW + primW + (editing ? cancelW : 0) + 16 + colW + leftW + tcTotal();
+    while (needW() > w && (cLv < 2 && p.columns || fLv < 2 && p.filter)) { if (p.columns && cLv < 2) cLv++; else fLv++; }
+    const tcW0 = tcTotal();
+    const fold = settings.length > 0 && !p.settingsNoFold && (!desk || allToolsW + setW > w - leftW - tcW0 - colW - primW - (editing ? cancelW : 0) - 16);
+    if (fold && p.settingsFold) {
+      const sf = p.settingsFold;
+      tools.push({ key: '__settings', type: 'button', label: sf.label, icon: sf.icon, onClick: sf.onClick, keep: 0.5, haspopup: 'dialog', expanded: !!sf.expanded });
+    }
+    const settingCells = fold ? [] : settings.map((s) => ({ ...s, isToggle: s.type === 'toggle', isMoney: s.type === 'money', isMenu: s.type === 'menu', cellW: (s.width || 180) + 'px',
+      ...(s.type === 'menu' ? { valueLabel: ((s.options || []).find((o) => o.value === s.value) || {}).label || '',
+        trigProps: { 'aria-label': s.label + ': ' + (((s.options || []).find((o) => o.value === s.value) || {}).label || ''), style: { all: 'unset', boxSizing: 'border-box', display: 'flex', alignItems: 'center', gap: '8px', height: '48px', padding: '12px 16px', cursor: 'pointer', fontFamily: 'Ubuntu, sans-serif', fontSize: '16px', lineHeight: '24px', color: 'var(--Text-Primary)', whiteSpace: 'nowrap' } },
+        contentProps: { align: 'end', sideOffset: 2, collisionPadding: 8, 'aria-label': s.label, style: { minWidth: '240px', zIndex: 50 } },
+        groupProps: { value: s.value, onValueChange: (v) => { if (s.onChange) s.onChange(v); } },
+        items: (s.options || []).map((o) => ({ ...o, checked: o.value === s.value, props: { value: o.value, style: { justifyContent: 'space-between', gap: '8px', borderRadius: 0 } } })) } : {}) }));
+    const itemStyle = { justifyContent: 'space-between', gap: '8px', borderRadius: 0 };
+    const btns = tools.filter((t) => t.type !== 'text');
+    const texts = tools.filter((t) => t.type === 'text');
+    const avail = w - leftW - tcW0 - colW - 16 - (fold ? 0 : setW);
+    // Width-driven reduction (Kenyon 11/19/2026, all toolbars): the PRIMARY button (Edit in Read Only, Save in Edit Mode) is always rightmost and is the ONLY Split Button.
+    // As the bar narrows, other Tool Bar buttons move into the primary's dropdown ONE AT A TIME, lowest priority (`keep`) first, then Cancel last; only while the bar still doesn't fit.
+    // ICON-ONLY FIRST (Kenyon 12/01/2026, all pages, all tool bars): right-group page tools reduce to icon only, one at a time (lowest priority first),
+    // BEFORE any of them moves into the primary's dropdown. Only buttons with an icon reduce; destructive tools (`destructive: true`) and buttons without an icon keep their label.
+    // Icon-only buttons keep the full label as aria-label and tooltip. Edit / Cancel / Save keep their labels (mode buttons). Order: Filter by / Columns first, settings fold, icon-only, overflow.
+    const iconOnly = new Set();
+    const collapsed = new Set(btns.filter((b) => b.menuOnly).map((b) => b.key));
+    const order = btns.filter((b) => !b.menuOnly).slice().sort((a, b) => (a.keep || 0) - (b.keep || 0)).map((b) => b.key).concat(editing ? ['__cancel'] : []);
+    const width = (withText) => btns.filter((b) => !collapsed.has(b.key)).reduce((n, b) => n + (iconOnly.has(b.key) ? 57 + (b.info ? 20 : 0) : estT(b)), 0)
+      + (editing && !collapsed.has('__cancel') ? cancelW : 0) + (collapsed.size ? Math.ceil((editing ? 4 : 4) * 8.4) + 32 + 16 + splitTrigW : primW)
+      + (withText ? texts.reduce((n, t) => n + Math.ceil(String(t.label).length * 7.6) + 32, 0) : 0);
+    const canIcon = (b) => b && b.type === 'button' && !!b.icon && !b.destructive;
+    const iconOrder = btns.filter((b) => !b.menuOnly && canIcon(b)).slice().sort((a, b) => (a.keep || 0) - (b.keep || 0)).map((b) => b.key);
+    let k = 0;
+    while (!hideMode && width(true) > avail && k < iconOrder.length) { iconOnly.add(iconOrder[k]); k++; }
+    let i = 0;
+    while (!hideMode && width(true) > avail && i < order.length) { collapsed.add(order[i]); i++; }
+    // Text cells (e.g. "2 selected") show only while no tool has moved into the primary's dropdown.
+    const showText = collapsed.size === btns.filter((b) => b.menuOnly).length && width(true) <= avail;
+    const splitDefault = null;
+    const byKey = {}; btns.forEach((b) => { byKey[b.key] = b; });
+    const toolCells = tools
+      .filter((t) => (t.type === 'text' ? showText : !collapsed.has(t.key)))
+      .map((t) => ({ ...t, isText: t.type === 'text', isSplit: t.type === 'split', isButton: t.type !== 'text' && t.type !== 'split' && t.type !== 'menu', isMenuBtn: t.type === 'menu',
+        ...(t.type === 'menu' ? { trigProps: { 'aria-label': t.ariaLabel || t.label, style: { all: 'unset', boxSizing: 'border-box', display: 'flex', alignItems: 'center', gap: '8px', height: '48px', padding: '12px 16px', cursor: 'pointer', fontFamily: 'Ubuntu, sans-serif', fontSize: '16px', lineHeight: '24px', color: 'var(--Text-Primary)', whiteSpace: 'nowrap' } },
+          contentProps: { align: 'end', sideOffset: 2, collisionPadding: 8, style: { minWidth: '200px', zIndex: 50 } },
+          menuItems: (t.items || []).map((it) => ({ ...it, props: { disabled: !!it.disabled, onSelect: () => { if (!it.disabled && it.onClick) it.onClick(); } } })) } : {}), hasIcon: !!t.icon, hasInfo: !!t.info, infoAttr: t.info ? 'true' : undefined, info: t.info ? { ...t.info, rows: t.info.rows || [], hasNote: !!t.info.note } : { rows: [] },
+        menuLabel: t.menuLabel || 'More actions',
+        menuAct: t.type === 'split' ? (e) => {
+          const item = e && e.target && e.target.closest ? e.target.closest('[role="menuitem"]') : null;
+          const tag = item ? (item.matches('[data-sb-action]') ? item : item.querySelector('[data-sb-action]')) : null;
+          const it = tag && (t.items || []).find((x) => x.key === tag.getAttribute('data-sb-action'));
+          if (it && it.onClick) it.onClick();
+        } : undefined, haspopup: t.haspopup || undefined, controls: t.controls || undefined, expanded: t.haspopup ? (t.expanded ? 'true' : 'false') : undefined,
+        // Optional (Submissions 11/19/2026): disabled, on/off active state (Toolbar Button active state + aria-pressed), accessible name and tooltip.
+        disabled: !!t.disabled, active: t.active === undefined ? undefined : !!t.active, pressed: t.active === undefined ? undefined : (t.active ? 'true' : 'false'),
+        showLabel: !iconOnly.has(t.key), ariaLabel: t.ariaLabel || (iconOnly.has(t.key) ? t.label : undefined), title: t.title || (iconOnly.has(t.key) ? t.label : undefined) }));
+    return {
+      rootRef: this._rootRef,
+      navOpen,
+      editing,
+      readOnly: !editing,
+      backFull: desk, backShort: tier === 'tablet', backIcon: phone,
+      // Back (Kenyon 11/16/2026): `backLabel` / `onBack` for a sub-view (Addenda & Emails > Acknowledgments: "Back to Addenda & Emails"); default Back to Solicitations.
+      backLabel: p.backLabel || 'Back to Solicitations', back: () => { if (p.onBack) p.onBack(); },
+      showChips: !phone,
+      ...(() => {
+        const L = p.leftSetting; if (!L) return { hasLeftSet: false, ls: {} };
+        const opt = (L.options || []).find((o) => o.value === L.value) || {}; const vl = opt.label || ''; const full = !!desk;
+        return { hasLeftSet: true, ls: { key: L.key || 'left', label: L.label, valueLabel: vl, ro: !!L.disabled, rw: !L.disabled, showLabel: full, hideLabel: !full,
+          trigProps: { 'aria-label': L.label + ': ' + vl, title: full ? undefined : L.label + ': ' + vl, style: { all: 'unset', boxSizing: 'border-box', display: 'flex', alignItems: 'center', gap: '8px', height: '48px', padding: '12px 16px', cursor: 'pointer', fontFamily: 'Ubuntu, sans-serif', fontSize: '16px', lineHeight: '24px', color: 'var(--Text-Primary)', whiteSpace: 'nowrap' } },
+          contentProps: { align: 'start', sideOffset: 2, collisionPadding: 8, 'aria-label': L.label, style: { minWidth: '200px', zIndex: 50 } },
+          groupProps: { value: L.value, onValueChange: (v) => { if (L.onChange) L.onChange(v); } },
+          items: (L.options || []).map((o) => ({ ...o, checked: o.value === L.value, props: { value: o.value, style: { justifyContent: 'space-between', gap: '8px', borderRadius: 0 } } })) } };
+      })(),
+      // `noEdit` (Summary 11/27/2026): a read-only page with no Edit Mode shows no Edit / Cancel / Save and no Split Button.
+      showCancel: !hideMode && editing && !collapsed.has('__cancel'),
+      primaryPlain: !hideMode && collapsed.size === 0, primarySplit: !hideMode && collapsed.size > 0,
+      primaryLabel: editing ? 'Save' : 'Edit', primaryVariant: editing ? 'toolbar-primary' : 'toolbar-secondary', primaryTbVariant: editing ? 'primary' : 'secondary', primaryIcon: editing ? 'save' : 'edit',
+      splitTrigProps: { 'aria-label': editing ? 'More actions, Save' : 'More actions, Edit', style: { all: 'unset', boxSizing: 'border-box', flex: '0 0 48px', width: '48px', height: '48px', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', background: editing ? 'var(--Background-Brand)' : 'var(--Background-Neutral)', color: editing ? 'var(--Icon-Primary-Inverse, #fff)' : 'var(--Icon-Primary)', borderLeft: editing ? '1px solid var(--Border-Inverse, rgba(255,255,255,.4))' : '1px solid var(--Border-Subtle)' } }, splitContentProps: { align: 'end', sideOffset: 2, collisionPadding: 8, style: { minWidth: '200px', zIndex: 50 } },
+      primaryMenuLabel: (editing ? 'More actions, Save' : 'More actions, Edit'),
+      primaryItems: [...btns.filter((b) => collapsed.has(b.key)).flatMap((b) => (b.type === 'menu'
+        ? [{ key: b.key + '__label', label: b.label, isLabel: true, isItem: false }, ...(b.items || []).map((it) => ({ key: it.key, label: it.label, isLabel: false, isItem: true, props: { disabled: !!it.disabled, onSelect: () => { if (!it.disabled && it.onClick) it.onClick(); } } }))]
+        : [{ key: b.key, label: b.label, isLabel: false, isItem: true, props: { disabled: !!b.disabled, onSelect: () => { if (!b.disabled && b.onClick) b.onClick(); } } }])), ...(collapsed.has('__cancel') ? [{ key: '__cancel', label: 'Cancel', isLabel: false, isItem: true, props: { onSelect: () => cancel() } }] : [])],
+      // Table controls
+      hasSearch: !!p.search && !phone,
+      searchOpen: !!this.state.searchOpen, searchClosed: !this.state.searchOpen,
+      searchActive: !!(p.search && String(p.search.value || '').trim()),
+      searchToggleLabel: p.search && String(p.search.value || '').trim() ? 'Search (filter applied)' : 'Search',
+      searchToggleProps: { style: { width: '100%', padding: 0 } },
+      searchLabel: p.search ? p.search.label : '', searchPlaceholder: p.search ? (p.search.placeholder || p.search.label) : '',
+      searchValue: p.search ? (p.search.value || '') : '', hasSearchText: !!(p.search && p.search.value),
+      searchChange: (e) => { if (p.search && p.search.onChange) p.search.onChange(e && e.target ? e.target.value : e); },
+      searchClear: () => { if (p.search && p.search.onChange) p.search.onChange(''); if (this._searchEl) this._searchEl.focus(); },
+      openSearch: () => { this._searchFocused = false; this.setState({ searchOpen: true }); },
+      closeSearch: () => { this._searchFocused = false; if (p.search && p.search.onChange) p.search.onChange(''); this.setState({ searchOpen: false }); },
+      searchKey: (e) => { if (e.key === 'Escape') { e.preventDefault(); this._searchFocused = false; if (p.search && p.search.onChange) p.search.onChange(''); this.setState({ searchOpen: false }); } },
+      searchRef: (el) => { this._searchEl = el; if (el && !this._searchFocused) { this._searchFocused = true; el.focus(); } },
+      hasFilter: !!p.filter,
+      filterText: fText(fLv), filterShowText: !!fText(fLv), colText: cText(cLv), colShowText: !!cText(cLv),
+      filterClearText: p.filter && p.filter.count ? 'Clear all filters (' + p.filter.count + ')' : 'Clear all filters',
+      filterClearAria: p.filter && p.filter.count ? 'Clear all filters (' + p.filter.count + ' active)' : 'Clear all filters',
+      filterMenuProps: { modal: false },
+      infoMenuProps: { modal: false },
+      infoTriggerProps: { style: { all: 'unset', boxSizing: 'border-box', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '24px', height: '24px', position: 'relative', zIndex: 1, marginLeft: '-12px', marginRight: '8px', borderRadius: 'var(--Border-Radius-XS)', cursor: 'pointer', color: 'var(--Icon-Secondary)' } },
+      infoContentProps: { align: 'end', sideOffset: 4, collisionPadding: 8, style: { padding: 0, zIndex: 50 } },
+      hasViewToggle: !!p.viewToggle, // `stateLabel: true` = a two-state switch whose label names the CURRENT state (no pressed/active styling); otherwise an on/off toggle (aria-pressed + active state).
+      vt: p.viewToggle ? { ...p.viewToggle, active: p.viewToggle.stateLabel ? false : !!p.viewToggle.active, pressed: p.viewToggle.stateLabel ? undefined : (p.viewToggle.active ? 'true' : 'false'), hasIcon: !!p.viewToggle.icon, icon: p.viewToggle.icon || 'eye', widthLabel: p.viewToggle.widthLabel || p.viewToggle.label || '', hasCaption: !!p.viewToggle.caption, caption: p.viewToggle.caption || '', btnProps: p.viewToggle.caption ? { style: { paddingTop: '16px', paddingBottom: '8px' } } : {} } : { label: '', icon: 'eye', hasIcon: false, hasCaption: false, caption: '' },
+      hasColumns: !!p.columns,
+      hasColMode: !!(p.columns && p.columns.mode),
+      // Columns icon reflects the column mode (Kenyon 11/25/2026): `columns.icon = 'award'` swaps to the awarded-only icon.
+      colIconAward: !!(p.columns && p.columns.icon === 'award'), colIconDefault: !(p.columns && p.columns.icon === 'award'),
+      colMode: p.columns && p.columns.mode ? { label: p.columns.mode.label,
+        groupProps: { value: p.columns.mode.value, onValueChange: (v) => { if (p.columns.mode.onChange) p.columns.mode.onChange(v); } },
+        items: (p.columns.mode.options || []).map((o) => ({ ...o, checked: o.value === p.columns.mode.value, props: { value: o.value, onSelect: (e) => e.preventDefault(), style: { justifyContent: 'space-between', gap: '8px', borderRadius: 0 } } })) } : { label: '', items: [], groupProps: {} },
+      colTriggerProps: { 'aria-label': 'Columns, ' + (p.columns && p.columns.modeText ? p.columns.modeText + ', ' : '') + cVis + ' of ' + cTot + ' shown', title: 'Columns: ' + (p.columns && p.columns.modeText ? p.columns.modeText + ', ' : '') + cVis + ' of ' + cTot + ' shown', style: { display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px', width: tcW(cText(cLv)) - 1 + 'px', flexShrink: 0, height: '48px', padding: '12px 16px', boxSizing: 'border-box',
+        border: 'none', borderRight: '1px solid var(--Border-Very-Subtle)', background: 'transparent', fontFamily: 'Ubuntu, sans-serif', fontSize: '16px', lineHeight: '24px', color: 'var(--Text-Secondary)', cursor: 'pointer' } },
+      colContentProps: { align: 'start', sideOffset: 2, collisionPadding: 8, 'aria-label': 'Columns', style: { width: '260px', minWidth: '260px', display: 'flex', flexDirection: 'column', overflow: 'hidden', zIndex: 50 } },
+      colItems: p.columns ? (p.columns.items || []).map((it) => ({ ...it, props: { checked: !!it.checked, disabled: !!it.disabled, onCheckedChange: () => { if (!it.disabled && it.onToggle) it.onToggle(!it.checked); }, onSelect: (e) => e.preventDefault(), style: itemStyle } })) : [],
+      filterTriggerProps: {
+        title: p.filter ? (p.filter.summary || (p.filter.count ? p.filter.count + ' filters applied' : 'No filters applied')) : '',
+        'aria-label': p.filter ? (p.filter.menuLabel || 'Filter by') + (p.filter.count ? ', ' + p.filter.count + ' active' : '') : 'Filter by',
+        style: { display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px', width: tcW(fText(fLv)) - 1 + 'px', flexShrink: 0, height: '48px', padding: '12px 16px', boxSizing: 'border-box',
+          border: 'none', borderRight: '1px solid var(--Border-Very-Subtle)', background: 'transparent', fontFamily: 'Ubuntu, sans-serif', fontSize: '16px', lineHeight: '24px', color: 'var(--Text-Secondary)', cursor: 'pointer' }
+      },
+      filterContentProps: { align: 'start', sideOffset: 2, collisionPadding: 8, 'aria-label': p.filter ? (p.filter.menuLabel || 'Filter options') : '',
+        style: { width: '300px', minWidth: '300px', maxWidth: '300px', display: 'flex', flexDirection: 'column', overflow: 'hidden', zIndex: 50 } },
+      filterGroups: p.filter ? (p.filter.groups || []).map((g, gi, all) => ({ ...g, notLast: gi < all.length - 1, items: (g.items || []).map((it) => ({ ...it,
+        text: it.count == null ? it.label : it.label + ' (' + it.count + ')',
+        props: { checked: !!it.checked, onCheckedChange: () => { if (it.onToggle) it.onToggle(!it.checked); }, onSelect: (e) => e.preventDefault(), style: itemStyle } })) })) : [],
+      clearAllProps: { disabled: !(p.filter && p.filter.count), onSelect: () => { if (p.filter && p.filter.onClear) p.filter.onClear(); },
+        style: { ...itemStyle, flexShrink: 0, borderTop: '1px solid var(--Border-Subtle)', background: 'var(--Surface-L3)' } },
+      filterClearIcon: (e) => { e.preventDefault(); e.stopPropagation(); if (p.filter && p.filter.onClear) p.filter.onClear(); },
+      filterClearIconKey: (e) => { if (e.key !== 'Enter' && e.key !== ' ') return; e.preventDefault(); e.stopPropagation(); if (p.filter && p.filter.onClear) p.filter.onClear(); },
+      swallowClick: (e) => { e.preventDefault(); e.stopPropagation(); },
+      noop: () => {},
+      toolCells, settingCells, yes: true, yn: { offLabel: 'No', onLabel: 'Yes' },
+      toolSplitOn: false,
+      toolSplitKey: splitDefault ? splitDefault.key : '',
+      toolSplitLabel: splitDefault ? splitDefault.label : '',
+      toolSplitPrimary: () => { if (splitDefault && splitDefault.onClick) splitDefault.onClick(); },
+      toolSplitItems: btns.filter((b) => collapsed.has(b.key)).map((b) => ({ key: b.key, label: b.label })),
+      toolSplitAction: (e) => {
+        const item = e && e.target && e.target.closest ? e.target.closest('[role="menuitem"]') : null;
+        const tag = item ? (item.matches('[data-sb-action]') ? item : item.querySelector('[data-sb-action]')) : null;
+        const t = tag && byKey[tag.getAttribute('data-sb-action')];
+        if (t && t.onClick) t.onClick();
+      },
+      // Chip Style = Minimal: no background, no border. The React Chip has no Style prop, so these are set on the chip itself.
+      minimalChip: { style: { background: 'transparent', backgroundColor: 'transparent', borderColor: 'transparent' } },
+      // Stage chip: Minimal style + Status dot via the Chip's --chip-dot custom property (React Chip has no Status/Style props; GAP logged).
+      ...(() => {
+        // Bid Stage mapping: Planning = Attention, Bidding = Positive, Closed = Generic, Award Pending = Generic, Awarded = Brand, Canceled = Generic, Rejected = Negative (chip-status-mapping; Kenyon 11/24/2026).
+        const stages = { bidding: { label: 'Bidding', dot: 'var(--Icon-Positive)' }, planning: { label: 'Planning', dot: 'var(--Icon-Attention)' }, closed: { label: 'Closed', dot: 'var(--Icon-Neutral-Tertiary)' }, awardPending: { label: 'Award Pending', dot: 'var(--Icon-Neutral-Tertiary)' }, awarded: { label: 'Awarded', dot: 'var(--Icon-Brand)' }, canceled: { label: 'Canceled', dot: 'var(--Icon-Neutral-Tertiary)' }, rejected: { label: 'Rejected', dot: 'var(--Icon-Negative)' } };
+        // Child record page (optional `status` = { label, dot }): the record's own status Chip (Minimal) replaces the solicitation stage.
+        const s = p.status ? { label: p.status.label, dot: p.status.dot } : (stages[p.stage] || stages.bidding);
+        return {
+          stageLabel: s.label,
+          stageAria: (p.status ? (p.status.ariaPrefix || 'Status') : 'Stage') + ': ' + s.label, showType: !p.status,
+          stageChip: { style: { background: 'transparent', backgroundColor: 'transparent', borderColor: 'transparent', paddingLeft: 0, '--chip-dot': s.dot } }
+        };
+      })(),
+      solType: p.solType || '[Sol Type]',
+      toggleIcon: navOpen ? 'sidebar-collapse' : 'sidebar-expand',
+      // Desktop: show/hide in place. Tablet/Phone: opens/closes the modal overlay.
+      toggleLabel: desk ? (navOpen ? 'Hide side navigation' : 'Show side navigation') : (navOpen ? 'Close side navigation' : 'Open side navigation'),
+      toggleNav: () => (p.onToggleNav ? p.onToggleNav() : this.setState({ localNav: !this.state.localNav })),
+      edit: doEdit,
+      cancel,
+      save: doSave,
+      primaryClick: () => (editing ? doSave() : doEdit()),
+      discardOpen: !!this.state.discardOpen, discardPages: this.state.discardPages || [],
+      discardKeep: () => this.setState({ discardOpen: false }),
+      discardConfirm: () => { this.setState({ discardOpen: false }); doCancel(); },
+      primaryAction: (e) => {
+        const item = e && e.target && e.target.closest ? e.target.closest('[role="menuitem"]') : null;
+        const tag = item ? (item.matches('[data-sb-action]') ? item : item.querySelector('[data-sb-action]')) : null;
+        const k = tag && tag.getAttribute('data-sb-action');
+        if (!k) return;
+        if (k === '__cancel') { cancel(); return; }
+        const t = btns.find((b) => b.key === k);
+        if (t && !t.disabled && t.onClick) t.onClick();
+      },
+      splitAction: (e) => {
+        const item = e && e.target && e.target.closest ? e.target.closest('[role="menuitem"]') : null;
+        const tag = item ? (item.matches('[data-sb-action]') ? item : item.querySelector('[data-sb-action]')) : null;
+        if (tag && tag.getAttribute('data-sb-action') === 'cancel') cancel();
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>

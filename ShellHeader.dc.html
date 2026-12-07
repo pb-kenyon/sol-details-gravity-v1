@@ -1,0 +1,227 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--Text-Primary:#1a1a1a;--Text-Secondary:#404040;--Text-Tertiary:#666666;--Text-Subtle:#808080;--Text-Primary-Inverse:#e5e5e5;--Text-Secondary-Inverse:#d1d1d1;--Text-Tertiary-Inverse:#bfbfbf;--Text-Selected:#1b3b62;--Text-Disabled:#595959;--Text-Disabled-Read-Only:#404040;--Text-Brand:#2f5c96;--Text-Brand-Subtle:#1b3b62;--Text-Link:#3355ff;--Text-Link-Hover:#2945ce;--Text-Link-Pressed:#1f349d;--Text-Required:#ba1515;--Text-Attention:#daa20b;--Text-Warning:#954e08;--Text-Negative:#ba1515;--Text-Negative-Hover:#7a1f1f;--Text-Negative-Pressed:#491717;--Text-Positive:#007c29;--Text-Primary-Static:#1a1a1a;--Text-Secondary-Static:#333333;--Text-Tertiary-Static:#666666;--Text-Primary-Inverse-Static:#e5e5e5;--Text-Secondary-Inverse-Static:#dbdbdb;--Text-Tertiary-Inverse-Static:#cccccc;--Text-Canvas-Palette-Neutral-1:#757575;--Text-Canvas-Palette-Neutral-2:#4d4d4d;--Text-Canvas-Palette-Neutral-3:#333333;--Text-Canvas-Palette-Neutral-4:#191919;--Text-Canvas-Palette-Red-1:#ee0000;--Text-Canvas-Palette-Red-2:#b50505;--Text-Canvas-Palette-Red-3:#670505;--Text-Canvas-Palette-Red-4:#2c0808;--Text-Canvas-Palette-Orange-1:#b26000;--Text-Canvas-Palette-Orange-2:#763f00;--Text-Canvas-Palette-Orange-3:#4d2900;--Text-Canvas-Palette-Orange-4:#1a0e00;--Text-Canvas-Palette-Yellow-1:#767a00;--Text-Canvas-Palette-Yellow-2:#595c00;--Text-Canvas-Palette-Yellow-3:#3b3d00;--Text-Canvas-Palette-Yellow-4:#191a00;--Text-Canvas-Palette-Green-1:#258733;--Text-Canvas-Palette-Green-2:#1f702a;--Text-Canvas-Palette-Green-3:#14481b;--Text-Canvas-Palette-Green-4:#0b280f;--Text-Canvas-Palette-Blue-1:#1f44ff;--Text-Canvas-Palette-Blue-2:#0024d9;--Text-Canvas-Palette-Blue-3:#001892;--Text-Canvas-Palette-Blue-4:#000a3c;--Text-Canvas-Palette-Purple-1:#b028ff;--Text-Canvas-Palette-Purple-2:#8300cf;--Text-Canvas-Palette-Purple-3:#510080;--Text-Canvas-Palette-Purple-4:#1c002c;--Background-Primary:#ffffff;--Background-Hover:#e5e5e5;--Background-Pressed:#dbdbdb;--Background-Neutral:#dbdbdb;--Background-Neutral-Hover:#d1d1d1;--Background-Neutral-Pressed:#b3b3b3;--Background-Selected:#d9e4fc;--Background-Focus:#ecf1fc;--Background-Subtle:#e5e5e5;--Background-Very-Subtle:#f0f0f0;--Background-Subtlest:#fafafa;--Background-Inverse:#1a1a1a;--Background-Disabled:#dbdbdb;--Background-Table-Row:#ffffff;--Background-Table-Row-Alt:#f5f5f5;--Background-Brand:#2f5c96;--Background-Brand-Alt:#445872;--Background-Brand-Hover:#1b3b62;--Background-Brand-Pressed:#153254;--Background-Brand-Subtle:#b9d0ff;--Background-Brand-Subtlest:#ecf1fc;--Background-Brand-Subtle-Hover:#d9e4fc;--Background-Brand-Subtle-Pressed:#b9d0ff;--Background-Brand-Very-Subtle:#d9e4fc;--Background-Info:#5a76ff;--Background-Info-Subtle:#d0d8ff;--Background-Attention:#ffbd0a;--Background-Attention-Hover:#daa20b;--Background-Attention-Pressed:#a17a12;--Background-Attention-Subtle:#fef2d0;--Background-Attention-Very-Subtle:#fef8e6;--Background-Attention-Subtlest:#fffbf2;--Background-Warning:#f27f0d;--Background-Warning-Hover:#c4670b;--Background-Warning-Pressed:#954e08;--Background-Warning-Subtle:#fce1c7;--Background-Warning-Very-Subtle:#fff4e9;--Background-Warning-Subtlest:#fff8f2;--Background-Negative:#ba1515;--Background-Negative-Hover:#7a1f1f;--Background-Negative-Pressed:#491717;--Background-Negative-Subtle:#f9caca;--Background-Negative-Very-Subtle:#fbeaea;--Background-Negative-Subtlest:#fdfafa;--Background-Positive:#009933;--Background-Positive-Subtle:#c4e7d0;--Background-Positive-Very-Subtle:#e0f1e6;--Background-Positive-Subtlest:#f4f9f6;--Background-Positive-Chip:#3cb665;--Background-Mono:#1a1a1a;--Background-Mono-Hover:#333333;--Background-Mono-Pressed:#4c4c4c;--Background-Inverse-Static:#1a1a1a;--Background-System-Static:#000000;--Background-Comment-Important:#f07272;--Background-Comment:#f7b06a;--Background-Project-Intake:#fce1c7;--Background-Project-Initial-Sourcing:#f9c998;--Background-Project-Solicitation:#ecf1fc;--Background-Project-Tendering:#d9e4fc;--Background-Project-Evaluation:#b9d0ff;--Background-Project-Contracting:#e0f1e6;--Background-Project-Fullfillment:#a7dcb9;--Background-Project-Payments:#70c98e;--Background-Heatmap-Red-L10:#ff6161;--Background-Heatmap-Red-L9:#ff7c7c;--Background-Heatmap-Red-L8:#ff9595;--Background-Heatmap-Red-L7:#ffa4a4;--Background-Heatmap-Red-L6:#ffb3b3;--Background-Heatmap-Red-L5:#ffc3c3;--Background-Heatmap-Red-L4:#ffd2d2;--Background-Heatmap-Red-L3:#ffe1e1;--Background-Heatmap-Red-L2:#fff0f0;--Background-Heatmap-Red-L1:#fff5f5;--Background-Heatmap-Orange-L10:#f3811c;--Background-Heatmap-Orange-L9:#f59038;--Background-Heatmap-Orange-L8:#f6a055;--Background-Heatmap-Orange-L7:#f8b071;--Background-Heatmap-Orange-L6:#f9bf8c;--Background-Heatmap-Orange-L5:#facda5;--Background-Heatmap-Orange-L4:#fcdabd;--Background-Heatmap-Orange-L3:#fde6d3;--Background-Heatmap-Orange-L2:#fef0e4;--Background-Heatmap-Orange-L1:#fef7f1;--Background-Heatmap-Yellow-L10:#fdbd00;--Background-Heatmap-Yellow-L9:#fdc41a;--Background-Heatmap-Yellow-L8:#fdca33;--Background-Heatmap-Yellow-L7:#fed14d;--Background-Heatmap-Yellow-L6:#fed766;--Background-Heatmap-Yellow-L5:#fede80;--Background-Heatmap-Yellow-L4:#fee599;--Background-Heatmap-Yellow-L3:#feebb3;--Background-Heatmap-Yellow-L2:#fff2cc;--Background-Heatmap-Yellow-L1:#fff8e6;--Background-Heatmap-Green-L10:#009933;--Background-Heatmap-Green-L9:#18a447;--Background-Heatmap-Green-L8:#30af5a;--Background-Heatmap-Green-L7:#48b96e;--Background-Heatmap-Green-L6:#60c481;--Background-Heatmap-Green-L5:#78cf95;--Background-Heatmap-Green-L4:#90daa8;--Background-Heatmap-Green-L3:#a8e5bc;--Background-Heatmap-Green-L2:#c0f0d0;--Background-Heatmap-Green-L1:#d8fae3;--Background-Heatmap-Blue-L10:#77b2ff;--Background-Heatmap-Blue-L9:#86bbff;--Background-Heatmap-Blue-L8:#95c3ff;--Background-Heatmap-Blue-L7:#a4ccff;--Background-Heatmap-Blue-L6:#b3d4ff;--Background-Heatmap-Blue-L5:#c3ddff;--Background-Heatmap-Blue-L4:#d2e5ff;--Background-Heatmap-Blue-L3:#e1eeff;--Background-Heatmap-Blue-L2:#f0f6ff;--Background-Heatmap-Blue-L1:#f5f9ff;--Background-Heatmap-Purple-L10:#9471ff;--Background-Heatmap-Purple-L9:#9e81ff;--Background-Heatmap-Purple-L8:#a78fff;--Background-Heatmap-Purple-L7:#b19eff;--Background-Heatmap-Purple-L6:#bcacff;--Background-Heatmap-Purple-L5:#c6baff;--Background-Heatmap-Purple-L4:#d1c8ff;--Background-Heatmap-Purple-L3:#ddd5ff;--Background-Heatmap-Purple-L2:#e8e3ff;--Background-Heatmap-Purple-L1:#f4f0ff;--Icon-Primary:#1a1a1a;--Icon-Secondary:#404040;--Icon-Tertiary:#666666;--Icon-Subtle:#808080;--Icon-Inverse:#e5e5e5;--Icon-Selected:#1b3b62;--Icon-Disabled:#666666;--Icon-Link:#3355ff;--Icon-Link-Hover:#2945ce;--Icon-Link-Pressed:#1f349d;--Icon-Brand:#2f5c96;--Icon-Brand-2:#1b3b62;--Icon-Neutral:#1a1a1a;--Icon-Neutral-Secondary:#333333;--Icon-Neutral-Tertiary:#4c4c4c;--Icon-Info:#3355ff;--Icon-Warning:#954e08;--Icon-Attention:#daa20b;--Icon-Negative:#ba1515;--Icon-Positive:#007c29;--Icon-Primary-Static:#1a1a1a;--Icon-Inverse-Static:#e5e5e5;--Border-Primary:#b3b3b3;--Icon-Rating:#2f5c96;--Icon-VL-Brand:#2b5926;--Icon-PB-Brand:#0a1c33;--Border-Subtle:#dbdbdb;--Border-Very-Subtle:#e5e5e5;--Border-Subtlest:#f0f0f0;--Border-Focus:#3355ff;--Border-Inverse:#ffffff;--Border-Selected:#3355ff;--Border-Disabled:#cccccc;--Border-Brand:#2f5c96;--Border-Info:#3355ff;--Border-Attention:#bd8e0f;--Border-Warning:#954e08;--Border-Negative:#e61a1a;--Border-Positive:#009933;--Border-Project-Intake:#c4670b;--Border-Project-Initial-Sourcing:#c4670b;--Border-Project-Solicitation:#1b3b62;--Border-Project-Tendering:#1b3b62;--Border-Project-Evaluation:#1b3b62;--Border-Project-Contracting:#14632e;--Border-Project-Fulfillment:#14632e;--Border-Project-Payments:#14632e;--Surface-L0:#ebebeb;--Surface-L1:#f0f0f0;--Surface-L2:#f5f5f5;--Surface-L3:#fafafa;--Surface-L4:#fafafa;--Surface-L5:#fafafa;--Surface-L6:#fafafa;--Surface-Edit-Mode:#d0d6e3;--Overlay-30:#ffffff4d;--Border-Mono:#1a1a1a;--Overlay-30-Static:#ffffff4d;--Overlay-30-Inverse:#0000004d;--Overlay-30-Inverse-Static:#0000004d;--Overlay-70:#ffffffb3;--Overlay-70-Static:#ffffffb3;--Overlay-70-Inverse:#000000b3;--Overlay-70-Inverse-Static:#000000b3;--Border-Comment-Important:#f07272;--Border-Comment:#f7b06a;--Brand-PB-Primary-Navy:#0a1c33;--Brand-PB-Primary-Blue:#0066ff;--Brand-PB-Primary-Light:#d6e0e5;--Brand-PB-Logo-Planet-Text:#ffffff;--Brand-PB-Logo-Planet-Background:#0a1c33;--Brand-PB-Logo-Bids-Background:#0066ff;--Brand-PB-Logo-Bids-Text:#ffffff;--Brand-VL-Primary-Navy:#141e2f;--Brand-VL-Primary-Blue:#5bb9eb;--Brand-VL-Primary-Green:#73c82c;--Brand-VL-Primary-Light:#797a7b;--Brand-VL-Logo-Text-Primary:#141e2f;--Brand-VL-Logo-Text-Secondary:#797a7b;--Brand-VL-Accessible-Background:#2b5926;--Brand-VL-Accessible-Text:#377b00;--Neutral-0:#ffffff;--Neutral-10:#fafafa;--Neutral-20:#f5f5f5;--Neutral-30:#f0f0f0;--Neutral-40:#ebebeb;--Neutral-50:#e5e5e5;--Neutral-75:#e0e0e0;--Neutral-100:#dbdbdb;--Neutral-125:#d6d6d6;--Neutral-150:#d1d1d1;--Neutral-200:#cccccc;--Neutral-250:#bfbfbf;--Neutral-300:#b3b3b3;--Neutral-350:#a6a6a6;--Neutral-400:#999999;--Neutral-450:#8c8c8c;--Neutral-500:#808080;--Neutral-550:#737373;--Neutral-600:#666666;--Neutral-650:#595959;--Neutral-700:#4c4c4c;--Neutral-750:#404040;--Neutral-800:#333333;--Neutral-850:#262626;--Neutral-900:#1a1a1a;--Neutral-950:#0d0d0d;--Neutral-975:#050505;--Neutral-1000:#000000;--Neutral-0--30:#ffffff4d;--Neutral-0--70:#ffffffb3;--Neutral-1000--30:#0000004d;--Neutral-1000--70:#000000b3;--Brand-50:#f3f7ff;--Brand-100:#ecf1fc;--Brand-150:#d9e4fc;--Brand-200:#b9d0ff;--Brand-250:#76a0f5;--Brand-300:#78a5ed;--Brand-400:#4380cd;--Brand-500:#2f5c96;--Brand-600:#1b3b62;--Brand-700:#153254;--Brand-800:#112945;--Brand-PB-Secondary-Yellow-25:#fffbf2;--Brand-850:#0e233c;--Brand-PB-Secondary-Blue-50:#ecf8fe;--Brand-900:#0b1a2b;--Brand-PB-Secondary-Yellow-50:#fef8e6;--Brand-950:#091523;--Brand-975:#050d16;--Brand-1000:#02080f;--Brand-PB-Secondary-Yellow-100:#fef2d0;--Brand-PB-Secondary-Blue-100:#d9f1fc;--Brand-PB-Secondary-Green-50:#f1faef;--Brand-Gravity-Black:#1c1c1c;--Brand-Gravity-Gray:#7d7d7d;--Brand-PB-Secondary-Green-100:#ddf3d9;--Brand-PB-Secondary-Green-200:#bbe7b4;--Brand-PB-Secondary-Green-300:#9adb8e;--Brand-PB-Secondary-Green-400:#7ad06a;--Brand-PB-Secondary-Green-500:#4ac43d;--Brand-PB-Secondary-Green-600:#3e9735;--Brand-PB-Secondary-Green-700:#398131;--Brand-PB-Secondary-Green-750:#377b00;--Brand-PB-Secondary-Green-800:#2b5926;--Brand-PB-Secondary-Green-850:#23471f;--Brand-PB-Secondary-Green-900:#152b12;--Brand-PB-Secondary-Green-950:#0e1d0c;--Brand-PB-Secondary-Green-1000:#070e06;--Brand-PB-Secondary-Yellow-200:#fde5a1;--Brand-PB-Secondary-Yellow-300:#fcd774;--Brand-PB-Secondary-Yellow-400:#fbca4b;--Brand-PB-Secondary-Yellow-500:#ffbd0a;--Brand-PB-Secondary-Yellow-600:#daa20b;--Brand-PB-Secondary-Yellow-650:#bd8e0f;--Brand-PB-Secondary-Yellow-700:#a17a12;--Brand-PB-Secondary-Yellow-750:#866713;--Brand-PB-Secondary-Yellow-800:#6b520f;--Brand-PB-Secondary-Yellow-850:#503e0b;--Brand-PB-Secondary-Yellow-900:#362908;--Brand-PB-Secondary-Yellow-950:#241b05;--Brand-PB-Secondary-Yellow-1000:#120e03;--Brand-PB-Secondary-Blue-200:#b3e3f9;--Brand-PB-Secondary-Blue-300:#8dd5f6;--Brand-PB-Secondary-Blue-400:#6ac8f3;--Brand-PB-Secondary-Blue-500:#33baf2;--Brand-PB-Secondary-Blue-600:#20a7df;--Brand-PB-Secondary-Blue-700:#1986b2;--Brand-PB-Secondary-Blue-750:#16759c;--Brand-PB-Secondary-Blue-800:#0f668a;--Brand-PB-Secondary-Blue-850:#0d5573;--Brand-PB-Secondary-Blue-900:#063447;--Brand-PB-Secondary-Blue-950:#05222e;--Brand-PB-Secondary-Blue-1000:#041016;--Brand-PB-Accessible-Background:#0a1c33;--Purple-100:#dcd0ff;--Purple-200:#bea9ff;--Purple-300:#a181ff;--Purple-400:#835aff;--Purple-500:#6633ff;--Purple-600:#5229ce;--Purple-700:#3f1f9d;--Purple-800:#2b166c;--Purple-900:#180c3b;--Blue-25:#eef1ff;--Blue-50:#e2e7ff;--Blue-100:#d0d8ff;--Blue-200:#a9b7ff;--Blue-300:#8196ff;--Blue-400:#5a76ff;--Blue-500:#3355ff;--Blue-600:#2945ce;--Blue-700:#1f349d;--Blue-800:#16246c;--Green-25:#f4f9f6;--Blue-900:#0c133b;--Green-50:#e0f1e6;--Green-100:#c4e7d0;--Green-150:#a7dcb9;--Green-200:#8ad1a2;--Green-250:#70c98e;--Green-300:#62c081;--Green-400:#31ad5a;--Green-500:#009933;--Green-600:#007c29;--Green-700:#14632e;--Green-800:#10361d;--Green-900:#091b0f;--Orange-25:#fff8f2;--Green-1000:#0a140d;--Orange-50:#fff4e9;--Orange-100:#fce1c7;--Orange-200:#f9c998;--Orange-300:#f7b06a;--Orange-400:#f4983b;--Orange-500:#f27f0d;--Orange-600:#c4670b;--Orange-700:#954e08;--Orange-800:#673606;--Red-25:#fdfafa;--Orange-900:#381d03;--Red-50:#fbeaea;--Red-100:#f9caca;--Red-200:#f49e9e;--Red-300:#f07272;--Red-400:#fb4949;--Red-500:#e61a1a;--Red-600:#ba1515;--Red-700:#7a1f1f;--Red-800:#491717;--Red-900:#290d0d;--Red-1000:#1d0f0f;--Orange-950:#211101;--Effects-Focus:#3355ff;--Effects-Shadow:#0909091a;--Border-Width-None:0px;--Border-Width-XS:0.5px;--Border-Width-S:1px;--Border-Width-M:1.5px;--Desktop-1920px:1920px;--Desktop-1440px:1440px;--Tablet-1024px:1024px;--Tablet-768px:768px;--Mobile-393px:393px;--Size-XS:10px;--Size-S:12px;--Size-M:14px;--Size-L:16px;--Size-XL:18px;--Size-2XL:20px;--Size-3XL:24px;--Size-4XL:28px;--Size-5XL:32px;--Size-6XL:40px;--Size-7XL:48px;--Size-8XL:56px;--Size-9XL:64px;--Size-10XL:72px;--Heading-5XL-Regular-Size:72px;--Heading-5XL-Light-Size:72px;--Heading-5XL-Semi-Bold-Size:72px;--Heading-3XL-Light-Size:56px;--Heading-3XL-Regular-Size:56px;--Heading-3XL-Semi-Bold-Size:56px;--Heading-4XL-Light-Size:64px;--Heading-4XL-Regular-Size:64px;--Heading-4XL-Semi-Bold-Size:64px;--Heading-2XL-Light-Size:48px;--Heading-2XL-Regular-Size:48px;--Heading-2XL-Semi-Bold-Size:48px;--Heading-XL-Light-Size:40px;--Heading-XL-Regular-Size:40px;--Heading-XL-Semi-Bold-Size:40px;--Heading-S-Light-Size:20px;--Heading-S-Regular-Size:20px;--Heading-S-Semi-Bold-Size:20px;--Heading-M-Light-Size:24px;--Heading-M-Regular-Size:24px;--Heading-M-Semi-Bold-Size:24px;--Heading-L-Regular-Size:32px;--Heading-L-Light-Size:32px;--Heading-L-Semi-Bold-Size:32px;--Heading-XS-Light-Size:16px;--Heading-XS-Regular-Size:16px;--Heading-XS-Semi-Bold-Size:16px;--Link-M-Semi-Bold-Size:14px;--Link-L-Semi-Bold-Size:16px;--Link-S-Semi-Bold-Size:12px;--Label-M-Semi-Bold-Size:14px;--Label-L-Semi-Bold-Size:16px;--Label-S-Semi-Bold-Size:12px;--Heading-2XS-Light-Size:14px;--Heading-2XS-Semi-Bold-Size:14px;--Heading-2XS-Regular-Size:14px;--Space-None:0px;--Border-Radius-None:0px;--Border-Radius-XS:4px;--Border-Radius-S:8px;--Border-Radius-M:12px;--Border-Radius-L:16px;--Border-Radius-XL:24px;--Border-Radius-2XL:32px;--Border-Radius-3XL:40px;--Border-Radius-4XL:48px;--Border-Radius-5XL:56px;--Border-Radius-6XL:64px;--Border-Radius-Pill:999px;--Border-Width-L:2px;--Border-Width-XL:4px;--Border-Width-2XL:8px;--Breakpoint-Width:1440px;--Family-Main:Ubuntu;--Family-Secondary:Noto Sans Mono;--Weight-Light:300;--Weight-Regular:400;--Weight-Semi-Bold:500;--Weight-Bold:700;--Heading-5XL-Light-Weight:300;--Heading-5XL-Regular-Weight:400;--Heading-5XL-Semi-Bold-Weight:500;--Heading-4XL-Light-Weight:300;--Heading-3XL-Light-Weight:300;--Heading-3XL-Regular-Weight:400;--Heading-3XL-Semi-Bold-Weight:500;--Heading-4XL-Regular-Weight:400;--Heading-4XL-Semi-Bold-Weight:500;--Heading-2XL-Light-Weight:300;--Heading-2XL-Regular-Weight:400;--Heading-2XL-Semi-Bold-Weight:500;--Heading-XL-Light-Weight:300;--Heading-XL-Regular-Weight:400;--Heading-XL-Semi-Bold-Weight:500;--Heading-L-Light-Weight:300;--Heading-M-Light-Weight:300;--Heading-S-Light-Weight:300;--Heading-S-Regular-Weight:400;--Heading-S-Semi-Bold-Weight:500;--Heading-M-Regular-Weight:400;--Heading-M-Semi-Bold-Weight:500;--Heading-L-Regular-Weight:400;--Heading-L-Semi-Bold-Weight:500;--Heading-XS-Light-Weight:300;--Heading-XS-Regular-Weight:400;--Heading-XS-Semi-Bold-Weight:500;--Text-2XL-Regular-Weight:400;--Text-XL-Regular-Weight:400;--Text-L-Regular-Weight:400;--Text-M-Regular-Weight:400;--Text-S-Regular-Weight:400;--Text-2XL-Semi-Bold-Weight:500;--Text-XL-Semi-Bold-Weight:500;--Text-L-Semi-Bold-Weight:500;--Text-M-Semi-Bold-Weight:500;--Text-S-Semi-Bold-Weight:500;--Link-L-Semi-Bold-Weight:500;--Link-M-Semi-Bold-Weight:500;--Link-S-Semi-Bold-Weight:500;--Label-L-Semi-Bold-Weight:500;--Label-M-Semi-Bold-Weight:500;--Label-S-Semi-Bold-Weight:500;--Heading-2XS-Light-Weight:300;--Heading-2XS-Regular-Weight:400;--Heading-2XS-Semi-Bold-Weight:500;--Text-XS-Regular-Weight:400;--Text-XS-Semi-Bold-Weight:500;--Line-Height-XS:12px;--Line-Height-S:16px;--Line-Height-M:20px;--Line-Height-L:24px;--Line-Height-XL:26px;--Line-Height-2XL:28px;--Line-Height-3XL:32px;--Line-Height-4XL:36px;--Line-Height-5XL:40px;--Line-Height-6XL:48px;--Line-Height-7XL:56px;--Line-Height-8XL:64px;--Line-Height-9XL:72px;--Line-Height-10XL:80px;--Heading-5XL-Regular-Line-Height:80px;--Heading-5XL-Light-Line-Height:80px;--Heading-5XL-Semi-Bold-Line-Height:80px;--Heading-3XL-Light-Line-Height:64px;--Heading-3XL-Regular-Line-Height:64px;--Heading-3XL-Semi-Bold-Line-Height:64px;--Heading-4XL-Light-Line-Height:72px;--Heading-4XL-Regular-Line-Height:72px;--Heading-4XL-Semi-Bold-Line-Height:72px;--Heading-2XL-Light-Line-Height:56px;--Heading-2XL-Regular-Line-Height:56px;--Heading-2XL-Semi-Bold-Line-Height:56px;--Heading-XL-Light-Line-Height:48px;--Heading-XL-Regular-Line-Height:48px;--Heading-XL-Semi-Bold-Line-Height:48px;--Heading-S-Light-Line-Height:28px;--Heading-S-Regular-Line-Height:28px;--Heading-S-Semi-Bold-Line-Height:28px;--Heading-M-Light-Line-Height:32px;--Heading-M-Regular-Line-Height:32px;--Heading-M-Semi-Bold-Line-Height:32px;--Heading-L-Regular-Line-Height:40px;--Heading-L-Light-Line-Height:40px;--Heading-L-Semi-Bold-Line-Height:40px;--Heading-XS-Light-Line-Height:24px;--Heading-XS-Regular-Line-Height:24px;--Heading-XS-Semi-Bold-Line-Height:24px;--Text-2XL-Regular-Line-Height:32px;--Text-XL-Regular-Line-Height:28px;--Text-L-Regular-Line-Height:24px;--Text-M-Regular-Line-Height:20px;--Text-S-Regular-Line-Height:16px;--Text-2XL-Semi-Bold-Line-Height:32px;--Text-XL-Semi-Bold-Line-Height:28px;--Text-L-Semi-Bold-Line-Height:24px;--Text-M-Semi-Bold-Line-Height:20px;--Text-S-Semi-Bold-Line-Height:16px;--Link-M-Semi-Bold-Line-Height:20px;--Link-L-Semi-Bold-Line-Height:24px;--Link-S-Semi-Bold-Line-Height:16px;--Label-M-Semi-Bold-Line-Height:20px;--Label-L-Semi-Bold-Line-Height:24px;--Label-S-Semi-Bold-Line-Height:16px;--Heading-2XS-Light-Line-Height:20px;--Heading-2XS-Semi-Bold-Line-Height:20px;--Heading-2XS-Regular-Line-Height:20px;--Letter-Spacing-XS:-1px;--Letter-Spacing-S:-0.5px;--Letter-Spacing-None:0px;--Heading-5XL-Regular-Letter-Spacing:-1px;--Heading-5XL-Light-Letter-Spacing:-1px;--Heading-5XL-Semi-Bold-Letter-Spacing:-1px;--Heading-3XL-Light-Letter-Spacing:-1px;--Heading-3XL-Regular-Letter-Spacing:-1px;--Heading-3XL-Semi-Bold-Letter-Spacing:-1px;--Heading-4XL-Light-Letter-Spacing:-1px;--Heading-4XL-Regular-Letter-Spacing:-1px;--Heading-4XL-Semi-Bold-Letter-Spacing:-1px;--Heading-2XL-Light-Letter-Spacing:-1px;--Heading-2XL-Regular-Letter-Spacing:-1px;--Heading-2XL-Semi-Bold-Letter-Spacing:-1px;--Heading-XL-Light-Letter-Spacing:-1px;--Heading-XL-Regular-Letter-Spacing:-1px;--Heading-XL-Semi-Bold-Letter-Spacing:-1px;--Heading-S-Light-Letter-Spacing:-0.5px;--Heading-S-Regular-Letter-Spacing:-0.5px;--Heading-S-Semi-Bold-Letter-Spacing:-0.5px;--Heading-M-Light-Letter-Spacing:-0.5px;--Heading-M-Regular-Letter-Spacing:-0.5px;--Heading-M-Semi-Bold-Letter-Spacing:-0.5px;--Heading-L-Regular-Letter-Spacing:-1px;--Heading-L-Light-Letter-Spacing:-1px;--Heading-L-Semi-Bold-Letter-Spacing:-1px;--Heading-XS-Light-Letter-Spacing:-0.5px;--Heading-XS-Regular-Letter-Spacing:-0.5px;--Heading-XS-Semi-Bold-Letter-Spacing:-0.5px;--Text-2XL-Regular-Letter-Spacing:0px;--Text-XL-Regular-Letter-Spacing:0px;--Text-L-Regular-Letter-Spacing:0px;--Text-M-Regular-Letter-Spacing:0px;--Text-S-Regular-Letter-Spacing:0px;--Text-2XL-Semi-Bold-Letter-Spacing:0px;--Text-XL-Semi-Bold-Letter-Spacing:0px;--Text-L-Semi-Bold-Letter-Spacing:0px;--Text-M-Semi-Bold-Letter-Spacing:0px;--Text-S-Semi-Bold-Letter-Spacing:0px;--Link-M-Semi-Bold-Letter-Spacing:0px;--Link-L-Semi-Bold-Letter-Spacing:0px;--Link-S-Semi-Bold-Letter-Spacing:0px;--Label-M-Semi-Bold-Letter-Spacing:0px;--Label-L-Semi-Bold-Letter-Spacing:0px;--Label-S-Semi-Bold-Letter-Spacing:0px;--Heading-2XS-Light-Letter-Spacing:0px;--Heading-2XS-Semi-Bold-Letter-Spacing:0px;--Heading-2XS-Regular-Letter-Spacing:0px;--Text-XS-Regular-Letter-Spacing:0px;--Text-XS-Semi-Bold-Letter-Spacing:-0.5px;--Text-2XL-Regular-Size:24px;--Text-XL-Regular-Size:20px;--Text-L-Regular-Size:16px;--Text-M-Regular-Size:14px;--Text-S-Regular-Size:12px;--Text-2XL-Semi-Bold-Size:24px;--Text-XL-Semi-Bold-Size:20px;--Text-L-Semi-Bold-Size:16px;--Text-M-Semi-Bold-Size:14px;--Text-S-Semi-Bold-Size:12px;--Text-XS-Regular-Size:10px;--Text-XS-Semi-Bold-Size:10px;--font-ubuntu:Ubuntu;--font-messina:Noto Sans Mono;--font-source-code-pro:Source Code Pro;--font-roboto:Roboto;}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Header</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/planetbidsgravity/tokens.css">
+<link rel="stylesheet" href="ds/planetbidsgravity/components/bundle.css">
+<script src="ds/planetbidsgravity/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+.hdr-navbtn{display:inline-flex;align-items:center;gap:var(--Space-XS);padding:var(--Space-S) var(--Space-M);border:0;border-radius:var(--Border-Radius-XS);background:transparent;font-family:Ubuntu,sans-serif;font-size:var(--Link-L-Semi-Bold-Size);line-height:var(--Link-L-Semi-Bold-Line-Height);font-weight:500;color:var(--Text-Secondary);text-decoration:none;cursor:pointer;white-space:nowrap}
+.hdr-navbtn[aria-current="page"],.hdr-navbtn[data-current="true"]{background:var(--Background-Selected);color:var(--Text-Selected)}
+.hdr-menu{position:absolute;top:calc(100% + var(--Space-XS));right:0;min-width:200px;margin:0;padding:var(--Space-S) 0;list-style:none;background:var(--Surface-L3);border:1px solid var(--Border-Subtle);border-radius:var(--Border-Radius-M);box-shadow:0 0 6px 0 var(--Effects-Shadow),0 10px 16px 0 var(--Effects-Shadow);z-index:30}
+.hdr-menu a{display:flex;align-items:center;min-height:40px;box-sizing:border-box;padding:var(--Space-S) var(--Space-L);font-size:var(--Text-L-Regular-Size);line-height:var(--Text-L-Regular-Line-Height);color:var(--Text-Primary);text-decoration:none}
+.hdr-menu a:hover,.hdr-menu a:focus-visible{background:var(--Background-Hover)}
+.hdr-panel{position:absolute;top:65px;left:0;right:0;max-height:calc(100vh - 65px);overflow-y:auto;box-sizing:border-box;background:var(--Surface-L3);border-bottom:1px solid var(--Border-Subtle);box-shadow:0 10px 16px 0 var(--Effects-Shadow);z-index:30;font-family:Ubuntu,sans-serif;color:var(--Text-Primary)}
+.hdr-row{display:flex;align-items:center;gap:var(--Space-S);width:100%;min-height:48px;box-sizing:border-box;padding:var(--Space-M) var(--Space-L);border:0;background:transparent;font-family:Ubuntu,sans-serif;font-size:var(--Text-L-Regular-Size);line-height:var(--Text-L-Regular-Line-Height);color:var(--Text-Primary);text-align:left;text-decoration:none;cursor:pointer}
+.hdr-row:hover,.hdr-row:focus-visible{background:var(--Background-Hover)}
+.hdr-row[aria-current="page"]{background:var(--Background-Selected);color:var(--Text-Selected);font-weight:500}
+.hdr-divider{height:1px;margin:var(--Space-S) 0;background:var(--Border-Subtle)}
+</style>
+</helmet>
+<header ref="{{rootRef}}" onKeyDown="{{onKey}}" style="height: 65px; box-sizing: border-box; display: flex; align-items: center; gap: var(--Space-XL); padding: {{pad}}; background: var(--Background-Brand-Subtle); box-shadow: 0 0 2px var(--Effects-Shadow), 0 2px 3.1px var(--Effects-Shadow); position: relative; z-index: 3; font-family: Ubuntu, sans-serif; color: var(--Text-Primary)">
+
+<!-- Header/Desktop (Widescreen + Desktop). Main navigation centered; items overflow into "More ▾" from the item closest to it. -->
+<sc-if value="{{isDesk}}" hint-placeholder-val="{{true}}">
+<div style="flex: 1 1 0; min-width: 117px; display: flex; align-items: center; gap: var(--Space-S); overflow: hidden">
+<img src="./assets/394fcdc58a6256598ce7e38873f8fca0.svg" alt="PlanetBids" style="height: 24px; width: auto; flex-shrink: 0">
+<span style="min-width: 0; font-size: var(--Text-L-Semi-Bold-Size); line-height: var(--Text-L-Semi-Bold-Line-Height); font-weight: 500; color: var(--Text-Tertiary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis">[Agency Name]</span>
+</div>
+<nav aria-label="Main" style="flex: 0 0 auto; display: flex; align-items: center; gap: var(--Space-XL)">
+<sc-for list="{{visibleNav}}" as="item" hint-placeholder-count="3">
+<sc-if value="{{item.isLink}}" hint-placeholder-val="{{false}}">
+<a class="hdr-navbtn" href="#" aria-current="{{item.current}}">{{item.label}}</a>
+</sc-if>
+<sc-if value="{{item.isMenu}}" hint-placeholder-val="{{true}}">
+<button type="button" class="hdr-navbtn" data-current="{{item.currentFlag}}" aria-current="{{item.current}}" aria-haspopup="menu" aria-expanded="false" aria-label="{{item.aria}}">{{item.label}} <x-import component-from-global-scope="PlanetbidsGravity.Icon" name="chevron-down" size="md" aria-hidden="true"></x-import></button>
+</sc-if>
+</sc-for>
+<!-- "More ▾" (Kenyon 11/19/2026): Gravity Dropdown with Gravity menu items (Dropdown.Item, role menuitem); Radix handles focus, arrows, Esc and outside click. -->
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown" dc-props="{{moreMenuProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Trigger" dc-props="{{moreTriggerProps}}">More <x-import component-from-global-scope="PlanetbidsGravity.Icon" name="chevron-down" size="md" aria-hidden="true"></x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Content" dc-props="{{moreContentProps}}">
+<sc-for list="{{overflowNav}}" as="item" hint-placeholder-count="0">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Item" dc-props="{{item.menuProps}}"><span>{{item.label}}</span></x-import>
+</sc-for>
+<sc-if value="{{hasOverflow}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Separator"></x-import></sc-if>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Item" dc-props="{{plainItem}}"><span>Vendor Portal</span></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Item" dc-props="{{plainItem}}"><span>Reports</span></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Item" dc-props="{{plainItem}}"><span>Admin</span></x-import>
+</x-import>
+</x-import>
+</nav>
+<div style="flex: 1 1 0; display: flex; align-items: center; justify-content: flex-end; gap: var(--Space-XL)">
+<x-import component-from-global-scope="PlanetbidsGravity.ButtonIcon" icon="bell" variant="tertiary" size="lg" aria-label="Notifications, 3 unread" title="Notifications" aria-haspopup="dialog" notification-count="{{unread}}"></x-import>
+<nav aria-label="Profile Menu" style="display: flex">
+<button type="button" aria-label="Profile menu for [Full Name]" title="Profile Menu - [Full Name]" aria-haspopup="menu" aria-expanded="false" style="box-sizing: border-box; width: 32px; height: 32px; padding: 0; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--Border-Brand); border-radius: var(--Border-Radius-L); background: var(--Background-Brand-Subtlest); box-shadow: 0 0 2px var(--Effects-Shadow), 0 2px 3.1px var(--Effects-Shadow); font-family: Ubuntu, sans-serif; font-size: var(--Text-M-Regular-Size); line-height: 1; text-transform: uppercase; color: var(--Text-Primary); cursor: pointer">JD</button>
+</nav>
+</div>
+</sc-if>
+
+<!-- Header/Mobile (Tablet + Phone). No "More ▾" overflow: brand mark · current screen name · hamburger panel holding everything else. -->
+<sc-if value="{{isMobile}}" hint-placeholder-val="{{false}}">
+<div style="flex: 0 0 auto; width: 28px; height: 28px; overflow: hidden; display: flex; align-items: center">
+<img src="./assets/394fcdc58a6256598ce7e38873f8fca0.svg" alt="PlanetBids" style="height: 24px; width: auto; max-width: none; flex-shrink: 0">
+</div>
+<span aria-current="page" style="flex: 1 1 auto; min-width: 0; font-size: var(--Text-L-Semi-Bold-Size); line-height: var(--Text-L-Semi-Bold-Line-Height); font-weight: 500; color: var(--Text-Primary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis" title="{{screenName}}">{{screenName}}</span>
+<x-import component-from-global-scope="PlanetbidsGravity.ButtonIcon" id="hdr-hamburger" icon="{{menuIcon}}" variant="tertiary" size="lg" aria-label="{{menuLabel}}" title="{{menuLabel}}" aria-expanded="{{menuAttr}}" aria-controls="hdr-mobile-panel" on-click="{{toggleMenu}}"></x-import>
+
+<sc-if value="{{menuOpen}}" hint-placeholder-val="{{false}}">
+<div id="hdr-mobile-panel" class="hdr-panel" role="dialog" aria-label="Menu">
+
+<sc-if value="{{panelMain}}" hint-placeholder-val="{{true}}">
+<div style="padding: var(--Space-M) var(--Space-L) var(--Space-S); font-size: var(--Text-L-Semi-Bold-Size); line-height: var(--Text-L-Semi-Bold-Line-Height); font-weight: 500; color: var(--Text-Tertiary)">[Agency Name]</div>
+<button type="button" class="hdr-row" data-panel-first="true" onClick="{{openProfile}}">
+<span aria-hidden="true" style="box-sizing: border-box; width: 32px; height: 32px; flex: 0 0 32px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--Border-Brand); border-radius: var(--Border-Radius-L); background: var(--Background-Brand-Subtlest); font-size: var(--Text-M-Regular-Size)">JD</span>
+<span style="flex: 1 1 auto; min-width: 0">[Full Name]</span>
+<x-import component-from-global-scope="PlanetbidsGravity.Icon" name="chevron-right" size="md" aria-hidden="true"></x-import>
+</button>
+<!-- Notifications drill-in is not designed in Figma yet (GAP); row shows the unread count only. -->
+<a class="hdr-row" href="#">
+<x-import component-from-global-scope="PlanetbidsGravity.Icon" name="bell" size="md" aria-hidden="true"></x-import>
+<span style="flex: 1 1 auto">Notifications, 3 unread</span>
+</a>
+<div class="hdr-divider" role="presentation"></div>
+<nav aria-label="Main">
+<sc-for list="{{allNav}}" as="item" hint-placeholder-count="3">
+<a class="hdr-row" href="#" aria-current="{{item.current}}">{{item.label}}</a>
+</sc-for>
+</nav>
+<div class="hdr-divider" role="presentation"></div>
+<div style="display: flex; flex-wrap: wrap; gap: var(--Space-S); padding: var(--Space-S) var(--Space-L) var(--Space-L)">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="outline" size="md">Vendor Portal</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="outline" size="md">Reports</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="outline" size="md">Admin</x-import>
+</div>
+</sc-if>
+
+<sc-if value="{{panelProfile}}" hint-placeholder-val="{{false}}">
+<button type="button" class="hdr-row" onClick="{{closeProfile}}" aria-label="Back to menu">
+<x-import component-from-global-scope="PlanetbidsGravity.Icon" name="arrow-left" size="md" aria-hidden="true"></x-import>
+<span>Back</span>
+</button>
+<h2 id="hdr-profile-heading" tabindex="-1" style="margin: 0; padding: var(--Space-S) var(--Space-L); font-size: var(--Text-L-Semi-Bold-Size); line-height: var(--Text-L-Semi-Bold-Line-Height); font-weight: 500; color: var(--Text-Primary)">[Full Name]</h2>
+<a class="hdr-row" href="#">[Profile menu item 1]</a>
+<a class="hdr-row" href="#">[Profile menu item 2]</a>
+<a class="hdr-row" href="#">[Profile menu item 3]</a>
+</sc-if>
+
+</div>
+</sc-if>
+</sc-if>
+</header>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"tier":{"editor":"enum","default":"","options":["","widescreen","desktop","tablet","phone"],"section":"Responsive"},"screenName":{"editor":"text","default":"Solicitations"},"$preview":{"width":1440,"height":65}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { w: 1440, moreOpen: false, menuOpen: false, panel: 'main' };
+    this._rootRef = (el) => { this._root = el; };
+  }
+  componentDidMount() {
+    // Standalone artboard: measure our own width. Pages pass `tier` instead.
+    if (this._root && typeof ResizeObserver !== 'undefined') {
+      this._ro = new ResizeObserver((entries) => {
+        const w = Math.round(entries[0].contentRect.width);
+        if (w && w !== this.state.w) this.setState({ w });
+      });
+      this._ro.observe(this._root);
+    }
+  }
+  componentWillUnmount() { if (this._ro) this._ro.disconnect(); }
+  componentDidUpdate(prevProps, prevState) {
+    const root = this._root;
+    if (!root) return;
+    if (this.state.menuOpen && (!prevState.menuOpen || prevState.panel !== this.state.panel)) {
+      const target = this.state.panel === 'profile' ? root.querySelector('#hdr-profile-heading') : root.querySelector('[data-panel-first="true"]');
+      if (target) target.focus();
+    }
+    if (!this.isMobile() && this.state.menuOpen) this.setState({ menuOpen: false, panel: 'main' });
+  }
+  tier() {
+    const t = this.props.tier;
+    if (t) return t;
+    const w = this.state.w;
+    return w >= 1440 ? 'widescreen' : w >= 1024 ? 'desktop' : w >= 768 ? 'tablet' : 'phone';
+  }
+  isMobile() { const t = this.tier(); return t === 'tablet' || t === 'phone'; }
+  focusTrigger(sel) { const el = this._root && this._root.querySelector(sel); if (el) el.focus(); }
+  renderVals() {
+    const mobile = this.isMobile();
+    const w = this.props.width || this.state.w;
+    // Main navigation placeholders. Order is display order; none has priority (Header standard).
+    const nav = [
+      { label: 'Home', isLink: true, isMenu: false, est: 76 },
+      { label: 'Projects', isLink: false, isMenu: true, isCurrent: true, est: 120 },
+      { label: 'Vendors', isLink: false, isMenu: true, est: 116 }
+    ].map((n) => ({ ...n, current: n.isCurrent ? 'page' : undefined, currentFlag: n.isCurrent ? 'true' : 'false', aria: 'Open ' + n.label + ' menu', menuProps: { 'aria-current': n.isCurrent ? 'page' : undefined, onSelect: () => {} } }));
+    // "More ▾" overflow: the item closest to "More" moves first. Budget = width minus brand zone, actions zone and padding.
+    let budget = w - 64 - 300 - 140 - 96 - 48;
+    const visible = [];
+    let used = 0;
+    for (const n of nav) {
+      if (used + n.est + 24 <= budget && visible.length === nav.indexOf(n)) { visible.push(n); used += n.est + 24; }
+    }
+    const overflow = nav.slice(visible.length);
+    const moreHasCurrent = overflow.some((n) => n.isCurrent);
+    const { moreOpen, menuOpen, panel } = this.state;
+    return {
+      rootRef: this._rootRef,
+      isDesk: !mobile, isMobile: mobile,
+      pad: mobile ? 'var(--Space-S) var(--Space-L)' : 'var(--Space-S) var(--Space-2XL)',
+      unread: 3,
+      screenName: this.props.screenName ?? 'Solicitations',
+      visibleNav: visible, overflowNav: overflow, hasOverflow: overflow.length > 0, allNav: nav,
+      moreOpen, moreAttr: moreOpen ? 'true' : 'false', moreHasCurrent: moreHasCurrent ? 'true' : 'false',
+      moreLabel: moreHasCurrent ? 'More, contains current page' : 'More',
+      moreMenuProps: { modal: false },
+      moreTriggerProps: { id: 'hdr-more-btn', 'aria-label': moreHasCurrent ? 'More, contains current page' : 'More', className: 'hdr-navbtn', 'data-current': moreHasCurrent ? 'true' : 'false' },
+      moreContentProps: { align: 'end', sideOffset: 4, collisionPadding: 8, style: { minWidth: '200px', zIndex: 50 } },
+      plainItem: { onSelect: () => {} },
+      toggleMore: () => this.setState({ moreOpen: !this.state.moreOpen }),
+      menuOpen, menuAttr: menuOpen ? 'true' : 'false',
+      menuIcon: menuOpen ? 'x' : 'menu', menuLabel: menuOpen ? 'Close menu' : 'Menu',
+      toggleMenu: () => this.setState({ menuOpen: !this.state.menuOpen, panel: 'main' }),
+      panelMain: panel === 'main', panelProfile: panel === 'profile',
+      openProfile: () => this.setState({ panel: 'profile' }),
+      closeProfile: () => this.setState({ panel: 'main' }),
+      onKey: (e) => {
+        // Menu keyboard: Esc closes and returns focus to the trigger; arrows move within "More ▾"; Tab is trapped in the mobile panel.
+        if (e.key === 'Escape') {
+          if (this.state.moreOpen) { this.setState({ moreOpen: false }); this.focusTrigger('#hdr-more-btn'); }
+          else if (this.state.menuOpen) { this.setState({ menuOpen: false, panel: 'main' }); this.focusTrigger('#hdr-hamburger, [aria-controls="hdr-mobile-panel"]'); }
+          return;
+        }
+        if (this.state.moreOpen && (e.key === 'ArrowDown' || e.key === 'ArrowUp' || e.key === 'Home' || e.key === 'End')) {
+          const items = Array.from(this._root.querySelectorAll('#hdr-more-menu [role="menuitem"]'));
+          if (!items.length) return;
+          e.preventDefault();
+          const i = items.indexOf(document.activeElement);
+          const next = e.key === 'Home' ? 0 : e.key === 'End' ? items.length - 1 : e.key === 'ArrowDown' ? (i + 1) % items.length : (i - 1 + items.length) % items.length;
+          items[next].focus();
+          return;
+        }
+        if (this.state.menuOpen && e.key === 'Tab') {
+          const box = this._root;
+          const f = Array.from(box.querySelectorAll('[aria-controls="hdr-mobile-panel"], #hdr-mobile-panel a[href], #hdr-mobile-panel button'));
+          if (!f.length) return;
+          const first = f[0], last = f[f.length - 1];
+          if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+          else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+        }
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>

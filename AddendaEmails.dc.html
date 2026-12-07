@@ -1,0 +1,901 @@
+<!doctype html>
+<meta charset="utf-8"><style data-dc-design-system-vars>@layer{:root{--Text-Primary:#1a1a1a;--Text-Secondary:#404040;--Text-Tertiary:#666666;--Text-Subtle:#808080;--Text-Primary-Inverse:#e5e5e5;--Text-Secondary-Inverse:#d1d1d1;--Text-Tertiary-Inverse:#bfbfbf;--Text-Selected:#1b3b62;--Text-Disabled:#595959;--Text-Disabled-Read-Only:#404040;--Text-Brand:#2f5c96;--Text-Brand-Subtle:#1b3b62;--Text-Link:#3355ff;--Text-Link-Hover:#2945ce;--Text-Link-Pressed:#1f349d;--Text-Required:#ba1515;--Text-Attention:#daa20b;--Text-Warning:#954e08;--Text-Negative:#ba1515;--Text-Negative-Hover:#7a1f1f;--Text-Negative-Pressed:#491717;--Text-Positive:#007c29;--Text-Primary-Static:#1a1a1a;--Text-Secondary-Static:#333333;--Text-Tertiary-Static:#666666;--Text-Primary-Inverse-Static:#e5e5e5;--Text-Secondary-Inverse-Static:#dbdbdb;--Text-Tertiary-Inverse-Static:#cccccc;--Text-Canvas-Palette-Neutral-1:#757575;--Text-Canvas-Palette-Neutral-2:#4d4d4d;--Text-Canvas-Palette-Neutral-3:#333333;--Text-Canvas-Palette-Neutral-4:#191919;--Text-Canvas-Palette-Red-1:#ee0000;--Text-Canvas-Palette-Red-2:#b50505;--Text-Canvas-Palette-Red-3:#670505;--Text-Canvas-Palette-Red-4:#2c0808;--Text-Canvas-Palette-Orange-1:#b26000;--Text-Canvas-Palette-Orange-2:#763f00;--Text-Canvas-Palette-Orange-3:#4d2900;--Text-Canvas-Palette-Orange-4:#1a0e00;--Text-Canvas-Palette-Yellow-1:#767a00;--Text-Canvas-Palette-Yellow-2:#595c00;--Text-Canvas-Palette-Yellow-3:#3b3d00;--Text-Canvas-Palette-Yellow-4:#191a00;--Text-Canvas-Palette-Green-1:#258733;--Text-Canvas-Palette-Green-2:#1f702a;--Text-Canvas-Palette-Green-3:#14481b;--Text-Canvas-Palette-Green-4:#0b280f;--Text-Canvas-Palette-Blue-1:#1f44ff;--Text-Canvas-Palette-Blue-2:#0024d9;--Text-Canvas-Palette-Blue-3:#001892;--Text-Canvas-Palette-Blue-4:#000a3c;--Text-Canvas-Palette-Purple-1:#b028ff;--Text-Canvas-Palette-Purple-2:#8300cf;--Text-Canvas-Palette-Purple-3:#510080;--Text-Canvas-Palette-Purple-4:#1c002c;--Background-Primary:#ffffff;--Background-Hover:#e5e5e5;--Background-Pressed:#dbdbdb;--Background-Neutral:#dbdbdb;--Background-Neutral-Hover:#d1d1d1;--Background-Neutral-Pressed:#b3b3b3;--Background-Selected:#d9e4fc;--Background-Focus:#ecf1fc;--Background-Subtle:#e5e5e5;--Background-Very-Subtle:#f0f0f0;--Background-Subtlest:#fafafa;--Background-Inverse:#1a1a1a;--Background-Disabled:#dbdbdb;--Background-Table-Row:#ffffff;--Background-Table-Row-Alt:#f5f5f5;--Background-Brand:#2f5c96;--Background-Brand-Alt:#445872;--Background-Brand-Hover:#1b3b62;--Background-Brand-Pressed:#153254;--Background-Brand-Subtle:#b9d0ff;--Background-Brand-Subtlest:#ecf1fc;--Background-Brand-Subtle-Hover:#d9e4fc;--Background-Brand-Subtle-Pressed:#b9d0ff;--Background-Brand-Very-Subtle:#d9e4fc;--Background-Info:#5a76ff;--Background-Info-Subtle:#d0d8ff;--Background-Attention:#ffbd0a;--Background-Attention-Hover:#daa20b;--Background-Attention-Pressed:#a17a12;--Background-Attention-Subtle:#fef2d0;--Background-Attention-Very-Subtle:#fef8e6;--Background-Attention-Subtlest:#fffbf2;--Background-Warning:#f27f0d;--Background-Warning-Hover:#c4670b;--Background-Warning-Pressed:#954e08;--Background-Warning-Subtle:#fce1c7;--Background-Warning-Very-Subtle:#fff4e9;--Background-Warning-Subtlest:#fff8f2;--Background-Negative:#ba1515;--Background-Negative-Hover:#7a1f1f;--Background-Negative-Pressed:#491717;--Background-Negative-Subtle:#f9caca;--Background-Negative-Very-Subtle:#fbeaea;--Background-Negative-Subtlest:#fdfafa;--Background-Positive:#009933;--Background-Positive-Subtle:#c4e7d0;--Background-Positive-Very-Subtle:#e0f1e6;--Background-Positive-Subtlest:#f4f9f6;--Background-Positive-Chip:#3cb665;--Background-Mono:#1a1a1a;--Background-Mono-Hover:#333333;--Background-Mono-Pressed:#4c4c4c;--Background-Inverse-Static:#1a1a1a;--Background-System-Static:#000000;--Background-Comment-Important:#f07272;--Background-Comment:#f7b06a;--Background-Project-Intake:#fce1c7;--Background-Project-Initial-Sourcing:#f9c998;--Background-Project-Solicitation:#ecf1fc;--Background-Project-Tendering:#d9e4fc;--Background-Project-Evaluation:#b9d0ff;--Background-Project-Contracting:#e0f1e6;--Background-Project-Fullfillment:#a7dcb9;--Background-Project-Payments:#70c98e;--Background-Heatmap-Red-L10:#ff6161;--Background-Heatmap-Red-L9:#ff7c7c;--Background-Heatmap-Red-L8:#ff9595;--Background-Heatmap-Red-L7:#ffa4a4;--Background-Heatmap-Red-L6:#ffb3b3;--Background-Heatmap-Red-L5:#ffc3c3;--Background-Heatmap-Red-L4:#ffd2d2;--Background-Heatmap-Red-L3:#ffe1e1;--Background-Heatmap-Red-L2:#fff0f0;--Background-Heatmap-Red-L1:#fff5f5;--Background-Heatmap-Orange-L10:#f3811c;--Background-Heatmap-Orange-L9:#f59038;--Background-Heatmap-Orange-L8:#f6a055;--Background-Heatmap-Orange-L7:#f8b071;--Background-Heatmap-Orange-L6:#f9bf8c;--Background-Heatmap-Orange-L5:#facda5;--Background-Heatmap-Orange-L4:#fcdabd;--Background-Heatmap-Orange-L3:#fde6d3;--Background-Heatmap-Orange-L2:#fef0e4;--Background-Heatmap-Orange-L1:#fef7f1;--Background-Heatmap-Yellow-L10:#fdbd00;--Background-Heatmap-Yellow-L9:#fdc41a;--Background-Heatmap-Yellow-L8:#fdca33;--Background-Heatmap-Yellow-L7:#fed14d;--Background-Heatmap-Yellow-L6:#fed766;--Background-Heatmap-Yellow-L5:#fede80;--Background-Heatmap-Yellow-L4:#fee599;--Background-Heatmap-Yellow-L3:#feebb3;--Background-Heatmap-Yellow-L2:#fff2cc;--Background-Heatmap-Yellow-L1:#fff8e6;--Background-Heatmap-Green-L10:#009933;--Background-Heatmap-Green-L9:#18a447;--Background-Heatmap-Green-L8:#30af5a;--Background-Heatmap-Green-L7:#48b96e;--Background-Heatmap-Green-L6:#60c481;--Background-Heatmap-Green-L5:#78cf95;--Background-Heatmap-Green-L4:#90daa8;--Background-Heatmap-Green-L3:#a8e5bc;--Background-Heatmap-Green-L2:#c0f0d0;--Background-Heatmap-Green-L1:#d8fae3;--Background-Heatmap-Blue-L10:#77b2ff;--Background-Heatmap-Blue-L9:#86bbff;--Background-Heatmap-Blue-L8:#95c3ff;--Background-Heatmap-Blue-L7:#a4ccff;--Background-Heatmap-Blue-L6:#b3d4ff;--Background-Heatmap-Blue-L5:#c3ddff;--Background-Heatmap-Blue-L4:#d2e5ff;--Background-Heatmap-Blue-L3:#e1eeff;--Background-Heatmap-Blue-L2:#f0f6ff;--Background-Heatmap-Blue-L1:#f5f9ff;--Background-Heatmap-Purple-L10:#9471ff;--Background-Heatmap-Purple-L9:#9e81ff;--Background-Heatmap-Purple-L8:#a78fff;--Background-Heatmap-Purple-L7:#b19eff;--Background-Heatmap-Purple-L6:#bcacff;--Background-Heatmap-Purple-L5:#c6baff;--Background-Heatmap-Purple-L4:#d1c8ff;--Background-Heatmap-Purple-L3:#ddd5ff;--Background-Heatmap-Purple-L2:#e8e3ff;--Background-Heatmap-Purple-L1:#f4f0ff;--Icon-Primary:#1a1a1a;--Icon-Secondary:#404040;--Icon-Tertiary:#666666;--Icon-Subtle:#808080;--Icon-Inverse:#e5e5e5;--Icon-Selected:#1b3b62;--Icon-Disabled:#666666;--Icon-Link:#3355ff;--Icon-Link-Hover:#2945ce;--Icon-Link-Pressed:#1f349d;--Icon-Brand:#2f5c96;--Icon-Brand-2:#1b3b62;--Icon-Neutral:#1a1a1a;--Icon-Neutral-Secondary:#333333;--Icon-Neutral-Tertiary:#4c4c4c;--Icon-Info:#3355ff;--Icon-Warning:#954e08;--Icon-Attention:#daa20b;--Icon-Negative:#ba1515;--Icon-Positive:#007c29;--Icon-Primary-Static:#1a1a1a;--Icon-Inverse-Static:#e5e5e5;--Border-Primary:#b3b3b3;--Icon-Rating:#2f5c96;--Icon-VL-Brand:#2b5926;--Icon-PB-Brand:#0a1c33;--Border-Subtle:#dbdbdb;--Border-Very-Subtle:#e5e5e5;--Border-Subtlest:#f0f0f0;--Border-Focus:#3355ff;--Border-Inverse:#ffffff;--Border-Selected:#3355ff;--Border-Disabled:#cccccc;--Border-Brand:#2f5c96;--Border-Info:#3355ff;--Border-Attention:#bd8e0f;--Border-Warning:#954e08;--Border-Negative:#e61a1a;--Border-Positive:#009933;--Border-Project-Intake:#c4670b;--Border-Project-Initial-Sourcing:#c4670b;--Border-Project-Solicitation:#1b3b62;--Border-Project-Tendering:#1b3b62;--Border-Project-Evaluation:#1b3b62;--Border-Project-Contracting:#14632e;--Border-Project-Fulfillment:#14632e;--Border-Project-Payments:#14632e;--Surface-L0:#ebebeb;--Surface-L1:#f0f0f0;--Surface-L2:#f5f5f5;--Surface-L3:#fafafa;--Surface-L4:#fafafa;--Surface-L5:#fafafa;--Surface-L6:#fafafa;--Surface-Edit-Mode:#d0d6e3;--Overlay-30:#ffffff4d;--Border-Mono:#1a1a1a;--Overlay-30-Static:#ffffff4d;--Overlay-30-Inverse:#0000004d;--Overlay-30-Inverse-Static:#0000004d;--Overlay-70:#ffffffb3;--Overlay-70-Static:#ffffffb3;--Overlay-70-Inverse:#000000b3;--Overlay-70-Inverse-Static:#000000b3;--Border-Comment-Important:#f07272;--Border-Comment:#f7b06a;--Brand-PB-Primary-Navy:#0a1c33;--Brand-PB-Primary-Blue:#0066ff;--Brand-PB-Primary-Light:#d6e0e5;--Brand-PB-Logo-Planet-Text:#ffffff;--Brand-PB-Logo-Planet-Background:#0a1c33;--Brand-PB-Logo-Bids-Background:#0066ff;--Brand-PB-Logo-Bids-Text:#ffffff;--Brand-VL-Primary-Navy:#141e2f;--Brand-VL-Primary-Blue:#5bb9eb;--Brand-VL-Primary-Green:#73c82c;--Brand-VL-Primary-Light:#797a7b;--Brand-VL-Logo-Text-Primary:#141e2f;--Brand-VL-Logo-Text-Secondary:#797a7b;--Brand-VL-Accessible-Background:#2b5926;--Brand-VL-Accessible-Text:#377b00;--Neutral-0:#ffffff;--Neutral-10:#fafafa;--Neutral-20:#f5f5f5;--Neutral-30:#f0f0f0;--Neutral-40:#ebebeb;--Neutral-50:#e5e5e5;--Neutral-75:#e0e0e0;--Neutral-100:#dbdbdb;--Neutral-125:#d6d6d6;--Neutral-150:#d1d1d1;--Neutral-200:#cccccc;--Neutral-250:#bfbfbf;--Neutral-300:#b3b3b3;--Neutral-350:#a6a6a6;--Neutral-400:#999999;--Neutral-450:#8c8c8c;--Neutral-500:#808080;--Neutral-550:#737373;--Neutral-600:#666666;--Neutral-650:#595959;--Neutral-700:#4c4c4c;--Neutral-750:#404040;--Neutral-800:#333333;--Neutral-850:#262626;--Neutral-900:#1a1a1a;--Neutral-950:#0d0d0d;--Neutral-975:#050505;--Neutral-1000:#000000;--Neutral-0--30:#ffffff4d;--Neutral-0--70:#ffffffb3;--Neutral-1000--30:#0000004d;--Neutral-1000--70:#000000b3;--Brand-50:#f3f7ff;--Brand-100:#ecf1fc;--Brand-150:#d9e4fc;--Brand-200:#b9d0ff;--Brand-250:#76a0f5;--Brand-300:#78a5ed;--Brand-400:#4380cd;--Brand-500:#2f5c96;--Brand-600:#1b3b62;--Brand-700:#153254;--Brand-800:#112945;--Brand-PB-Secondary-Yellow-25:#fffbf2;--Brand-850:#0e233c;--Brand-PB-Secondary-Blue-50:#ecf8fe;--Brand-900:#0b1a2b;--Brand-PB-Secondary-Yellow-50:#fef8e6;--Brand-950:#091523;--Brand-975:#050d16;--Brand-1000:#02080f;--Brand-PB-Secondary-Yellow-100:#fef2d0;--Brand-PB-Secondary-Blue-100:#d9f1fc;--Brand-PB-Secondary-Green-50:#f1faef;--Brand-Gravity-Black:#1c1c1c;--Brand-Gravity-Gray:#7d7d7d;--Brand-PB-Secondary-Green-100:#ddf3d9;--Brand-PB-Secondary-Green-200:#bbe7b4;--Brand-PB-Secondary-Green-300:#9adb8e;--Brand-PB-Secondary-Green-400:#7ad06a;--Brand-PB-Secondary-Green-500:#4ac43d;--Brand-PB-Secondary-Green-600:#3e9735;--Brand-PB-Secondary-Green-700:#398131;--Brand-PB-Secondary-Green-750:#377b00;--Brand-PB-Secondary-Green-800:#2b5926;--Brand-PB-Secondary-Green-850:#23471f;--Brand-PB-Secondary-Green-900:#152b12;--Brand-PB-Secondary-Green-950:#0e1d0c;--Brand-PB-Secondary-Green-1000:#070e06;--Brand-PB-Secondary-Yellow-200:#fde5a1;--Brand-PB-Secondary-Yellow-300:#fcd774;--Brand-PB-Secondary-Yellow-400:#fbca4b;--Brand-PB-Secondary-Yellow-500:#ffbd0a;--Brand-PB-Secondary-Yellow-600:#daa20b;--Brand-PB-Secondary-Yellow-650:#bd8e0f;--Brand-PB-Secondary-Yellow-700:#a17a12;--Brand-PB-Secondary-Yellow-750:#866713;--Brand-PB-Secondary-Yellow-800:#6b520f;--Brand-PB-Secondary-Yellow-850:#503e0b;--Brand-PB-Secondary-Yellow-900:#362908;--Brand-PB-Secondary-Yellow-950:#241b05;--Brand-PB-Secondary-Yellow-1000:#120e03;--Brand-PB-Secondary-Blue-200:#b3e3f9;--Brand-PB-Secondary-Blue-300:#8dd5f6;--Brand-PB-Secondary-Blue-400:#6ac8f3;--Brand-PB-Secondary-Blue-500:#33baf2;--Brand-PB-Secondary-Blue-600:#20a7df;--Brand-PB-Secondary-Blue-700:#1986b2;--Brand-PB-Secondary-Blue-750:#16759c;--Brand-PB-Secondary-Blue-800:#0f668a;--Brand-PB-Secondary-Blue-850:#0d5573;--Brand-PB-Secondary-Blue-900:#063447;--Brand-PB-Secondary-Blue-950:#05222e;--Brand-PB-Secondary-Blue-1000:#041016;--Brand-PB-Accessible-Background:#0a1c33;--Purple-100:#dcd0ff;--Purple-200:#bea9ff;--Purple-300:#a181ff;--Purple-400:#835aff;--Purple-500:#6633ff;--Purple-600:#5229ce;--Purple-700:#3f1f9d;--Purple-800:#2b166c;--Purple-900:#180c3b;--Blue-25:#eef1ff;--Blue-50:#e2e7ff;--Blue-100:#d0d8ff;--Blue-200:#a9b7ff;--Blue-300:#8196ff;--Blue-400:#5a76ff;--Blue-500:#3355ff;--Blue-600:#2945ce;--Blue-700:#1f349d;--Blue-800:#16246c;--Green-25:#f4f9f6;--Blue-900:#0c133b;--Green-50:#e0f1e6;--Green-100:#c4e7d0;--Green-150:#a7dcb9;--Green-200:#8ad1a2;--Green-250:#70c98e;--Green-300:#62c081;--Green-400:#31ad5a;--Green-500:#009933;--Green-600:#007c29;--Green-700:#14632e;--Green-800:#10361d;--Green-900:#091b0f;--Orange-25:#fff8f2;--Green-1000:#0a140d;--Orange-50:#fff4e9;--Orange-100:#fce1c7;--Orange-200:#f9c998;--Orange-300:#f7b06a;--Orange-400:#f4983b;--Orange-500:#f27f0d;--Orange-600:#c4670b;--Orange-700:#954e08;--Orange-800:#673606;--Red-25:#fdfafa;--Orange-900:#381d03;--Red-50:#fbeaea;--Red-100:#f9caca;--Red-200:#f49e9e;--Red-300:#f07272;--Red-400:#fb4949;--Red-500:#e61a1a;--Red-600:#ba1515;--Red-700:#7a1f1f;--Red-800:#491717;--Red-900:#290d0d;--Red-1000:#1d0f0f;--Orange-950:#211101;--Effects-Focus:#3355ff;--Effects-Shadow:#0909091a;--Border-Width-None:0px;--Border-Width-XS:0.5px;--Border-Width-S:1px;--Border-Width-M:1.5px;--Desktop-1920px:1920px;--Desktop-1440px:1440px;--Tablet-1024px:1024px;--Tablet-768px:768px;--Mobile-393px:393px;--Size-XS:10px;--Size-S:12px;--Size-M:14px;--Size-L:16px;--Size-XL:18px;--Size-2XL:20px;--Size-3XL:24px;--Size-4XL:28px;--Size-5XL:32px;--Size-6XL:40px;--Size-7XL:48px;--Size-8XL:56px;--Size-9XL:64px;--Size-10XL:72px;--Heading-5XL-Regular-Size:72px;--Heading-5XL-Light-Size:72px;--Heading-5XL-Semi-Bold-Size:72px;--Heading-3XL-Light-Size:56px;--Heading-3XL-Regular-Size:56px;--Heading-3XL-Semi-Bold-Size:56px;--Heading-4XL-Light-Size:64px;--Heading-4XL-Regular-Size:64px;--Heading-4XL-Semi-Bold-Size:64px;--Heading-2XL-Light-Size:48px;--Heading-2XL-Regular-Size:48px;--Heading-2XL-Semi-Bold-Size:48px;--Heading-XL-Light-Size:40px;--Heading-XL-Regular-Size:40px;--Heading-XL-Semi-Bold-Size:40px;--Heading-S-Light-Size:20px;--Heading-S-Regular-Size:20px;--Heading-S-Semi-Bold-Size:20px;--Heading-M-Light-Size:24px;--Heading-M-Regular-Size:24px;--Heading-M-Semi-Bold-Size:24px;--Heading-L-Regular-Size:32px;--Heading-L-Light-Size:32px;--Heading-L-Semi-Bold-Size:32px;--Heading-XS-Light-Size:16px;--Heading-XS-Regular-Size:16px;--Heading-XS-Semi-Bold-Size:16px;--Link-M-Semi-Bold-Size:14px;--Link-L-Semi-Bold-Size:16px;--Link-S-Semi-Bold-Size:12px;--Label-M-Semi-Bold-Size:14px;--Label-L-Semi-Bold-Size:16px;--Label-S-Semi-Bold-Size:12px;--Heading-2XS-Light-Size:14px;--Heading-2XS-Semi-Bold-Size:14px;--Heading-2XS-Regular-Size:14px;--Space-None:0px;--Border-Radius-None:0px;--Border-Radius-XS:4px;--Border-Radius-S:8px;--Border-Radius-M:12px;--Border-Radius-L:16px;--Border-Radius-XL:24px;--Border-Radius-2XL:32px;--Border-Radius-3XL:40px;--Border-Radius-4XL:48px;--Border-Radius-5XL:56px;--Border-Radius-6XL:64px;--Border-Radius-Pill:999px;--Border-Width-L:2px;--Border-Width-XL:4px;--Border-Width-2XL:8px;--Breakpoint-Width:1440px;--Family-Main:Ubuntu;--Family-Secondary:Noto Sans Mono;--Weight-Light:300;--Weight-Regular:400;--Weight-Semi-Bold:500;--Weight-Bold:700;--Heading-5XL-Light-Weight:300;--Heading-5XL-Regular-Weight:400;--Heading-5XL-Semi-Bold-Weight:500;--Heading-4XL-Light-Weight:300;--Heading-3XL-Light-Weight:300;--Heading-3XL-Regular-Weight:400;--Heading-3XL-Semi-Bold-Weight:500;--Heading-4XL-Regular-Weight:400;--Heading-4XL-Semi-Bold-Weight:500;--Heading-2XL-Light-Weight:300;--Heading-2XL-Regular-Weight:400;--Heading-2XL-Semi-Bold-Weight:500;--Heading-XL-Light-Weight:300;--Heading-XL-Regular-Weight:400;--Heading-XL-Semi-Bold-Weight:500;--Heading-L-Light-Weight:300;--Heading-M-Light-Weight:300;--Heading-S-Light-Weight:300;--Heading-S-Regular-Weight:400;--Heading-S-Semi-Bold-Weight:500;--Heading-M-Regular-Weight:400;--Heading-M-Semi-Bold-Weight:500;--Heading-L-Regular-Weight:400;--Heading-L-Semi-Bold-Weight:500;--Heading-XS-Light-Weight:300;--Heading-XS-Regular-Weight:400;--Heading-XS-Semi-Bold-Weight:500;--Text-2XL-Regular-Weight:400;--Text-XL-Regular-Weight:400;--Text-L-Regular-Weight:400;--Text-M-Regular-Weight:400;--Text-S-Regular-Weight:400;--Text-2XL-Semi-Bold-Weight:500;--Text-XL-Semi-Bold-Weight:500;--Text-L-Semi-Bold-Weight:500;--Text-M-Semi-Bold-Weight:500;--Text-S-Semi-Bold-Weight:500;--Link-L-Semi-Bold-Weight:500;--Link-M-Semi-Bold-Weight:500;--Link-S-Semi-Bold-Weight:500;--Label-L-Semi-Bold-Weight:500;--Label-M-Semi-Bold-Weight:500;--Label-S-Semi-Bold-Weight:500;--Heading-2XS-Light-Weight:300;--Heading-2XS-Regular-Weight:400;--Heading-2XS-Semi-Bold-Weight:500;--Text-XS-Regular-Weight:400;--Text-XS-Semi-Bold-Weight:500;--Line-Height-XS:12px;--Line-Height-S:16px;--Line-Height-M:20px;--Line-Height-L:24px;--Line-Height-XL:26px;--Line-Height-2XL:28px;--Line-Height-3XL:32px;--Line-Height-4XL:36px;--Line-Height-5XL:40px;--Line-Height-6XL:48px;--Line-Height-7XL:56px;--Line-Height-8XL:64px;--Line-Height-9XL:72px;--Line-Height-10XL:80px;--Heading-5XL-Regular-Line-Height:80px;--Heading-5XL-Light-Line-Height:80px;--Heading-5XL-Semi-Bold-Line-Height:80px;--Heading-3XL-Light-Line-Height:64px;--Heading-3XL-Regular-Line-Height:64px;--Heading-3XL-Semi-Bold-Line-Height:64px;--Heading-4XL-Light-Line-Height:72px;--Heading-4XL-Regular-Line-Height:72px;--Heading-4XL-Semi-Bold-Line-Height:72px;--Heading-2XL-Light-Line-Height:56px;--Heading-2XL-Regular-Line-Height:56px;--Heading-2XL-Semi-Bold-Line-Height:56px;--Heading-XL-Light-Line-Height:48px;--Heading-XL-Regular-Line-Height:48px;--Heading-XL-Semi-Bold-Line-Height:48px;--Heading-S-Light-Line-Height:28px;--Heading-S-Regular-Line-Height:28px;--Heading-S-Semi-Bold-Line-Height:28px;--Heading-M-Light-Line-Height:32px;--Heading-M-Regular-Line-Height:32px;--Heading-M-Semi-Bold-Line-Height:32px;--Heading-L-Regular-Line-Height:40px;--Heading-L-Light-Line-Height:40px;--Heading-L-Semi-Bold-Line-Height:40px;--Heading-XS-Light-Line-Height:24px;--Heading-XS-Regular-Line-Height:24px;--Heading-XS-Semi-Bold-Line-Height:24px;--Text-2XL-Regular-Line-Height:32px;--Text-XL-Regular-Line-Height:28px;--Text-L-Regular-Line-Height:24px;--Text-M-Regular-Line-Height:20px;--Text-S-Regular-Line-Height:16px;--Text-2XL-Semi-Bold-Line-Height:32px;--Text-XL-Semi-Bold-Line-Height:28px;--Text-L-Semi-Bold-Line-Height:24px;--Text-M-Semi-Bold-Line-Height:20px;--Text-S-Semi-Bold-Line-Height:16px;--Link-M-Semi-Bold-Line-Height:20px;--Link-L-Semi-Bold-Line-Height:24px;--Link-S-Semi-Bold-Line-Height:16px;--Label-M-Semi-Bold-Line-Height:20px;--Label-L-Semi-Bold-Line-Height:24px;--Label-S-Semi-Bold-Line-Height:16px;--Heading-2XS-Light-Line-Height:20px;--Heading-2XS-Semi-Bold-Line-Height:20px;--Heading-2XS-Regular-Line-Height:20px;--Letter-Spacing-XS:-1px;--Letter-Spacing-S:-0.5px;--Letter-Spacing-None:0px;--Heading-5XL-Regular-Letter-Spacing:-1px;--Heading-5XL-Light-Letter-Spacing:-1px;--Heading-5XL-Semi-Bold-Letter-Spacing:-1px;--Heading-3XL-Light-Letter-Spacing:-1px;--Heading-3XL-Regular-Letter-Spacing:-1px;--Heading-3XL-Semi-Bold-Letter-Spacing:-1px;--Heading-4XL-Light-Letter-Spacing:-1px;--Heading-4XL-Regular-Letter-Spacing:-1px;--Heading-4XL-Semi-Bold-Letter-Spacing:-1px;--Heading-2XL-Light-Letter-Spacing:-1px;--Heading-2XL-Regular-Letter-Spacing:-1px;--Heading-2XL-Semi-Bold-Letter-Spacing:-1px;--Heading-XL-Light-Letter-Spacing:-1px;--Heading-XL-Regular-Letter-Spacing:-1px;--Heading-XL-Semi-Bold-Letter-Spacing:-1px;--Heading-S-Light-Letter-Spacing:-0.5px;--Heading-S-Regular-Letter-Spacing:-0.5px;--Heading-S-Semi-Bold-Letter-Spacing:-0.5px;--Heading-M-Light-Letter-Spacing:-0.5px;--Heading-M-Regular-Letter-Spacing:-0.5px;--Heading-M-Semi-Bold-Letter-Spacing:-0.5px;--Heading-L-Regular-Letter-Spacing:-1px;--Heading-L-Light-Letter-Spacing:-1px;--Heading-L-Semi-Bold-Letter-Spacing:-1px;--Heading-XS-Light-Letter-Spacing:-0.5px;--Heading-XS-Regular-Letter-Spacing:-0.5px;--Heading-XS-Semi-Bold-Letter-Spacing:-0.5px;--Text-2XL-Regular-Letter-Spacing:0px;--Text-XL-Regular-Letter-Spacing:0px;--Text-L-Regular-Letter-Spacing:0px;--Text-M-Regular-Letter-Spacing:0px;--Text-S-Regular-Letter-Spacing:0px;--Text-2XL-Semi-Bold-Letter-Spacing:0px;--Text-XL-Semi-Bold-Letter-Spacing:0px;--Text-L-Semi-Bold-Letter-Spacing:0px;--Text-M-Semi-Bold-Letter-Spacing:0px;--Text-S-Semi-Bold-Letter-Spacing:0px;--Link-M-Semi-Bold-Letter-Spacing:0px;--Link-L-Semi-Bold-Letter-Spacing:0px;--Link-S-Semi-Bold-Letter-Spacing:0px;--Label-M-Semi-Bold-Letter-Spacing:0px;--Label-L-Semi-Bold-Letter-Spacing:0px;--Label-S-Semi-Bold-Letter-Spacing:0px;--Heading-2XS-Light-Letter-Spacing:0px;--Heading-2XS-Semi-Bold-Letter-Spacing:0px;--Heading-2XS-Regular-Letter-Spacing:0px;--Text-XS-Regular-Letter-Spacing:0px;--Text-XS-Semi-Bold-Letter-Spacing:-0.5px;--Text-2XL-Regular-Size:24px;--Text-XL-Regular-Size:20px;--Text-L-Regular-Size:16px;--Text-M-Regular-Size:14px;--Text-S-Regular-Size:12px;--Text-2XL-Semi-Bold-Size:24px;--Text-XL-Semi-Bold-Size:20px;--Text-L-Semi-Bold-Size:16px;--Text-M-Semi-Bold-Size:14px;--Text-S-Semi-Bold-Size:12px;--Text-XS-Regular-Size:10px;--Text-XS-Semi-Bold-Size:10px;--font-ubuntu:Ubuntu;--font-messina:Noto Sans Mono;--font-source-code-pro:Source Code Pro;--font-roboto:Roboto;}}</style>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Solicitation Addenda and Emails</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+<link rel="stylesheet" href="ds/planetbidsgravity/tokens.css">
+<link rel="stylesheet" href="ds/planetbidsgravity/components/bundle.css">
+<script src="ds/planetbidsgravity/components/bundle.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+/* ◐ OVERRIDE (Kenyon 10/26/2026): Card header "Compact" variant on every card (usability testing: cards too large, too much wasted space).
+   Title: Heading M Semi Bold (24px) -> Heading S Semi Bold (20px). Header padding: Space-XL (24px) -> Space-M (12px) on all sides (top was already 12px).
+   Card top padding (Space-M 12px, stacked on the header's own 12px) removed so the header sits 12px from the card top.
+   React Card has no size/compact prop; logged in Requirements Notes > Technical requirements. */
+[data-testid="gravity-card"]{padding-top:0!important}
+[data-testid="gravity-card-header"]{padding:var(--Space-M)!important}
+[data-testid="gravity-card-title"]{font-size:var(--Heading-S-Semi-Bold-Size)!important;line-height:var(--Heading-S-Semi-Bold-Line-Height)!important;letter-spacing:var(--Heading-S-Semi-Bold-Letter-Spacing)!important;font-weight:var(--Heading-S-Semi-Bold-Weight)!important}
+/* Body font (11/16/2026): portaled Gravity Modals render under <body>, outside the page root, so they inherit the body font; without this they fell back to the browser serif. */
+body{font-family:Ubuntu,sans-serif;color:var(--Text-Primary)}
+[class*="gravity-modal-module__body"]{overflow-x:hidden}
+/* Gravity Modal in the canvas preview (11/16/2026): the Modal portals to <body> with position:fixed, which the canvas preview does not resolve to the artboard. Positioned against the body instead (the body is the artboard, 100vh), it renders the same in the preview and in Play. */
+body{position:relative;min-height:100vh}
+[class*="gravity-modal-module__overlay"]{position:absolute!important}
+[class*="gravity-modal-module__modal"]{position:absolute!important}
+body{margin:0;background:var(--Surface-L0)}
+a{color:var(--Text-Link)}a:hover{color:var(--Text-Link-Hover)}
+[data-testid="gravity-card"]{width:100%;min-width:300px;flex:1 1 auto;box-sizing:border-box}
+[data-mode="read"] [data-testid="gravity-card"]{box-shadow:0 0 4px 0 var(--Effects-Shadow),0 4px 8px 0 var(--Effects-Shadow)}
+[data-mode="edit"] [data-testid="gravity-card"]{box-shadow:0 0 6px 0 var(--Effects-Shadow),0 10px 16px 0 var(--Effects-Shadow)}
+/* Responsive shell: Side Nav pushes content at Desktop+ (hide = width 0) and is a modal overlay below the composite header at Tablet/Phone. 300ms ease-in-out; immediate with reduced motion. */
+.shell-sidenav{flex:0 0 auto;display:flex;width:260px;overflow:hidden;transition:width 300ms ease-in-out}
+.shell-sidenav[data-mode="desk"][data-open="false"]{width:0;visibility:hidden;transition:width 300ms ease-in-out,visibility 0s linear 300ms}
+.shell-sidenav[data-mode="overlay"]{position:absolute;top:0;bottom:0;left:0;z-index:20;transform:translateX(-100%);visibility:hidden;box-shadow:0 0 6px 0 var(--Effects-Shadow),0 10px 16px 0 var(--Effects-Shadow);transition:transform 300ms ease-in-out,visibility 0s linear 300ms}
+.shell-sidenav[data-mode="overlay"][data-open="true"]{transform:none;visibility:visible;transition:transform 300ms ease-in-out,visibility 0s}
+.shell-scrim{display:none}
+.shell-scrim[data-mode="overlay"]{display:block;position:absolute;inset:0;z-index:15;background:var(--Overlay-30-Inverse);opacity:0;pointer-events:none;transition:opacity 300ms ease-in-out}
+.shell-scrim[data-mode="overlay"][data-open="true"]{opacity:1;pointer-events:auto}
+@media (prefers-reduced-motion: reduce){.shell-sidenav,.shell-scrim{transition:none!important}}
+/* ---- Addenda & Emails: two panes (Gravity Splitter), zero margin. List pane: the Table.Wrapper is its only scroll container (fixed headers). Detail pane scrolls. */
+main [data-testid="gravity-splitter"],main>[class*="gravity-splitter-module__splitter"]{flex:1 1 auto;min-height:0}
+.ae-list{height:100%;min-height:0;display:flex;flex-direction:column;overflow:hidden;background:transparent}
+/* Table pages (Kenyon 11/16/2026): only the table rows are filled; everything else (the space below the last row, the wrapper) shows the page background (Surface/L0, or Surface/Edit Mode in Edit Mode). */
+.ae-list [data-testid="gravity-table-wrapper"]{background-color:transparent!important}
+.ae-list>[data-testid="gravity-table-wrapper"]{flex:1 1 auto;min-height:0}
+[data-testid="gravity-table-wrapper"] thead th{position:sticky!important;top:0!important;z-index:3;background-color:var(--Background-Subtlest)}
+/* Column widths are BORDER-BOX (Kenyon 11/20/2026): a header cell's width includes its padding, so a fixed column is exactly as wide as set (content-box added 24px). */
+[data-testid="gravity-table-wrapper"] thead th{box-sizing:border-box}
+/* ---- Tables (Kenyon 11/20/2026; every table except Line Items) ----
+   Alternating rows (Gravity Background/Table Row, Table Row Alt), set per row (data-alt): Gravity's own :nth-child zebra does not reach rows rendered by sc-for.
+   Hover on every row (Background/Hover). A selected row always keeps Background/Selected and shows no hover (clicking it does nothing).
+   ◐ override on Table.Row: zebra per row; selected outranks hover (library defect: its hover rule outranks its selected rule). */
+[data-testid="gravity-table-wrapper"] tbody tr[data-alt="false"],[data-testid="gravity-table-wrapper"] tbody tr[data-alt="false"]>*{background-color:var(--Background-Table-Row)!important}
+[data-testid="gravity-table-wrapper"] tbody tr[data-alt="true"],[data-testid="gravity-table-wrapper"] tbody tr[data-alt="true"]>*{background-color:var(--Background-Table-Row-Alt)!important}
+[data-testid="gravity-table-wrapper"] tbody tr[data-alt]:hover,[data-testid="gravity-table-wrapper"] tbody tr[data-alt]:hover>*{background-color:var(--Background-Hover)!important}
+[data-testid="gravity-table-wrapper"] tbody tr[data-alt][aria-selected="true"],[data-testid="gravity-table-wrapper"] tbody tr[data-alt][aria-selected="true"]>*,[data-testid="gravity-table-wrapper"] tbody tr[data-alt][aria-selected="true"]:hover,[data-testid="gravity-table-wrapper"] tbody tr[data-alt][aria-selected="true"]:hover>*{background-color:var(--Background-Selected)!important}
+[data-testid="gravity-table-wrapper"] tbody tr[aria-selected="true"]{cursor:default}
+
+[data-testid="gravity-table-wrapper"]:focus-visible{outline:2px solid var(--Border-Focus);outline-offset:-2px}
+.ae-list table,.ae-ack-box table{table-layout:fixed}
+.ae-row{cursor:pointer}
+.ae-sort{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:var(--Space-S);width:100%;cursor:pointer}
+.ae-sort:focus-visible{outline:2px solid var(--Border-Focus);outline-offset:2px}
+.ae-sort-icon{display:inline-flex;margin-left:auto;transform:rotate(-90deg);color:var(--Icon-Secondary)}
+.ae-num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.ae-comm{display:flex;flex-direction:column;min-width:0}
+.ae-comm-top{display:flex;align-items:center;gap:var(--Space-S);min-width:0;flex-wrap:nowrap}
+.ae-open{all:unset;cursor:pointer;font-weight:500;color:var(--Text-Primary);white-space:nowrap}
+.ae-open:focus-visible{outline:2px solid var(--Border-Focus);outline-offset:2px;border-radius:2px}
+.ae-sub{font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary)}
+.ae-trunc{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ae-detail{height:100%;min-height:0;overflow-y:auto;box-sizing:border-box;padding:var(--Space-XL);display:flex;flex-direction:column;gap:var(--Space-XL);background:var(--Background-Primary)}
+.ae-dhead{display:flex;flex-wrap:wrap;align-items:flex-start;gap:var(--Space-M) var(--Space-L)}
+.ae-dtitle{margin:0;font-size:var(--Heading-S-Semi-Bold-Size);line-height:var(--Heading-S-Semi-Bold-Line-Height);font-weight:500;color:var(--Text-Primary)}
+.ae-kind{color:var(--Text-Secondary)}
+.ae-dmeta{display:flex;flex-wrap:wrap;align-items:center;gap:var(--Space-S);font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary)}
+.ae-dactions{display:flex;flex-wrap:wrap;gap:var(--Space-S);margin-left:auto}
+.ae-section{display:flex;flex-direction:column;gap:var(--Space-M);min-width:0}
+.ae-h{margin:0;font-size:var(--Label-L-Semi-Bold-Size);line-height:var(--Label-L-Semi-Bold-Line-Height);font-weight:500;color:var(--Text-Secondary)}
+.ae-body{margin:0;white-space:pre-line;font-size:var(--Text-L-Regular-Size);line-height:var(--Text-L-Regular-Line-Height);color:var(--Text-Primary);overflow-wrap:anywhere}
+.ae-files{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:var(--Space-XS)}
+.ae-files li{display:flex;align-items:center;gap:var(--Space-S)}
+.ae-email{box-sizing:border-box;display:flex;flex-direction:column;gap:var(--Space-S);padding:var(--Space-L);border:1px solid var(--Border-Subtle);border-radius:var(--Border-Radius-M);background:var(--Background-Primary)}
+.ae-email-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:var(--Space-XS) var(--Space-L)}
+.ae-email-head b{font-weight:500}
+.ae-subject{margin:0;font-weight:500;font-size:var(--Text-L-Regular-Size);line-height:var(--Text-L-Regular-Line-Height);overflow-wrap:anywhere}
+.ae-rcpt{display:flex;flex-wrap:wrap;align-items:center;gap:var(--Space-XS) var(--Space-S)}
+.ae-rcpt-list{margin:0;padding:0 0 var(--Space-S);list-style:none;display:flex;flex-direction:column}
+.ae-rcpt-list li{display:flex;flex-direction:column;min-width:0;padding:var(--Space-S) var(--Space-L);font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Primary)}
+.ae-rcpt-box{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--Border-Subtle);border-radius:var(--Border-Radius-S);background:var(--Background-Primary)}
+.ae-rcpt-box>[data-testid="gravity-table-wrapper"]{flex:1 1 auto;min-height:0}
+.ae-rcpt-box table{table-layout:fixed}
+.ae-hit{background:var(--Background-Attention-Subtle, var(--Background-Warning-Subtlest));color:inherit;border-radius:2px;padding:0 1px}
+.ae-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ae-mlist{margin:0;padding-left:var(--Space-XL);display:flex;flex-direction:column;gap:var(--Space-XS)}
+
+/* ---- Modal Panels: STAND-IN for Gravity Panel (same as Documents / Prospective Bidders). */
+.ae-overlay{position:absolute;inset:0;z-index:40;overflow:hidden;visibility:hidden;pointer-events:none;transition:visibility 0s linear 300ms}
+.ae-overlay[data-open="true"]{visibility:visible;pointer-events:auto;transition:visibility 0s}
+.ae-scrim{position:absolute;inset:0;background:var(--Overlay-30-Inverse);opacity:0;transition:opacity 300ms ease-in-out}
+.ae-overlay[data-open="true"] .ae-scrim{opacity:1}
+/* Panel elevation per Figma Panel component (Kenyon 12/01/2026): body Surface/L2; header, footer and inner cards Surface/L3 */
+.ae-panel{position:absolute;top:0;right:0;bottom:0;width:min(50%,600px);display:flex;flex-direction:column;background:var(--Surface-L2);box-shadow:0 0 6px 0 var(--Effects-Shadow),0 10px 16px 0 var(--Effects-Shadow);transform:translateX(100%);transition:transform 300ms ease-in-out;font-family:Ubuntu,sans-serif;color:var(--Text-Primary)}
+[data-tier="tablet"] .ae-panel,[data-tier="phone"] .ae-panel{width:90%}
+.ae-overlay[data-open="true"] .ae-panel{transform:none}
+@media (prefers-reduced-motion: reduce){.ae-overlay,.ae-scrim,.ae-panel{transition:none!important}}
+.ae-panel-head{background:var(--Surface-L3);flex:0 0 auto;height:72px;box-sizing:border-box;padding:0 var(--Space-M) 0 var(--Space-L);display:flex;align-items:center;gap:var(--Space-S);border-bottom:1px solid var(--Border-Subtle)}
+[data-tier="tablet"] .ae-panel-head,[data-tier="phone"] .ae-panel-head{height:56px}
+.ae-panel-head h2{margin:0;font-size:var(--Heading-S-Semi-Bold-Size);line-height:var(--Heading-S-Semi-Bold-Line-Height);font-weight:500}
+.ae-panel-head p{margin:0;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Secondary)}
+.ae-panel-body{flex:1 1 auto;min-height:0;padding:var(--Space-L);display:flex;flex-direction:column;gap:var(--Space-L)}
+.ae-panel-body[data-scroll="form"]{overflow-y:auto;overflow-x:hidden}
+.ae-panel-body[data-scroll="table"]{overflow:hidden}
+.ae-panel-foot{background:var(--Surface-L3);flex:0 0 auto;box-sizing:border-box;padding:var(--Space-M) var(--Space-L);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--Space-S) var(--Space-L);border-top:1px solid var(--Border-Subtle)}
+.ae-foot-left,.ae-foot-right{display:flex;align-items:center;gap:var(--Space-S)}
+.ae-foot-right{margin-left:auto}
+.ae-ack-tools{display:flex;flex-wrap:wrap;align-items:center;gap:var(--Space-M)}
+.ae-ack-box{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--Border-Subtle);border-radius:var(--Border-Radius-S);background:var(--Background-Primary)}
+.ae-ack-box>[data-testid="gravity-table-wrapper"]{flex:1 1 auto;min-height:0}
+/* Acknowledgments full page (table page, zero margin). Only rows are filled; below the last row shows the page background. */
+/* Secondary Tool Bar (11/30/2026) */
+.ae-viewrow{flex:0 0 auto;box-sizing:border-box;height:48px;display:flex;align-items:center;padding:0 var(--Space-L);background:var(--Surface-L3);border-bottom:1px solid var(--Border-Subtle);overflow:hidden}
+/* Segmented Control sizing (11/30/2026): Gravity caps the track at max-width 320px and fixes each segment at 156px, too narrow for "Acknowledgments (n missing)".
+   Here the track has no max-width and both segments get the same width, computed from the longest label (--ae-seg-w), so the gray track always wraps both. */
+.ae-viewrow [class*="segmented-control-module__toggleBar"]{max-width:none!important;width:auto!important}
+.ae-viewrow [class*="segmented-control-module__toggleButton"]:not([class*="toggleButtonInner"]){flex:0 0 var(--ae-seg-w, 220px)!important;width:var(--ae-seg-w, 220px)!important;white-space:nowrap}
+.ae-ackpage{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+.ae-ackpage>[data-testid="gravity-table-wrapper"]{flex:1 1 auto;min-height:0}
+.ae-ackpage table{table-layout:fixed}
+/* Alternating rows: Gravity Table's own :nth-child(2n) zebra never matches here (each sc-for row renders in its own wrapper, so every row is a first child);
+   the alternation is set per row (data-alt) with the same tokens, Background/Table Row and Background/Table Row Alt. Cells and the pinned cell take the row color. */
+.ae-ackpage tbody tr[data-alt="false"],.ae-ackpage tbody tr[data-alt="false"]>*,.ae-ackpage tbody tr[data-alt="false"] .ae-pin{background-color:var(--Background-Table-Row)!important}
+.ae-ackpage tbody tr[data-alt="true"],.ae-ackpage tbody tr[data-alt="true"]>*,.ae-ackpage tbody tr[data-alt="true"] .ae-pin{background-color:var(--Background-Table-Row-Alt)!important}
+.ae-ackpage tbody tr[data-alt]:hover,.ae-ackpage tbody tr[data-alt]:hover>*,.ae-ackpage tbody tr[data-alt]:hover .ae-pin{background-color:var(--Background-Hover)!important}
+/* One row height: every body cell 48px with the content centred (icon + text cells were taller than empty ones). */
+.ae-ackpage tbody tr{height:48px}
+.ae-ackpage tbody tr>*{height:48px!important;box-sizing:border-box;padding-top:0!important;padding-bottom:0!important;vertical-align:middle;line-height:24px}
+/* Every body cell holds one 24px line (empty cells get an empty 24px placeholder), so empty and populated rows are the same height. */
+.ae-ackpage tbody tr>*>*{max-height:24px}
+.ae-ackpage .ae-trunc{line-height:24px}
+.ae-ackpage .ae-ackd{display:inline-flex;align-items:center;height:24px;line-height:24px;vertical-align:middle}
+.ae-ackpage .ae-ackd svg{display:block}
+.ae-ackpage .ae-fill{width:auto;padding:0!important}
+.ae-ackpage thead .ae-fill{background-color:var(--Background-Subtlest)}
+.ae-ack-hd{display:flex;flex-direction:column;gap:2px;min-width:0;width:100%;flex:1 1 auto}
+.ae-ack-hd>.ae-sort{width:100%}
+.ae-ack-sub{display:flex;align-items:center;gap:var(--Space-XS);font-size:var(--Text-S-Regular-Size, 12px);line-height:var(--Text-S-Regular-Line-Height, 16px);font-weight:400;color:var(--Text-Secondary)}
+.ae-pop{box-sizing:border-box;width:320px;padding:var(--Space-L);display:flex;flex-direction:column;gap:var(--Space-S);font-family:Ubuntu,sans-serif;color:var(--Text-Primary)}
+.ae-pop-title{margin:0;font-size:var(--Label-L-Semi-Bold-Size);line-height:var(--Label-L-Semi-Bold-Line-Height);font-weight:500}
+.ae-pop-dl{margin:0;display:flex;flex-direction:column;gap:var(--Space-XS);font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height)}
+.ae-pop-dl>div{display:flex;gap:var(--Space-S)}
+.ae-pop-dl dt{flex:0 0 104px;color:var(--Text-Secondary)}
+.ae-pop-dl dd{margin:0;min-width:0;overflow-wrap:anywhere}
+.ae-pop-desc{margin:0;white-space:pre-line;font-size:var(--Text-M-Regular-Size);line-height:var(--Text-M-Regular-Line-Height);color:var(--Text-Primary)}
+.ae-ackpage .ae-pin{position:sticky;left:0;z-index:2;background-color:var(--Background-Table-Row);box-shadow:1px 0 0 var(--Border-Subtle)}
+.ae-ackpage thead .ae-pin{z-index:4;background-color:var(--Background-Subtlest)}
+/* Vendor column: 16px (Space-L) internal left padding, header and body (Kenyon 11/16/2026). */
+.ae-ackpage .ae-pin{padding-left:var(--Space-L)!important}
+.ae-ackd{display:inline-flex;align-items:center;gap:var(--Space-S);white-space:nowrap}
+/* Pinned vendor column: stays visible while the addendum columns scroll sideways. */
+.ae-ack-box .ae-pin{position:sticky;left:0;z-index:2;background-color:var(--Background-Primary);width:200px;min-width:200px;max-width:200px;box-shadow:1px 0 0 var(--Border-Subtle)}
+.ae-ack-box thead .ae-pin{z-index:4;background-color:var(--Background-Subtlest)}
+.ae-ack-h{display:inline-flex;flex-direction:column;align-items:center;line-height:1.2}
+.ae-yes{display:inline-flex;color:var(--Icon-Positive)}
+.ae-yes svg{color:var(--Icon-Positive)}
+.ae-no{color:var(--Text-Tertiary)}
+/* Row identifier column (Kenyon 11/25/2026): the primary user-friendly identifier (title or name) is Text/Primary, weight 500; link color only when the text goes somewhere other than the row. */
+.ae-id{font-weight:500;color:var(--Text-Primary)}
+/* Menus above panels (Kenyon 12/01/2026): Gravity Select / Dropdown / DatePicker menus portal to <body> with no z-index, so they opened BEHIND the modal Panel overlay (z-index 40) and looked broken. Lift every popper above the panels. */
+[data-radix-popper-content-wrapper]{z-index:100!important;position:absolute!important}
+</style>
+</helmet>
+<div ref="{{rootRef}}" data-mode="{{modeAttr}}" data-tier="{{tier}}" style="position: relative; height: 100vh; overflow: hidden; display: flex; flex-direction: column; font-family: Ubuntu, sans-serif; color: var(--Text-Primary); background: {{surface}}">
+<div inert="{{pageInert}}" style="display: contents">
+<dc-import name="ShellHeader" tier="{{tier}}" screen-name="Solicitations" hint-size="100%,65px"></dc-import>
+<dc-import name="ShellTitleBar" editing="{{editing}}" tier="{{tier}}" section="Addenda &amp; Emails" hint-size="100%,72px"></dc-import>
+<!-- Tool Bar: search + Filter menu (Gravity table-in-detail controls) on the left; Read Only: Acknowledgments, Send Reminder (immediate); Edit Mode: Post Addendum (staged, released with Save). -->
+<sc-if value="{{isListView}}" hint-placeholder-val="{{true}}">
+<dc-import name="ShellToolBar" tier="{{tier}}" nav-open="{{navOpen}}" editing="{{editing}}" tools="{{toolbarTools}}" search="{{toolbarSearch}}" filter="{{toolbarFilter}}" on-toggle-nav="{{toggleNav}}" on-edit="{{startEdit}}" on-cancel="{{cancelEdit}}" on-save="{{saveEdit}}" hint-size="100%,48px"></dc-import>
+</sc-if>
+<!-- Acknowledgments view Tool Bar (11/30/2026: no Back; the Secondary Tool Bar switches views): vendor search, Filter by; Read Only: Export Acknowledgments, Send Reminder. -->
+<sc-if value="{{isAckView}}" hint-placeholder-val="{{false}}">
+<dc-import name="ShellToolBar" tier="{{tier}}" nav-open="{{navOpen}}" editing="{{editing}}" tools="{{ackTools}}" search="{{ackSearch}}" filter="{{ackFilter}}" on-toggle-nav="{{toggleNav}}" on-edit="{{startEdit}}" on-cancel="{{cancelEdit}}" on-save="{{saveEdit}}" hint-size="100%,48px"></dc-import>
+</sc-if>
+<div style="position: relative; flex: 1 1 auto; min-height: 0; display: flex; flex-wrap: nowrap; align-items: stretch; overflow: hidden">
+<!-- Side Nav: in-flow at Desktop+, modal overlay (with scrim) at Tablet/Phone. Closes on toggle, Esc, scrim, or selecting an item. -->
+<div class="shell-sidenav" data-mode="{{navMode}}" data-open="{{navOpenAttr}}" onKeyDown="{{overlayKey}}">
+<dc-import name="ShellSideNav" active="addenda-emails" on-select="{{closeNav}}" hint-size="260px,760px"></dc-import>
+</div>
+<div class="shell-scrim" data-mode="{{navMode}}" data-open="{{navOpenAttr}}" onClick="{{scrimClose}}" aria-hidden="true"></div>
+<!-- Addenda & Emails (Kenyon 11/16/2026): ONE list of communications. An addendum row carries its own emails (Addenda Notice, Addenda Reminders, Addenda Recall Notice);
+     a standalone email is its own row. Two panes, same pattern as the Q&A Redesign (ES-753): Gravity Splitter, list left, detail right. Zero margin (table page).
+     Tablet/Phone: the Splitter collapses to one pane with its segmented toggle (List | Details); selecting a row shows Details. -->
+<sc-if value="{{isListView}}" hint-placeholder-val="{{true}}">
+<main inert="{{mainInert}}" id="tabpanel-addenda-emails" role="tabpanel" aria-labelledby="sidebar-tab-addenda-emails" style="flex: 1 1 auto; min-width: 0; min-height: 0; overflow: hidden; box-sizing: border-box; padding: 0; display: flex; flex-direction: column">
+<!-- Secondary Tool Bar (Kenyon 11/30/2026): Gravity Segmented Control switches between the two views of this page; replaces the Acknowledgments sub-page and its Back button.
+     Same style as every Secondary Tool Bar (Surface/L3, header-row height, Space/L padding); left-aligned. The Acknowledgments option shows the number of bidders missing acknowledgments. -->
+<div class="ae-viewrow" role="group" aria-label="View" style="--ae-seg-w: {{segW}}"><x-import component-from-global-scope="PlanetbidsGravity.SegmentedControl" labels="{{viewLabels}}" active-index="{{viewIndex}}" on-toggle="{{setView}}"></x-import></div>
+
+<x-import component-from-global-scope="PlanetbidsGravity.Splitter" orientation="vertical" default-size="{{splitDefault}}" min-size="{{splitMin}}" aria-label="Resize the list and the details" collapsible="{{yes}}" collapse-below="{{collapseBelow}}" panel-labels="{{panelLabels}}" collapsed-panel="{{collapsedPanel}}" on-collapsed-panel-change="{{setCollapsedPanel}}">
+<!-- LIST PANE -->
+<div class="ae-list">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Wrapper" tabindex="0" role="region" aria-label="Addenda and emails, scrollable. Use the arrow keys to move between rows." onKeyDown="{{listKey}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table" aria-label="Addenda and emails" dc-props="{{tableProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Header">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Row">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Head" aria-sort="{{sortAria.date}}" dc-props="{{hw.date}}"><button type="button" class="ae-sort" onClick="{{sortBy.date}}">Date <span class="ae-sort-icon" aria-hidden="true"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="code" size="sm"></x-import></span></button></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Head" aria-sort="{{sortAria.comm}}"><button type="button" class="ae-sort" onClick="{{sortBy.comm}}">Communication <span class="ae-sort-icon" aria-hidden="true"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="code" size="sm"></x-import></span></button></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Head" align="right" dc-props="{{hw.rcpt}}">Recipients</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Head" aria-sort="{{sortAria.ack}}" dc-props="{{hw.ack}}"><button type="button" class="ae-sort" onClick="{{sortBy.ack}}">Acknowledged <span class="ae-sort-icon" aria-hidden="true"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="code" size="sm"></x-import></span></button></x-import>
+</x-import>
+</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Body">
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="6">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Row" selected="{{r.selected}}" data-row="{{r.id}}" data-alt="{{r.alt}}" onClick="{{r.select}}" dc-props="{{gcls.aeRow}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><span class="ae-num">{{r.dateText}}</span></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell">
+<div class="ae-comm">
+<div class="ae-comm-top"><button type="button" class="ae-open" aria-current="{{r.current}}" onClick="{{r.select}}">{{r.label}}</button>
+<sc-if value="{{r.hasChip}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Chip" dc-props="{{r.chip}}" aria-label="{{r.chipAria}}">{{r.chipText}}</x-import></sc-if>
+<sc-if value="{{r.hasEmailCount}}" hint-placeholder-val="{{false}}"><span class="ae-sub">{{r.emailCount}}</span></sc-if>
+</div>
+<span class="ae-sub ae-trunc" title="{{r.title}}">{{r.title}}</span>
+</div>
+</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell" align="right"><span class="ae-num">{{r.rcptCount}}</span></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><span class="ae-num">{{r.ackText}}</span></x-import>
+</x-import>
+</sc-for>
+<sc-if value="{{noRows}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.EmptyState" col-span="{{four}}">{{emptyText}}</x-import>
+</sc-if>
+</x-import>
+</x-import>
+</x-import>
+</div>
+<!-- DETAIL PANE: the selected addendum (content + its emails) or the selected standalone email. -->
+<div class="ae-detail" role="region" aria-labelledby="ae-detail-title">
+<sc-if value="{{hasSel}}" hint-placeholder-val="{{true}}">
+<div class="ae-dhead">
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: var(--Space-XS)">
+<h2 id="ae-detail-title" class="ae-dtitle"><span class="ae-kind">{{d.kindLabel}}</span> <sc-for list="{{d.titleSeg}}" as="sg" hint-placeholder-count="1"><sc-if value="{{sg.hit}}" hint-placeholder-val="{{false}}"><mark class="ae-hit">{{sg.t}}</mark></sc-if><sc-if value="{{sg.plain}}" hint-placeholder-val="{{true}}">{{sg.t}}</sc-if></sc-for></h2>
+<div class="ae-dmeta"><sc-if value="{{d.hasChip}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Chip" dc-props="{{d.chip}}" aria-label="{{d.chipAria}}">{{d.chipText}}</x-import></sc-if><span>{{d.metaText}}</span></div>
+</div>
+<div class="ae-dactions">
+<sc-if value="{{d.canAck}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="outline-mono" size="md" on-click="{{openAck}}">Acknowledgments</x-import></sc-if>
+<sc-if value="{{d.canRecall}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="negative-outline" size="md" on-click="{{d.recall}}" aria-haspopup="dialog">Recall Addendum</x-import></sc-if>
+<sc-if value="{{d.canUndoRecall}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="outline-mono" size="md" on-click="{{d.undoRecall}}">Undo Recall</x-import></sc-if>
+<sc-if value="{{d.canRemovePending}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="negative-outline" size="md" on-click="{{d.removePending}}">Remove Addendum</x-import></sc-if>
+</div>
+</div>
+<sc-if value="{{d.isAddendum}}" hint-placeholder-val="{{true}}">
+<section class="ae-section" aria-labelledby="ae-h-add">
+<h3 id="ae-h-add" class="ae-h">Addendum</h3>
+<sc-if value="{{d.hasNote}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Alert" variant="{{d.noteVariant}}" heading="{{d.noteHeading}}" text="{{d.noteText}}"></x-import></sc-if>
+<p class="ae-body"><sc-for list="{{d.descSeg}}" as="sg" hint-placeholder-count="1"><sc-if value="{{sg.hit}}" hint-placeholder-val="{{false}}"><mark class="ae-hit">{{sg.t}}</mark></sc-if><sc-if value="{{sg.plain}}" hint-placeholder-val="{{true}}">{{sg.t}}</sc-if></sc-for></p>
+<sc-if value="{{d.hasAttach}}" hint-placeholder-val="{{false}}">
+<ul class="ae-files" aria-label="Addendum attachments"><sc-for list="{{d.attachments}}" as="f" hint-placeholder-count="1"><li><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="download" size="sm" aria-hidden="true"></x-import> <a href="#" onClick="{{f.open}}">{{f.name}}</a></li></sc-for></ul>
+</sc-if>
+<p class="ae-sub" style="margin: 0">{{d.ackSummary}}</p>
+</section>
+</sc-if>
+<section class="ae-section" aria-labelledby="ae-h-em">
+<h3 id="ae-h-em" class="ae-h">{{d.emailsHeading}}</h3>
+<sc-if value="{{d.noEmails}}" hint-placeholder-val="{{false}}"><p class="ae-sub" style="margin: 0">{{d.noEmailsText}}</p></sc-if>
+<sc-for list="{{d.emails}}" as="m" hint-placeholder-count="1">
+<article class="ae-email" aria-label="{{m.aria}}" data-email="{{m.id}}">
+<div class="ae-email-head"><b>{{m.type}}</b><span class="ae-sub ae-num">{{m.sent}}</span><span class="ae-sub">{{m.publicText}}</span></div>
+<p class="ae-subject"><span class="ae-vh">Subject: </span><sc-for list="{{m.subjSeg}}" as="sg" hint-placeholder-count="1"><sc-if value="{{sg.hit}}" hint-placeholder-val="{{false}}"><mark class="ae-hit">{{sg.t}}</mark></sc-if><sc-if value="{{sg.plain}}" hint-placeholder-val="{{true}}">{{sg.t}}</sc-if></sc-for></p>
+<!-- Recipients (Kenyon 11/16/2026): never listed inline (an email can have hundreds). 5 or fewer: "View Recipients" opens a Gravity Dropdown listing them.
+     More than 5: "View Recipients" opens a modal Panel with search and a fixed-header table. Both triggers are text buttons (Gravity Button text variant styling). -->
+<div class="ae-rcpt"><span class="ae-sub">{{m.rcptSummary}}</span>
+<sc-if value="{{m.rcptFew}}" hint-placeholder-val="{{true}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown" dc-props="{{rcptMenuProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Trigger" dc-props="{{rcptTriggerProps}}" aria-label="{{m.rcptAria}}">View Recipients <x-import component-from-global-scope="PlanetbidsGravity.Icon" name="chevron-down" size="sm" aria-hidden="true"></x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Content" dc-props="{{rcptContentProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Label">{{m.rcptSummary}}</x-import>
+<!-- Recipients as Gravity menu items (Dropdown.Item, role menuitem; Kenyon 11/19/2026): name and email; arrow keys move through them. No action on select. -->
+<sc-for list="{{m.recipients}}" as="rc" hint-placeholder-count="3"><x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Item" dc-props="{{rcptItem}}" title="{{rc.email}}"><div style="display: flex; flex-direction: column; min-width: 0"><span>{{rc.name}}</span><span style="font-weight: 400; font-size: var(--Text-M-Regular-Size); line-height: var(--Text-M-Regular-Line-Height)">{{rc.email}}</span></div></x-import></sc-for>
+</x-import>
+</x-import>
+</sc-if>
+<sc-if value="{{m.rcptMany}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="text" size="sm" aria-haspopup="dialog" aria-label="{{m.rcptAria}}" on-click="{{m.viewRcpt}}">View Recipients</x-import></sc-if>
+</div>
+<p class="ae-body"><sc-for list="{{m.bodySeg}}" as="sg" hint-placeholder-count="1"><sc-if value="{{sg.hit}}" hint-placeholder-val="{{false}}"><mark class="ae-hit">{{sg.t}}</mark></sc-if><sc-if value="{{sg.plain}}" hint-placeholder-val="{{true}}">{{sg.t}}</sc-if></sc-for></p>
+<sc-if value="{{m.hasAttach}}" hint-placeholder-val="{{false}}"><ul class="ae-files" aria-label="Email attachments"><sc-for list="{{m.attachments}}" as="f" hint-placeholder-count="1"><li><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="download" size="sm" aria-hidden="true"></x-import> <a href="#" onClick="{{f.open}}">{{f.name}}</a></li></sc-for></ul></sc-if>
+</article>
+</sc-for>
+</section>
+</sc-if>
+<sc-if value="{{noSel}}" hint-placeholder-val="{{false}}"><p class="ae-sub" style="margin: 0">Select an addendum or email to see its details.</p></sc-if>
+</div>
+</x-import>
+</main>
+</sc-if>
+<!-- ADDENDA ACKNOWLEDGMENTS: full page (Kenyon 11/16/2026, option B; replaces the panel, which was too narrow). Table page, zero margin.
+     Vendor column pinned; Pre-Bid Meeting and one column per released addendum; fixed header; the table scrolls both ways.
+     Cell: positive circle-check + acknowledged date and time; empty when not acknowledged. Default sort: vendors missing any shown addendum first, then A-Z. -->
+<sc-if value="{{isAckView}}" hint-placeholder-val="{{false}}">
+<main inert="{{mainInert}}" id="tabpanel-addenda-emails-ack" role="tabpanel" aria-labelledby="sidebar-tab-addenda-emails" aria-label="Addenda acknowledgments" style="flex: 1 1 auto; min-width: 0; min-height: 0; overflow: hidden; box-sizing: border-box; padding: 0; display: flex; flex-direction: column">
+<!-- Secondary Tool Bar (Kenyon 11/30/2026): Gravity Segmented Control switches between the two views of this page; replaces the Acknowledgments sub-page and its Back button.
+     Same style as every Secondary Tool Bar (Surface/L3, header-row height, Space/L padding); left-aligned. The Acknowledgments option shows the number of bidders missing acknowledgments. -->
+<div class="ae-viewrow" role="group" aria-label="View" style="--ae-seg-w: {{segW}}"><x-import component-from-global-scope="PlanetbidsGravity.SegmentedControl" labels="{{viewLabels}}" active-index="{{viewIndex}}" on-toggle="{{setView}}"></x-import></div>
+
+<div class="ae-ackpage">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Wrapper" tabindex="0" role="region" aria-label="Acknowledgments by prospective bidder and addendum, scrollable both ways">
+<x-import component-from-global-scope="PlanetbidsGravity.Table" aria-label="Addenda acknowledgments" dc-props="{{ackTableProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Header">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Row">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Head" aria-sort="{{ackSortAria.vendor}}" dc-props="{{ackHw.vendor}}"><button type="button" class="ae-sort" onClick="{{ackSortBy.vendor}}">Vendor <span class="ae-sort-icon" aria-hidden="true"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="code" size="sm"></x-import></span></button></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Head" aria-sort="{{ackSortAria.prebid}}" dc-props="{{ackHw.prebid}}"><button type="button" class="ae-sort" onClick="{{ackSortBy.prebid}}">Pre-Bid Meeting <span class="ae-sort-icon" aria-hidden="true"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="code" size="sm"></x-import></span></button></x-import>
+<sc-for list="{{ackCols}}" as="c" hint-placeholder-count="2"><x-import component-from-global-scope="PlanetbidsGravity.Table.Head" aria-sort="{{c.aria}}" dc-props="{{ackHw.add}}">
+<div class="ae-ack-hd">
+<button type="button" class="ae-sort" onClick="{{c.sort}}" aria-label="{{c.sortLabel}}">{{c.label}} <span class="ae-sort-icon" aria-hidden="true"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="code" size="sm"></x-import></span></button>
+<div class="ae-ack-sub"><span class="ae-num">{{c.sent}}</span>
+<!-- Addendum details popover: Gravity has no Popover; the Gravity Dropdown (non-modal, anchored, closes on Esc / outside click) stands in. -->
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown" dc-props="{{popMenuProps}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Trigger" dc-props="{{popTriggerProps}}" aria-label="{{c.infoLabel}}" title="{{c.infoLabel}}"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="info" size="sm" aria-hidden="true"></x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Dropdown.Content" dc-props="{{popContentProps}}">
+<div class="ae-pop" role="group" aria-label="{{c.infoLabel}}">
+<p class="ae-pop-title">{{c.popTitle}}</p>
+<dl class="ae-pop-dl">
+<div><dt>Released</dt><dd>{{c.sent}}</dd></div>
+<div><dt>Acknowledged</dt><dd>{{c.ackText}}</dd></div>
+<div><dt>Emails</dt><dd>{{c.emailsText}}</dd></div>
+<sc-if value="{{c.hasAttach}}" hint-placeholder-val="{{true}}"><div><dt>Attachments</dt><dd>{{c.attachText}}</dd></div></sc-if>
+</dl>
+<p class="ae-pop-desc">{{c.desc}}</p>
+</div>
+</x-import>
+</x-import>
+</div>
+</div>
+</x-import></sc-for>
+<!-- Filler column: takes the space right of the last addendum on wide screens so rows reach the right edge. Not a data column. -->
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Head" aria-hidden="true" dc-props="{{gcls.aeFill}}"></x-import>
+</x-import>
+</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Body">
+<sc-for list="{{ackRows}}" as="v" hint-placeholder-count="5">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Row" data-alt="{{v.alt}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell" dc-props="{{gcls.aePin}}"><span class="ae-trunc ae-id" title="{{v.name}}">{{v.name}}</span></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><sc-if value="{{v.prebid}}" hint-placeholder-val="{{true}}"><span class="ae-ackd"><span class="ae-yes"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="check-circle" size="sm" aria-hidden="true"></x-import></span>Attended</span></sc-if><sc-if value="{{v.noPrebid}}" hint-placeholder-val="{{false}}"><span class="ae-ackd"><span class="ae-vh">Not attended</span></span></sc-if></x-import>
+<sc-for list="{{v.cells}}" as="k" hint-placeholder-count="2"><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><sc-if value="{{k.yes}}" hint-placeholder-val="{{true}}"><span class="ae-ackd ae-num"><span class="ae-yes"><x-import component-from-global-scope="PlanetbidsGravity.Icon" name="check-circle" size="sm" aria-hidden="true"></x-import></span><span class="ae-vh">Acknowledged </span>{{k.when}}</span></sc-if><sc-if value="{{k.no}}" hint-placeholder-val="{{false}}"><span class="ae-ackd"><span class="ae-vh">Not acknowledged</span></span></sc-if></x-import></sc-for><x-import component-from-global-scope="PlanetbidsGravity.Table.Cell" aria-hidden="true" dc-props="{{gcls.aeFill}}"><span class="ae-ackd"></span></x-import>
+</x-import>
+</sc-for>
+<sc-if value="{{ackNoRows}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.EmptyState" col-span="{{ackColSpan}}">{{ackEmptyText}}</x-import></sc-if>
+</x-import>
+</x-import>
+</x-import>
+</div>
+</main>
+</sc-if>
+</div>
+</div>
+
+<!-- ===================== MODAL PANELS (stand-in for Gravity Panel; same as Documents and Prospective Bidders) ===================== -->
+<div class="ae-overlay" data-open="{{panelOpenAttr}}">
+<div class="ae-scrim" aria-hidden="true" onClick="{{panelClose}}"></div>
+<div class="ae-panel" id="ae-panel" role="dialog" aria-modal="true" aria-labelledby="ae-panel-title" aria-describedby="ae-panel-sub" onKeyDown="{{panelKey}}" inert="{{panelInert}}">
+<div class="ae-panel-head">
+<div style="flex: 1 1 auto; min-width: 0"><h2 id="ae-panel-title">{{pTitle}}</h2><p id="ae-panel-sub">{{pSub}}</p></div>
+<x-import component-from-global-scope="PlanetbidsGravity.ButtonIcon" id="ae-panel-close" icon="x" variant="tertiary-mono" size="md" aria-label="{{pCloseLabel}}" title="{{pCloseLabel}}" on-click="{{panelClose}}"></x-import>
+</div>
+
+<!-- RECIPIENTS (any mode; read-only). Scales to hundreds: search, fixed header, only rows scroll. -->
+<sc-if value="{{isRcptPanel}}" hint-placeholder-val="{{false}}">
+<div class="ae-panel-body" data-scroll="table">
+<x-import component-from-global-scope="PlanetbidsGravity.SearchInput" variant="default" label="Search recipients" value="{{rcptQuery}}" on-change="{{setRcptQuery}}" on-clear="{{clearRcptQuery}}"></x-import>
+<div class="ae-rcpt-box">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Wrapper" tabindex="0" role="region" aria-label="Recipients, scrollable">
+<x-import component-from-global-scope="PlanetbidsGravity.Table" aria-label="Recipients">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Header"><x-import component-from-global-scope="PlanetbidsGravity.Table.Row">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Head">Prospective Bidder</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Head">Email</x-import>
+</x-import></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Body">
+<sc-for list="{{rcptRows}}" as="rc" hint-placeholder-count="5">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Row" data-alt="{{rc.alt}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><span class="ae-trunc ae-id" title="{{rc.name}}">{{rc.name}}</span></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Table.Cell"><span class="ae-trunc" title="{{rc.email}}">{{rc.email}}</span></x-import>
+</x-import>
+</sc-for>
+<sc-if value="{{rcptNoRows}}" hint-placeholder-val="{{false}}"><x-import component-from-global-scope="PlanetbidsGravity.Table.EmptyState" col-span="{{two}}">{{rcptEmptyText}}</x-import></sc-if>
+</x-import>
+</x-import>
+</x-import>
+</div>
+</div>
+<div class="ae-panel-foot">
+<div class="ae-foot-left"><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="tertiary" size="md" on-click="{{exportRcpt}}">Export Recipients <x-import component-from-global-scope="PlanetbidsGravity.Icon" name="download" size="sm" aria-hidden="true"></x-import></x-import></div>
+<div class="ae-foot-right"><x-import component-from-global-scope="PlanetbidsGravity.Button" variant="secondary" size="md" on-click="{{panelClose}}">Close</x-import></div>
+</div>
+</sc-if>
+
+<!-- POST ADDENDUM (Edit Mode). Highly controlled: every planholder is notified and the bid deadline moves out 7 days. Apply holds it as Pending release; it is released with Save (legacy: Done, then Save Bid and Publish). -->
+<sc-if value="{{isPostPanel}}" hint-placeholder-val="{{false}}">
+<div class="ae-panel-body" data-scroll="form">
+<x-import component-from-global-scope="PlanetbidsGravity.Alert" variant="attention" heading="Releasing an addendum has consequences" text="{{postWarn}}"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Addendum number" read-only="{{yes}}" value="{{post.numText}}"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Input" label="Title" required="{{yes}}" value="{{post.title}}" on-change="{{post.setTitle}}" status="{{post.titleErr}}" autocomplete="off"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Field" required="{{yes}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Field.Label">Description</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Field.Textarea" value="{{post.desc}}" on-change="{{post.setDesc}}" rows="{{six}}"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Field.HelpText">Grows as you type. Vendors see this text with the addendum.</x-import>
+</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.FileUpload" allow-multiple="{{yes}}" browse-text="Browse Files" drop-hint-text="or drag and drop attachments here" description="Addendum attachments" files="{{post.files}}" on-files-added="{{post.addFiles}}" on-file-removed="{{post.removeFile}}" disable-preview="{{yes}}"></x-import>
+</div>
+<div class="ae-panel-foot">
+<div class="ae-foot-right">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="secondary" size="md" on-click="{{panelClose}}">Cancel</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="primary" size="md" on-click="{{post.apply}}">Apply</x-import>
+</div>
+</div>
+</sc-if>
+</div>
+</div>
+
+<!-- Confirm: Recall (Edit Mode; takes effect on Save). -->
+<sc-if value="{{recallOpen}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Modal" is-open="{{yes}}" on-close="{{recallKeep}}" display-close-icon="{{yes}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Header" title="{{recallTitle}}" subtitle="Takes effect when you choose Save"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Body">
+<ul class="ae-mlist"><li>Prospective bidders with the appropriate status receive an Addenda Recall Notice.</li><li>The addendum is no longer visible to the public and no longer needs acknowledgment.</li><li>The addendum number can be used again.</li></ul>
+</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Footer">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="negative-outline" size="md" on-click="{{recallConfirm}}">Recall Addendum</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="secondary" size="md" on-click="{{recallKeep}}">Keep Addendum</x-import>
+</x-import>
+</x-import>
+</sc-if>
+
+<!-- Confirm: Send Reminder (Read Only; sends immediately). -->
+<sc-if value="{{reminderOpen}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Modal" is-open="{{yes}}" on-close="{{reminderCancel}}" display-close-icon="{{yes}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Header" title="Send Reminder" subtitle="Addenda Reminder email"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Body">
+<p style="margin: 0 0 var(--Space-S)">{{reminderText}}</p>
+<ul class="ae-mlist"><sc-for list="{{reminderNames}}" as="n" hint-placeholder-count="3"><li>{{n}}</li></sc-for></ul>
+</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Footer">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="secondary" size="md" on-click="{{reminderCancel}}">Cancel</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="primary" size="md" on-click="{{reminderSend}}">Send Reminder</x-import>
+</x-import>
+</x-import>
+</sc-if>
+
+<!-- Dirty Navigation Modal: closing Post Addendum with unapplied changes. -->
+<sc-if value="{{dirtyOpen}}" hint-placeholder-val="{{false}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Modal" is-open="{{yes}}" on-close="{{dirtyStay}}" display-close-icon="{{yes}}">
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Header" title="Unsaved Changes" subtitle="Post Addendum"></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Body"><p style="margin: 0">This addendum has not been applied. Discard it, or keep editing.</p></x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Modal.Footer">
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="negative-outline" size="md" on-click="{{dirtyDiscard}}">Discard Changes</x-import>
+<x-import component-from-global-scope="PlanetbidsGravity.Button" variant="primary" size="md" on-click="{{dirtyStay}}">Keep Editing</x-import>
+</x-import>
+</x-import>
+</sc-if>
+
+<div aria-live="polite" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">{{liveMsg}}</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;navOverlayInitial&quot;:{&quot;editor&quot;:null},&quot;startEditing&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;States&quot;},&quot;panel&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;&quot;,&quot;options&quot;:[&quot;&quot;,&quot;ack&quot;,&quot;post&quot;],&quot;section&quot;:&quot;States&quot;},&quot;sample&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;default&quot;:&quot;&quot;,&quot;options&quot;:[&quot;&quot;,&quot;recallPending&quot;,&quot;search&quot;,&quot;filtered&quot;,&quot;reminder&quot;],&quot;section&quot;:&quot;States&quot;},&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:960}}">
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    const p = props || {};
+    const d = this._sample();
+    if (p.sample === 'recallPending') d.addenda = d.addenda.map((x) => (x.id === 'a1' ? { ...x, state: 'recallPending' } : x));
+    this.state = { navOpen: this._navPrefRead() !== 'hidden', navOverlay: !!p.navOverlayInitial, w: 1440, liveMsg: '',
+      editing: !!(p.startEditing || p.panel === 'post' || p.sample === 'recallPending'), d,
+      selId: p.sample === 'recallPending' ? 'a1' : 'a2', collapsedPanel: 'first', sort: { key: 'date', dir: 'descending' },
+      query: p.sample === 'search' ? 'bid form' : '', filters: { kind: p.sample === 'filtered' ? { addendum: true } : {}, status: {}, ack: p.sample === 'filtered' ? { missing: true } : {}, t_vb: {}, t_so: {}, t_ad: {}, t_oc: {} },
+      panel: p.panel === 'post' ? p.panel : null, view: p.view === 'ack' || p.panel === 'ack' ? 'ack' : 'list', ackQuery: '', ackF: { ack: {}, prebid: {}, add: {} }, ackSort: { key: 'missing', dir: 'ascending' }, post: { title: '', desc: '', files: [], err: false },
+      recallOpen: false, recallId: null, reminderOpen: p.sample === 'reminder', dirtyOpen: false };
+    this._snapshot = d;
+    // Remembered view (Kenyon 11/25/2026; view added 11/30/2026): this page restores the user's last view (Addenda & Emails / Acknowledgments) and filter settings from localStorage. No saved views.
+    { const sv = (p.sample || false) ? null : this._viewRead();
+      if (sv) { if (sv.filters && typeof sv.filters === 'object') this.state.filters = { ...(this.state.filters || {}), ...sv.filters }; if (sv.ackF && typeof sv.ackF === 'object') this.state.ackF = { ...(this.state.ackF || {}), ...sv.ackF }; if (!p.view && !p.panel && (sv.view === 'ack' || sv.view === 'list')) this.state.view = sv.view; } }
+  }
+  // Scope (Kenyon 11/25/2026): per signed-in user + screen, common to all solicitations; not shared across users or machines. Prototype has no sign-in, so the user segment is a placeholder.
+  _viewKey() { return 'pb-sol-view:[userId]:addenda-emails'; }
+  _viewRead() { try { const v = JSON.parse(localStorage.getItem(this._viewKey()) || 'null'); return v && typeof v === 'object' ? v : null; } catch (e) { return null; } }
+  _viewSave() { try { const j = JSON.stringify({ view: this.state.view === 'ack' ? 'ack' : 'list', filters: this.state.filters || {}, ackF: this.state.ackF || {} }); if (j !== this._viewLast) { this._viewLast = j; localStorage.setItem(this._viewKey(), j); } } catch (e) {} }
+  // ---- Responsive shell (Header, Title Bar, Tool Bar, Side Nav). Identical block on every Solicitation detail page. ----
+  // Tiers: Widescreen >=1440, Desktop 1024-1439, Tablet 768-1023, Phone <768 (Gravity Responsive Standards).
+  componentDidUpdate() { this._viewSave(); }
+  componentDidMount() {
+    this._navSync();
+    if (this._root && typeof ResizeObserver !== 'undefined') {
+      this._ro = new ResizeObserver((entries) => {
+        const w = Math.round(entries[0].contentRect.width);
+        if (!w) return;
+        if (!this._measured) { this._measured = true; this.setState({ w }); return; }
+        const prevDesk = this._deskTier(this._tierOf(this.state.w));
+        const nowDesk = this._deskTier(this._tierOf(w));
+        // Crossing Desktop -> Tablet hides the Side Nav; Tablet -> Desktop applies the remembered Desktop choice (navOpen).
+        if (prevDesk !== nowDesk) this.setState({ w, navOverlay: false });
+        else if (w !== this.state.w) this.setState({ w });
+      });
+      this._ro.observe(this._root);
+    }
+  }
+    // Side Nav show/hide (Desktop) persists across every Solicitation Details page for the whole session (Kenyon 11/16/2026).
+  // Stored in sessionStorage and in window.name (survives same-tab page loads even where sessionStorage is blocked), and broadcast so
+  // pages already open in other frames (canvas artboards) follow the change. Tablet/Phone overlay state is not persisted (hidden by default).
+  _navPrefRead() { try { const v = sessionStorage.getItem('pb-sol-sidenav'); if (v) return v; } catch (e) {} try { const m = /pbSolNav=(shown|hidden)/.exec(window.name || ''); if (m) return m[1]; } catch (e) {} return null; }
+  _navPrefWrite(v) { try { sessionStorage.setItem('pb-sol-sidenav', v); } catch (e) {} try { window.name = (window.name || '').replace(/pbSolNav=(shown|hidden);?/g, '') + 'pbSolNav=' + v + ';'; } catch (e) {} try { if (this._navBc) this._navBc.postMessage(v); } catch (e) {} }
+  _navSync() {
+    const v = this._navPrefRead(); if (v && (v !== 'hidden') !== this.state.navOpen) this.setState({ navOpen: v !== 'hidden' });
+    if (!this._navBc && typeof BroadcastChannel !== 'undefined') { try { this._navBc = new BroadcastChannel('pb-sol-sidenav'); this._navBc.onmessage = (ev) => { if (ev && (ev.data === 'shown' || ev.data === 'hidden')) this.setState({ navOpen: ev.data === 'shown' }); }; } catch (e) {} }
+    if (!this._navFocus) { this._navFocus = () => { const x = this._navPrefRead(); if (x && (x === 'shown') !== this.state.navOpen) this.setState({ navOpen: x === 'shown' }); }; try { window.addEventListener('focus', this._navFocus); window.addEventListener('pageshow', this._navFocus); } catch (e) {} }
+  }
+  componentWillUnmount() { if (this._navBc) { try { this._navBc.close(); } catch (e) {} } if (this._navFocus) { try { window.removeEventListener('focus', this._navFocus); window.removeEventListener('pageshow', this._navFocus); } catch (e) {} } if (this._ro) this._ro.disconnect(); }
+  _tierOf(w) { return w >= 1440 ? 'widescreen' : w >= 1024 ? 'desktop' : w >= 768 ? 'tablet' : 'phone'; }
+  _deskTier(t) { return t === 'widescreen' || t === 'desktop'; }
+  _q(sel) { return this._root ? this._root.querySelector(sel) : null; }
+  _toggleNav() {
+    if (this._deskTier(this._tierOf(this.state.w))) {
+      // Desktop show/hide is remembered for the session.
+      const open = !this.state.navOpen;
+      this._navPrefWrite(open ? 'shown' : 'hidden');
+      this.setState({ navOpen: open, liveMsg: open ? 'Side navigation shown' : 'Side navigation hidden' });
+    } else if (this.state.navOverlay) {
+      this._closeOverlay(true);
+    } else {
+      this.setState({ navOverlay: true, liveMsg: 'Side navigation opened' });
+      setTimeout(() => { const el = this._q('#solicitation-side-nav a[aria-selected="true"]') || this._q('#solicitation-side-nav a'); if (el) el.focus(); }, 0);
+    }
+  }
+  _closeOverlay(returnFocus) {
+    if (!this.state.navOverlay) return;
+    this.setState({ navOverlay: false, liveMsg: 'Side navigation closed' });
+    if (returnFocus) setTimeout(() => { const t = this._q('[aria-controls="solicitation-side-nav"]'); if (t) t.focus(); }, 0);
+  }
+  _overlayKey(e) {
+    if (this._deskTier(this._tierOf(this.state.w)) || !this.state.navOverlay) return;
+    if (e.key === 'Escape') { e.preventDefault(); this._closeOverlay(true); return; }
+    if (e.key === 'Tab') {
+      // Modal overlay: keep focus inside the Side Nav while it is open.
+      const f = Array.from(e.currentTarget.querySelectorAll('a[href]:not([tabindex="-1"]), button:not([disabled]), [tabindex="0"]'));
+      if (!f.length) { e.preventDefault(); return; }
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  }
+  shellVals() {
+    const tier = this._tierOf(this.state.w || 1440);
+    const desk = this._deskTier(tier);
+    const open = desk ? this.state.navOpen : !!this.state.navOverlay;
+    if (!this._rootRef) this._rootRef = (el) => { this._root = el; };
+    return {
+      tier, rootRef: this._rootRef,
+      navOpen: open, navMode: desk ? 'desk' : 'overlay', navOpenAttr: open ? 'true' : 'false',
+      mainInert: !desk && open ? '' : undefined,
+      mainPad: tier === 'phone' ? 'var(--Space-L)' : 'var(--Space-XL)',
+      toggleNav: () => this._toggleNav(),
+      closeNav: () => this._closeOverlay(false),
+      scrimClose: () => this._closeOverlay(true),
+      overlayKey: (e) => this._overlayKey(e)
+    };
+  }
+  _reduce() { return typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; }
+  // ---- Placeholder data (neutral: example.com addresses, sample vendor names; no real agency or vendor data) ----
+  _vendors() {
+    const v = (id, name, status, prebid) => ({ id, name, status, prebid, email: 'contact' + id.slice(1) + '@example.com' });
+    return [v('v1', 'Sample Vendor 1001', 'bidder', true), v('v2', 'Sample Vendor 1002', 'bidder', false), v('v3', 'Sample Vendor 1006', 'bidder', true),
+      v('v4', 'Sample Vendor 1011', 'undecided', false), v('v5', 'Sample Vendor 1020', 'bidder', false), v('v6', 'Sample Vendor 1004', 'nocomm', false),
+      // Planholders who joined after the addenda (sample data so one email shows more than 5 recipients); not in the addenda acknowledgment set.
+      ...[1031, 1032, 1035, 1040, 1044, 1047, 1052].map((n, i) => ({ ...v('v' + (7 + i), 'Sample Vendor ' + n, 'undecided', false), lateJoin: true }))];
+  }
+  _rcpt(ids) { const all = this._vendors(); return ids.map((id) => all.find((x) => x.id === id)).filter(Boolean).map((x) => ({ name: x.name, email: x.email })); }
+  _sample() {
+    const notify = ['v1', 'v2', 'v3', 'v4', 'v5'];
+    const SOL = '[Solicitation name] (RFQ-00-000)';
+    const addenda = [
+      { id: 'a1', num: 1, title: 'Q and A Set 1', desc: 'Q and A Set 1 has been released for this solicitation.', attachments: ['QA_Set_1.pdf'], released: '11/05/2026', state: 'released',
+        acks: { v1: '11/06/2026 9:12 AM PT', v2: '11/06/2026 2:47 PM PT', v3: '11/07/2026 10:05 AM PT', v4: null, v5: '11/09/2026 4:31 PM PT' },
+        emails: [
+          { id: 'e1', type: 'Addenda Notice', sent: '11/05/2026 4:40 PM PT', ts: 202611051640, subject: 'Addendum Issued for ' + SOL + ', with a submission due date of 11/20/2026 3:00 PM PT', recipients: this._rcpt(notify), body: 'This is a notification that a new addendum has been issued for ' + SOL + ', with a submission due date of 11/20/2026 3:00 PM PT.', publicPosted: false, attachments: [] }
+        ] },
+      { id: 'a2', num: 2, title: 'Revised Bid Form and site walk clarification', desc: 'Replaces the Bid Form (Bid_Form.docx) with Bid_Form_Rev1.docx. Line 4 quantity changes from 40 to 44.\nThe site walk is limited to the main building; the annex is not part of this scope.', attachments: ['Bid_Form_Rev1.docx', 'Site_Walk_Notes.pdf'], released: '11/12/2026', state: 'released',
+        acks: { v1: '11/13/2026 8:40 AM PT', v2: null, v3: '11/13/2026 1:18 PM PT', v4: null, v5: null },
+        emails: [
+          { id: 'e3', type: 'Addenda Notice', sent: '11/12/2026 10:15 AM PT', ts: 202611121015, subject: 'Addendum Issued for ' + SOL + ', with a submission due date of 11/27/2026 3:00 PM PT', recipients: this._rcpt(notify), body: 'This is a notification that a new addendum has been issued for ' + SOL + ', with a submission due date of 11/27/2026 3:00 PM PT. The due date was extended 7 days.', publicPosted: false, attachments: [] },
+          { id: 'e4', type: 'Addenda Reminder', sent: '11/14/2026 9:00 AM PT', ts: 202611140900, subject: 'Reminder: please acknowledge all addenda for ' + SOL, recipients: this._rcpt(['v2', 'v5']), body: 'Our records show you have not acknowledged all addenda for ' + SOL + '. Please sign in to the Vendor Portal and acknowledge each addendum before you submit.', publicPosted: false, attachments: [] }
+        ] }
+    ];
+    const emails = [
+      { id: 'e5', kind: 'email', type: 'Pre-Bid Meeting Reminder', sent: '11/03/2026 8:00 AM PT', ts: 202611030800, subject: 'Pre-Bid Meeting Reminder for ' + SOL, recipients: this._rcpt(['v1', 'v2', 'v3', 'v5']), body: 'This is a reminder of the pre-bid meeting for ' + SOL + ' on 11/04/2026 at 10:00 AM PT.', publicPosted: false, attachments: [] },
+      { id: 'e6', kind: 'email', type: 'Prospective Bidder (custom)', sent: '11/10/2026 2:30 PM PT', ts: 202611101430, subject: 'Parking for the site walk', recipients: this._rcpt(this._vendors().filter((x) => x.status !== 'nocomm').map((x) => x.id)), body: 'Visitor parking for the site walk is in Lot B. Please check in at the front desk.', publicPosted: true, attachments: [] },
+      { id: 'e7', kind: 'email', type: 'Award Notice', sent: '11/16/2026 8:44 AM PT', ts: 202611160844, subject: 'Attention All Bidders: Notice of Intent to Award regarding ' + SOL, recipients: this._rcpt(['v1', 'v2', 'v3', 'v5']), body: 'This is a notice of intent to award ' + SOL + '. See the Vendor Portal for details.', publicPosted: true, attachments: [] }
+    ];
+    return { addenda, emails };
+  }
+  _types() {
+    return [
+      { key: 'vb', label: 'Vendor and bidder messages', items: ['Vendor Notification (custom)', 'Prospective Bidder (custom)', 'Bidder (custom)', 'Bidder (select)'] },
+      { key: 'so', label: 'Solicitation', items: ['Solicitation Edit Notice', 'File Recall Notice', 'Pre-Bid Meeting Reminder', 'Solicitation Closing Reminder', 'Q&A Notice'] },
+      { key: 'ad', label: 'Addenda', items: ['Addenda Notice', 'Addenda Reminder', 'Addenda Recall Notice'] },
+      { key: 'oc', label: 'Outcome', items: ['Non-bidder Status Survey', 'Requested Business Documents', 'Award Notice'] }
+    ];
+  }
+  _now() { const t = new Date(); let h = t.getHours(); const ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12; const mm = String(t.getMinutes()).padStart(2, '0'); const d = String(t.getMonth() + 1).padStart(2, '0') + '/' + String(t.getDate()).padStart(2, '0') + '/' + t.getFullYear(); return { date: d, text: d + ' ' + h + ':' + mm + ' ' + ap + ' PT', ts: Number(String(t.getFullYear()) + String(t.getMonth() + 1).padStart(2, '0') + String(t.getDate()).padStart(2, '0') + String(t.getHours()).padStart(2, '0') + mm) }; }
+  _dateKey(d) { return Number(d.slice(6) + d.slice(0, 2) + d.slice(3, 5)); }
+  _seg(text, q) {
+    const t = String(text || ''); if (!q) return [{ t, hit: false, plain: true }];
+    const out = []; const lo = t.toLowerCase(); let i = 0;
+    while (i < t.length) { const j = lo.indexOf(q, i); if (j < 0) { out.push({ t: t.slice(i), hit: false, plain: true }); break; } if (j > i) out.push({ t: t.slice(i, j), hit: false, plain: true }); out.push({ t: t.slice(j, j + q.length), hit: true, plain: false }); i = j + q.length; }
+    return out.length ? out : [{ t: '', hit: false, plain: true }];
+  }
+  _ackRequired() { return this._vendors().filter((v) => v.status !== 'nocomm' && !v.lateJoin); }
+  _missing(d) {
+    // Send Reminder targets Prospective Bidders in Bidder status who have not acknowledged ALL issued (released) addenda.
+    const live = d.addenda.filter((a) => a.state === 'released' || a.state === 'recallPending');
+    return this._vendors().filter((v) => v.status === 'bidder' && live.some((a) => !a.acks[v.id]));
+  }
+  _close(force) {
+    if (!force && this.state.panel === 'post' && (this.state.post.title || this.state.post.desc || this.state.post.files.length)) { this.setState({ dirtyOpen: true }); return; }
+    const was = this.state.panel;
+    this.setState({ panel: null, dirtyOpen: false, liveMsg: 'Panel closed' });
+    if (was === 'rcpt') { this._focus('article[data-email="' + this._rcptReturn + '"] .ae-rcpt button', 0); return; }
+    this._focus(was === 'post' ? '[data-tool="post"] button' : '[data-tool="ack"] button', 0);
+  }
+  _panelKey(e) {
+    if (this.state.dirtyOpen || this.state.reminderOpen) return;
+    if (e.key === 'Escape') { e.preventDefault(); this._close(false); return; }
+    if (e.key === 'Tab') {
+      const f = Array.from(e.currentTarget.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), textarea:not([disabled]), [tabindex="0"]')).filter((el) => el.offsetParent !== null);
+      if (!f.length) { e.preventDefault(); return; }
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  }
+  _focus(sel, delay) { setTimeout(() => { const el = this._q(sel); if (el) el.focus({ preventScroll: true }); }, delay || 0); }
+
+  renderVals() {
+    const s = this.state; const { editing, d } = s;
+    const onOff = (c) => (c && typeof c === 'object' && 'target' in c ? !!c.target.checked : !!c);
+    const val = (e) => (e && e.target ? e.target.value : e);
+    const tier = this._tierOf(s.w || 1440); const desk = this._deskTier(tier);
+    const q = s.query.trim().toLowerCase();
+    const req = this._ackRequired();
+    const chipOf = { released: null, pending: { text: 'Pending release', dot: 'var(--Icon-Attention)' }, recallPending: { text: 'Recall pending', dot: 'var(--Icon-Warning)' }, recalled: { text: 'Recalled', dot: 'var(--Icon-Secondary)' } };
+    const chipProps = (c) => ({ style: { background: 'transparent', backgroundColor: 'transparent', borderColor: 'transparent', '--chip-dot': c.dot } });
+
+    // ---- Items: one per addendum (with its emails) and one per standalone email ----
+    const items = [
+      ...d.addenda.map((a) => {
+        const ackable = a.state === 'released' || a.state === 'recallPending';
+        const acked = req.filter((v) => a.acks[v.id]).length;
+        const notice = a.emails.find((m) => m.type === 'Addenda Notice');
+        return { id: a.id, kind: 'addendum', a, label: 'Addendum ' + a.num, title: a.title, dateKey: notice ? notice.ts : a.released ? this._dateKey(a.released) * 10000 : 999999999999, dateText: notice ? notice.sent : (a.released || 'Not released'),
+          emails: a.emails, rcptCount: notice ? notice.recipients.length : 0, ackVal: ackable ? acked / Math.max(1, req.length) : -1, ackText: ackable ? acked + ' of ' + req.length : '—',
+          chip: chipOf[a.state], hay: [a.title, a.desc, ...(a.attachments || []), ...a.emails.flatMap((m) => [m.subject, m.body, ...m.recipients.map((r) => r.name)])].join(' ').toLowerCase(),
+          types: a.emails.map((m) => m.type), missing: ackable && acked < req.length };
+      }),
+      ...d.emails.map((m) => ({ id: m.id, kind: 'email', m, label: m.type, title: m.subject, dateKey: m.ts, dateText: m.sent, emails: [m], rcptCount: m.recipients.length, ackVal: -2, ackText: '—',
+        chip: null, hay: [m.subject, m.body, ...m.recipients.map((r) => r.name)].join(' ').toLowerCase(), types: [m.type], missing: false }))
+    ];
+    // ---- Filter (OR within a group, AND across groups) and search ----
+    const F = s.filters; const has = (g) => Object.keys(F[g] || {}).some((k) => F[g][k]);
+    const typeOn = this._types().some((g) => has('t_' + g.key));
+    const typeSel = new Set(this._types().flatMap((g) => Object.keys(F['t_' + g.key] || {}).filter((k) => F['t_' + g.key][k])));
+    let list = items.filter((it) => {
+      if (q && !it.hay.includes(q)) return false;
+      if (has('kind') && !F.kind[it.kind]) return false;
+      if (typeOn && !it.types.some((t) => typeSel.has(t))) return false;
+      if (has('status')) { if (it.kind !== 'addendum') return false; const st = it.a.state === 'recalled' ? 'recalled' : 'released'; if (!F.status[st]) return false; }
+      if (has('ack')) { if (it.kind !== 'addendum' || it.ackVal < 0) return false; if (!((F.ack.complete && !it.missing) || (F.ack.missing && it.missing))) return false; }
+      return true;
+    });
+    const sk = s.sort.key, dir = s.sort.dir === 'ascending' ? 1 : -1;
+    const cmp = { date: (a, b) => a.dateKey - b.dateKey, comm: (a, b) => (a.label + a.title).localeCompare(b.label + b.title, 'en', { numeric: true }), ack: (a, b) => a.ackVal - b.ackVal };
+    list.sort((a, b) => cmp[sk](a, b) * dir || b.dateKey - a.dateKey);
+    const selId = list.some((x) => x.id === s.selId) ? s.selId : (list[0] ? list[0].id : null);
+    const select = (id) => this.setState({ selId: id, collapsedPanel: 'second', liveMsg: 'Showing ' + (list.find((x) => x.id === id) || {}).label });
+    const rows = list.map((it, ri) => ({ ...it, alt: ri % 2 === 1 ? 'true' : 'false', selected: it.id === selId, current: it.id === selId ? 'true' : undefined, hasChip: !!it.chip, chipText: it.chip ? it.chip.text : '', chipAria: it.chip ? 'Status: ' + it.chip.text : '',
+      chip: it.chip ? chipProps(it.chip) : {}, hasEmailCount: it.kind === 'addendum', emailCount: it.emails.length + (it.emails.length === 1 ? ' email' : ' emails'), select: () => select(it.id) }));
+    const sortBy = {}, sortAria = {}; const names = { date: 'Date', comm: 'Communication', ack: 'Acknowledged' };
+    Object.keys(names).forEach((k) => { sortAria[k] = sk === k ? s.sort.dir : 'none'; sortBy[k] = () => { const nd = sk === k && s.sort.dir === 'descending' ? 'ascending' : (sk === k ? 'descending' : (k === 'date' ? 'descending' : 'ascending')); this.setState({ sort: { key: k, dir: nd }, liveMsg: 'Sorted by ' + names[k] + ', ' + nd }); }; });
+
+    // ---- Detail ----
+    const it = list.find((x) => x.id === selId);
+    let det = {};
+    if (it) {
+      const isA = it.kind === 'addendum'; const a = it.a;
+      const emails = it.emails.slice().sort((x, y) => y.ts - x.ts).map((m) => ({ ...m, aria: m.type + ', sent ' + m.sent, publicText: m.publicPosted ? 'Posted on Vendor Portal' : 'Not posted publicly',
+        subjSeg: this._seg(m.subject, q), bodySeg: this._seg(m.body, q), rcptSummary: 'Sent to ' + m.recipients.length.toLocaleString('en-US') + (m.recipients.length === 1 ? ' recipient' : ' recipients'), rcptFew: m.recipients.length <= 5, rcptMany: m.recipients.length > 5, rcptAria: 'View the ' + m.recipients.length + ' recipients of ' + m.type + ', sent ' + m.sent,
+        viewRcpt: () => { this._rcptReturn = m.id; this.setState({ panel: 'rcpt', rcptId: m.id, rcptQuery: '', liveMsg: 'Recipients opened' }); this._focus('#ae-panel input', this._reduce() ? 0 : 300); },
+        hasAttach: (m.attachments || []).length > 0, attachments: (m.attachments || []).map((n) => ({ name: n, open: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ liveMsg: 'Open ' + n + ' (prototype)' }); } })) }));
+      const ackable = isA && (a.state === 'released' || a.state === 'recallPending');
+      det = {
+        isAddendum: isA, kindLabel: isA ? 'Addendum ' + a.num + ':' : it.label + ':', titleSeg: this._seg(it.title, q),
+        hasChip: !!it.chip, chip: it.chip ? chipProps(it.chip) : {}, chipText: it.chip ? it.chip.text : '', chipAria: it.chip ? 'Status: ' + it.chip.text : '',
+        metaText: isA ? (a.released ? 'Released ' + a.released : 'Released when you choose Save') : 'Sent ' + it.m.sent,
+        canAck: isA && ackable, canRecall: isA && editing && a.state === 'released', canUndoRecall: isA && editing && a.state === 'recallPending', canRemovePending: isA && editing && a.state === 'pending',
+        recall: () => this.setState({ recallOpen: true, recallId: a.id }),
+        undoRecall: () => this.setState({ d: { ...d, addenda: d.addenda.map((x) => (x.id === a.id ? { ...x, state: 'released' } : x)) }, liveMsg: 'Recall undone for Addendum ' + a.num }),
+        removePending: () => this.setState({ d: { ...d, addenda: d.addenda.filter((x) => x.id !== a.id) }, selId: null, liveMsg: 'Pending addendum removed' }),
+        hasNote: isA && a.state !== 'released', noteVariant: a && a.state === 'pending' ? 'attention' : 'warning',
+        noteHeading: !isA ? '' : a.state === 'pending' ? 'Pending release' : a.state === 'recallPending' ? 'Recall pending' : 'Recalled',
+        noteText: !isA ? '' : a.state === 'pending' ? 'Released when you choose Save: every planholder is notified and the bid due date moves out 7 days.' : a.state === 'recallPending' ? 'Recalled when you choose Save. Cancel keeps the addendum.' : 'No longer visible to the public and no longer needs acknowledgment. Its number can be used again.',
+        descSeg: isA ? this._seg(a.desc, q) : [], hasAttach: isA && (a.attachments || []).length > 0,
+        attachments: isA ? (a.attachments || []).map((n) => ({ name: n, open: (e) => { if (e && e.preventDefault) e.preventDefault(); this.setState({ liveMsg: 'Open ' + n + ' (prototype)' }); } })) : [],
+        ackSummary: isA ? (ackable ? req.filter((v) => a.acks[v.id]).length + ' of ' + req.length + ' prospective bidders acknowledged' : a.state === 'recalled' ? 'Acknowledgment no longer required.' : 'Acknowledgments start once released.') : '',
+        emailsHeading: isA ? 'Emails (' + emails.length + ')' : 'Email', emails, noEmails: emails.length === 0, noEmailsText: 'The Addenda Notice is sent when the addendum is released.'
+      };
+    }
+
+    // ---- Tool Bar ----
+    const missing = this._missing(d);
+    const askReminder = () => this.setState({ reminderOpen: true });
+    const openAck = (e) => { this._ackReturn = e && e.currentTarget && e.currentTarget.closest && e.currentTarget.closest('.ae-detail') ? 'detail' : 'tool'; this.setState({ view: 'ack', panel: null, liveMsg: 'Addenda Acknowledgments opened' }); this._focus('#tabpanel-addenda-emails-ack [data-testid="gravity-table-wrapper"]', 0); };
+    const nextNum = Math.max(0, ...d.addenda.filter((x) => x.state !== 'recalled').map((x) => x.num)) + 1;
+    const toolbarTools = editing ? [
+      { key: 'post', type: 'button', label: 'Post Addendum', icon: 'plus', keep: 7, haspopup: 'dialog', controls: 'ae-panel', expanded: s.panel === 'post',
+        onClick: () => { this.setState({ panel: 'post', post: { title: '', desc: '', files: [], err: false }, liveMsg: 'Post Addendum opened' }); this._focus('#ae-panel input:not([readonly])', this._reduce() ? 0 : 300); } }
+    ] : [
+      { key: 'remind', type: 'button', label: 'Send Reminder', icon: 'mail', keep: 7, onClick: askReminder }
+    ];
+    const tog = (g, k) => (c) => this.setState({ filters: { ...this.state.filters, [g]: { ...(this.state.filters[g] || {}), [k]: c } } });
+    // Option counts (Filter by menu shows "Label (n)"): rows in the whole list, before search and filters.
+    const fCountOf = (g, k) => items.filter((it) => g === 'kind' ? it.kind === k
+      : g.startsWith('t_') ? it.types.includes(k)
+      : g === 'status' ? it.kind === 'addendum' && (k === 'recalled' ? it.a.state === 'recalled' : it.a.state !== 'recalled')
+      : g === 'ack' ? it.kind === 'addendum' && it.ackVal >= 0 && (k === 'missing' ? it.missing : !it.missing) : false).length;
+    const groups = [
+      { key: 'kind', label: 'Kind', items: [{ key: 'addendum', label: 'Addenda' }, { key: 'email', label: 'Emails' }] },
+      ...this._types().map((g) => ({ key: 't_' + g.key, label: 'Email type: ' + g.label, items: g.items.map((t) => ({ key: t, label: t })) })),
+      { key: 'status', label: 'Addendum status', items: [{ key: 'released', label: 'Released' }, { key: 'recalled', label: 'Recalled' }] },
+      { key: 'ack', label: 'Acknowledgment', items: [{ key: 'complete', label: 'All acknowledged' }, { key: 'missing', label: 'Missing acknowledgments' }] }
+    ].map((g) => ({ ...g, items: g.items.map((x) => ({ ...x, count: fCountOf(g.key, x.key), checked: !!(F[g.key] || {})[x.key], onToggle: tog(g.key, x.key) })) }));
+    const fCount = Object.keys(F).reduce((n, g) => n + Object.keys(F[g]).filter((k) => F[g][k]).length, 0);
+
+    // ---- Recipients Panel ----
+    const rcptMail = s.panel === 'rcpt' ? [...d.emails, ...d.addenda.flatMap((a) => a.emails)].find((m) => m.id === s.rcptId) : null;
+    const rq = (s.rcptQuery || '').trim().toLowerCase();
+    const rcptRows = (rcptMail ? rcptMail.recipients.filter((r) => !rq || (r.name + ' ' + r.email).toLowerCase().includes(rq)) : []).map((r, i) => ({ ...r, alt: i % 2 === 1 ? 'true' : 'false' }));
+
+    // ---- Acknowledgments page ----
+    const live = d.addenda.filter((a) => a.state === 'released' || a.state === 'recallPending').sort((x, y) => x.num - y.num);
+    const AF = s.ackF; const aOn = (g) => Object.keys(AF[g] || {}).some((k) => AF[g][k]);
+    const cols = aOn('add') ? live.filter((a) => AF.add[a.id]) : live;
+    const aq = s.ackQuery.trim().toLowerCase();
+    const missOf = (v) => cols.some((a) => !a.acks[v.id]);
+    const ackKey = (t) => t ? Number(t.slice(6, 10) + t.slice(0, 2) + t.slice(3, 5)) * 10000 + ((Number(t.split(' ')[1].split(':')[0]) % 12) + (t.indexOf('PM') > 0 ? 12 : 0)) * 100 + Number(t.split(':')[1].slice(0, 2)) : 0;
+    let ackList = req.filter((v) => (!aq || v.name.toLowerCase().includes(aq))
+      && (!aOn('ack') || (AF.ack.missing && missOf(v)) || (AF.ack.complete && !missOf(v)))
+      && (!aOn('prebid') || (AF.prebid.yes && v.prebid) || (AF.prebid.no && !v.prebid)));
+    const ak = s.ackSort.key, adir = s.ackSort.dir === 'ascending' ? 1 : -1;
+    const byName = (x, y) => x.name.localeCompare(y.name, 'en', { numeric: true });
+    ackList = ackList.slice().sort((x, y) => {
+      if (ak === 'missing') return (missOf(y) - missOf(x)) || byName(x, y);
+      if (ak === 'vendor') return byName(x, y) * adir;
+      if (ak === 'prebid') return ((x.prebid - y.prebid) * adir) || byName(x, y);
+      const a = live.find((z) => z.id === ak); if (!a) return byName(x, y);
+      return ((ackKey(x && a.acks[x.id]) || 0) - (ackKey(a.acks[y.id]) || 0)) * adir || byName(x, y);
+    });
+    const ackRows = ackList.map((v, ri) => ({ alt: ri % 2 === 1 ? 'true' : 'false', name: v.name, prebid: !!v.prebid, noPrebid: !v.prebid,
+      cells: cols.map((a) => ({ yes: !!a.acks[v.id], no: !a.acks[v.id], when: a.acks[v.id] || '' })) }));
+    const ackSortTo = (key) => () => this.setState((st) => ({ ackSort: { key, dir: st.ackSort.key === key && st.ackSort.dir === 'ascending' ? 'descending' : 'ascending' }, liveMsg: 'Sorted' }));
+    const ackAria = (key) => (s.ackSort.key === key ? s.ackSort.dir : 'none');
+    const ackTog = (g, k) => (c) => this.setState({ ackF: { ...this.state.ackF, [g]: { ...(this.state.ackF[g] || {}), [k]: c } } });
+    const ackCount = (g, k) => req.filter((v) => g === 'ack' ? (k === 'missing' ? missOf(v) : !missOf(v)) : g === 'prebid' ? (k === 'yes' ? v.prebid : !v.prebid) : !live.find((a) => a.id === k).acks[v.id]).length;
+    const ackGroups = [
+      { key: 'ack', label: 'Acknowledgment', items: [{ key: 'complete', label: 'All acknowledged' }, { key: 'missing', label: 'Missing any' }] },
+      { key: 'prebid', label: 'Pre-Bid Meeting', items: [{ key: 'yes', label: 'Attended' }, { key: 'no', label: 'Not attended' }] },
+      { key: 'add', label: 'Addendum (columns shown)', items: live.map((a) => ({ key: a.id, label: 'Addendum ' + a.num })) }
+    ].map((g) => ({ ...g, items: g.items.map((x) => ({ ...x, count: g.key === 'add' ? null : ackCount(g.key, x.key), checked: !!(AF[g.key] || {})[x.key], onToggle: ackTog(g.key, x.key) })) }));
+    const ackFCount = Object.keys(AF).reduce((n, g) => n + Object.keys(AF[g]).filter((k) => AF[g][k]).length, 0);
+
+    // ---- Post Addendum ----
+    const P = s.post;
+    const post = { ...P, numText: 'Addendum ' + nextNum, titleErr: P.err && !P.title.trim() ? 'negative' : undefined,
+      setTitle: (e) => this.setState({ post: { ...this.state.post, title: val(e) } }), setDesc: (e) => this.setState({ post: { ...this.state.post, desc: val(e) } }),
+      addFiles: (fs) => this.setState({ post: { ...this.state.post, files: [...this.state.post.files, ...Array.from(fs || []).map((f, i) => ({ id: 'pf' + Date.now() + i, name: f.name, status: 'default' }))] } }),
+      removeFile: (f) => this.setState({ post: { ...this.state.post, files: this.state.post.files.filter((x) => x.id !== (f && f.id)) } }),
+      apply: () => {
+        const cur = this.state.post;
+        if (!cur.title.trim() || !cur.desc.trim()) { this.setState({ post: { ...cur, err: true }, liveMsg: 'Title and description are required.' }); return; }
+        const id = 'a' + Date.now();
+        const add = { id, num: nextNum, title: cur.title.trim(), desc: cur.desc.trim(), attachments: cur.files.map((f) => f.name), released: null, state: 'pending', acks: {}, emails: [] };
+        this.setState({ d: { ...this.state.d, addenda: [...this.state.d.addenda, add] }, panel: null, selId: id, liveMsg: 'Addendum ' + nextNum + ' is pending. It is released when you choose Save.' });
+      } };
+
+    const recallA = d.addenda.find((a) => a.id === s.recallId);
+    const panelOn = !!s.panel;
+    return {
+      // Classes on Gravity components go through dc-props: a plain class attribute on <x-import> is not forwarded (verified 11/24/2026).
+      gcls: { aeRow: { className: 'ae-row' }, aePin: { className: 'ae-pin' }, aeFill: { className: 'ae-fill' } },
+      ...this.shellVals(),
+      editing, readOnly: !editing, liveMsg: s.liveMsg, yes: true, four: 4, six: 6,
+      surface: editing ? 'var(--Surface-Edit-Mode)' : 'var(--Surface-L0)', modeAttr: editing ? 'edit' : 'read',
+      splitDefault: 46, splitMin: 320, collapseBelow: 760, panelLabels: ['Addenda & Emails', 'Details'],
+      collapsedPanel: s.collapsedPanel, setCollapsedPanel: (p) => this.setState({ collapsedPanel: p }),
+      rows, noRows: rows.length === 0, sortBy, sortAria,
+      emptyText: q || fCount ? 'No addenda or emails match these filters.' : 'No addenda or emails yet.',
+      hw: { date: { style: { width: '216px' } }, rcpt: { style: { width: '112px' } }, ack: { style: { width: '156px' } } },
+      tableProps: { style: { minWidth: (120 + 220 + 112 + 148) + 'px' } },
+      listKey: (e) => { if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return; e.preventDefault(); const i = rows.findIndex((r) => r.selected); const n = rows[Math.max(0, Math.min(rows.length - 1, i + (e.key === 'ArrowDown' ? 1 : -1)))]; if (n) { select(n.id); setTimeout(() => { const el = this._q('[data-row="' + n.id + '"]'); if (el && el.scrollIntoView) el.scrollIntoView({ block: 'nearest' }); }, 0); } },
+      hasSel: !!it, noSel: !it, d: det, openAck,
+      toolbarTools,
+      toolbarSearch: { label: 'Filter by addendum title, description, attachments, email subject, body or recipients', placeholder: 'Filter by title, subject, recipient, and more...', value: s.query, onChange: (v) => this.setState({ query: v || '' }) },
+      toolbarFilter: { count: fCount, menuLabel: 'Filter addenda and emails', summary: fCount ? 'Showing addenda and emails matching ' + fCount + (fCount === 1 ? ' filter:' : ' filters:') + '\n' + groups.map((g) => { const on = g.items.filter((x) => x.checked).map((x) => x.label); return on.length ? g.label + ': ' + on.join(', ') : ''; }).filter(Boolean).join('\n') : 'No filters applied \u2014 open to narrow the list of addenda and emails', groups, onClear: () => this.setState({ filters: { kind: {}, status: {}, ack: {}, t_vb: {}, t_so: {}, t_ad: {}, t_oc: {} }, liveMsg: 'Filters cleared' }) },
+
+      panelOpenAttr: panelOn ? 'true' : 'false', pageInert: panelOn || s.recallOpen || s.reminderOpen ? '' : undefined, panelInert: panelOn && !s.dirtyOpen && !s.reminderOpen ? undefined : '',
+      panelKey: (e) => this._panelKey(e), panelClose: () => this._close(false),
+      rcptMenuProps: { modal: false },
+      rcptItem: { onSelect: (e) => e.preventDefault(), style: { justifyContent: 'flex-start', borderRadius: 0 } },
+      rcptTriggerProps: { className: 'gravity-button-module__button___Z331g gravity-button-module__variant-text___U-4BS gravity-button-module__size-sm___IomMW',
+        style: { display: 'inline-flex', alignItems: 'center', gap: '4px', background: 'transparent', border: 'none', padding: 0, cursor: 'pointer', color: 'var(--Text-Brand)', fontFamily: 'Ubuntu, sans-serif', fontWeight: 500, fontSize: 'var(--Label-M-Semi-Bold-Size)', lineHeight: 'var(--Label-M-Semi-Bold-Line-Height)' } },
+      rcptContentProps: { align: 'start', sideOffset: 4, collisionPadding: 8, style: { width: '320px', maxWidth: '320px', padding: 0, zIndex: 50 } },
+      isAckPanel: s.panel === 'ack', isPostPanel: s.panel === 'post', isRcptPanel: s.panel === 'rcpt',
+      rcptQuery: s.rcptQuery || '', setRcptQuery: (e) => this.setState({ rcptQuery: val(e) || '' }), clearRcptQuery: () => this.setState({ rcptQuery: '' }),
+      rcptRows, rcptNoRows: rcptRows.length === 0, rcptEmptyText: 'No recipients match \u201c' + (s.rcptQuery || '').trim() + '\u201d', two: 2,
+      exportRcpt: () => this.setState({ liveMsg: 'Export Recipients (prototype: no file)' }),
+      pTitle: s.panel === 'post' ? 'Post Addendum' : s.panel === 'rcpt' ? 'Recipients' : 'Addenda Acknowledgments',
+      pSub: s.panel === 'post' ? 'New addendum for this solicitation' : s.panel === 'rcpt' ? (rcptMail ? rcptMail.type + ' \u2022 ' + rcptMail.sent + ' \u2022 ' + rcptMail.recipients.length.toLocaleString('en-US') + (rcptMail.recipients.length === 1 ? ' recipient' : ' recipients') : '') : req.length + ' prospective bidders • ' + live.length + (live.length === 1 ? ' addendum' : ' addenda'),
+      pCloseLabel: s.panel === 'post' ? 'Close Post Addendum' : s.panel === 'rcpt' ? 'Close Recipients' : 'Close Addenda Acknowledgments',
+      isListView: s.view !== 'ack', isAckView: s.view === 'ack',
+      viewLabels: ['Addenda & Emails', missing.length ? 'Acknowledgments (' + missing.length + ' missing)' : 'Acknowledgments'],
+      viewIndex: s.view === 'ack' ? 'second' : 'first',
+      // Segment width (each, equal): longest label at ~7.8px per character (14px) + 2 x 12px padding.
+      segW: (Math.ceil(Math.max('Addenda & Emails'.length, (missing.length ? 'Acknowledgments (' + missing.length + ' missing)' : 'Acknowledgments').length) * 7.8) + 24) + 'px',
+      setView: (i) => { const v = (i === 'second' || i === 1) ? 'ack' : 'list'; if (v === this.state.view) return; this.setState({ view: v, panel: v === 'ack' ? null : this.state.panel, liveMsg: v === 'ack' ? 'Acknowledgments view' : 'Addenda and Emails view' }); },
+      closeAck: () => { this.setState({ view: 'list', liveMsg: 'Back to Addenda and Emails' }); this._focus(this._ackReturn === 'detail' ? '.ae-dactions button' : '[data-tool="ack"] button', 0); },
+      ackSearch: { label: 'Filter by vendor name', placeholder: 'Filter by vendor...', value: s.ackQuery, onChange: (v) => this.setState({ ackQuery: v || '' }) },
+      ackFilter: { count: ackFCount, menuLabel: 'Filter acknowledgments', groups: ackGroups,
+        summary: ackFCount ? 'Showing prospective bidders matching ' + ackFCount + (ackFCount === 1 ? ' filter:' : ' filters:') + '\n' + ackGroups.map((g) => { const on = g.items.filter((x) => x.checked).map((x) => x.label); return on.length ? g.label + ': ' + on.join(', ') : ''; }).filter(Boolean).join('\n') : 'No filters applied \u2014 open to narrow the list of prospective bidders',
+        onClear: () => this.setState({ ackF: { ack: {}, prebid: {}, add: {} }, liveMsg: 'Filters cleared' }) },
+      ackTools: editing ? [] : [
+        { key: 'export', type: 'button', label: 'Export Acknowledgments', icon: 'download', keep: 5, onClick: () => this.setState({ liveMsg: 'Export Acknowledgments (prototype: no file)' }) },
+        { key: 'remind', type: 'button', label: 'Send Reminder', icon: 'mail', keep: 7, onClick: askReminder }
+      ],
+      ackSortAria: { vendor: ackAria('vendor'), prebid: ackAria('prebid') }, ackSortBy: { vendor: ackSortTo('vendor'), prebid: ackSortTo('prebid') },
+      ackCols: cols.map((a) => { const notice = a.emails.find((m) => m.type === 'Addenda Notice'); const n = req.filter((v) => a.acks[v.id]).length;
+        return { label: 'Addendum ' + a.num + ' (' + n + '/' + req.length + ')', sortLabel: 'Sort by Addendum ' + a.num + ', ' + n + ' of ' + req.length + ' acknowledged',
+          sent: notice ? notice.sent : (a.released || 'Not released'), infoLabel: 'Addendum ' + a.num + ' details',
+          popTitle: 'Addendum ' + a.num + ': ' + a.title, ackText: n + ' of ' + req.length + ' prospective bidders',
+          emailsText: a.emails.length + (a.emails.length === 1 ? ' email' : ' emails') + (notice ? ' \u2022 notice sent to ' + notice.recipients.length + ' recipients' : ''),
+          hasAttach: (a.attachments || []).length > 0, attachText: (a.attachments || []).join(', '), desc: a.desc,
+          aria: ackAria(a.id), sort: ackSortTo(a.id) }; }),
+      popMenuProps: { modal: false },
+      popTriggerProps: { style: { all: 'unset', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', width: '24px', height: '24px', borderRadius: 'var(--Border-Radius-XS)', cursor: 'pointer', color: 'var(--Icon-Secondary)' } },
+      popContentProps: { align: 'start', sideOffset: 4, collisionPadding: 8, style: { padding: 0, zIndex: 50 } },
+      ackRows, ackNoRows: ackRows.length === 0, ackColSpan: 3 + cols.length,
+      ackEmptyText: live.length === 0 ? 'No released addenda need acknowledgment.' : 'No vendors match the search or filters.',
+      ackHw: { vendor: { className: 'ae-pin', style: { width: '300px', minWidth: '300px', maxWidth: '300px' } }, prebid: { style: { width: '176px' } }, add: { style: { width: '248px' } } },
+      // Data columns fixed (Vendor 300, Pre-Bid 176, each addendum 248); a trailing filler column (no width) takes any extra width so rows reach the right edge.
+      // min-width = sum of the data columns, so the table scrolls sideways when the page is narrower.
+      ackTableProps: { style: { width: '100%', minWidth: (300 + 176 + 248 * cols.length) + 'px' } },
+      exportAck: () => this.setState({ liveMsg: 'Export Acknowledgments (prototype: no file)' }),
+      noMissing: missing.length === 0, reminderTip: missing.length ? 'Send an Addenda Reminder to ' + missing.length + ' bidders' : 'Every bidder has acknowledged every addendum',
+      askReminder,
+      reminderOpen: s.reminderOpen,
+      reminderText: missing.length ? 'An Addenda Reminder email goes to the ' + missing.length + ' prospective bidders in Bidder status who have not acknowledged every released addendum:' : 'Every bidder has acknowledged every addendum. No reminder is needed.',
+      reminderNames: missing.map((v) => v.name),
+      reminderCancel: () => this.setState({ reminderOpen: false }),
+      reminderSend: () => {
+        const now = this._now(); const ms = this._missing(this.state.d);
+        const addenda = this.state.d.addenda.map((a) => {
+          if (!(a.state === 'released' || a.state === 'recallPending')) return a;
+          const who = ms.filter((v) => !a.acks[v.id]); if (!who.length) return a;
+          return { ...a, emails: [...a.emails, { id: 'r' + now.ts + a.id, type: 'Addenda Reminder', sent: now.text, ts: now.ts, subject: 'Reminder: please acknowledge all addenda for [Solicitation name] (RFQ-00-000)', recipients: who.map((v) => ({ name: v.name, email: v.email })), body: 'Our records show you have not acknowledged all addenda for [Solicitation name] (RFQ-00-000). Please sign in to the Vendor Portal and acknowledge each addendum before you submit.', publicPosted: false, attachments: [] }] };
+        });
+        this.setState({ d: { ...this.state.d, addenda }, reminderOpen: false, liveMsg: 'Addenda Reminder sent to ' + ms.length + ' bidders.' });
+      },
+      post, postWarn: 'Every planholder is notified by email, the bid due date moves out a mandatory 7 days, and the Publish and Receive Offers stage on the workflow gets longer. Click Apply to queue the addendum for release. When you save the Solicitation, the addendum will be released.',
+      recallOpen: s.recallOpen, recallTitle: recallA ? 'Recall Addendum ' + recallA.num : 'Recall Addendum',
+      recallKeep: () => this.setState({ recallOpen: false, recallId: null }),
+      recallConfirm: () => { const a = recallA; this.setState({ d: { ...d, addenda: d.addenda.map((x) => (x.id === s.recallId ? { ...x, state: 'recallPending' } : x)) }, recallOpen: false, recallId: null, liveMsg: 'Addendum ' + (a ? a.num : '') + ' will be recalled when you choose Save.' }); },
+      dirtyOpen: s.dirtyOpen, dirtyStay: () => this.setState({ dirtyOpen: false }), dirtyDiscard: () => this._close(true),
+
+      // Mode: Post and Recall are staged and take effect with Save (legacy: Save Bid and Publish); Cancel discards them.
+      startEdit: () => { this._snapshot = this.state.d; this.setState({ editing: true, liveMsg: 'Edit Mode on' }); },
+      cancelEdit: () => this.setState({ editing: false, d: this._snapshot || this.state.d, panel: null, liveMsg: 'Edit Mode off. Changes discarded.' }),
+      saveEdit: () => {
+        const now = this._now(); const notify = this._vendors().filter((v) => v.status !== 'nocomm');
+        const addenda = this.state.d.addenda.map((a) => {
+          if (a.state === 'pending') return { ...a, state: 'released', released: now.date, acks: {}, emails: [{ id: 'n' + now.ts + a.id, type: 'Addenda Notice', sent: now.text, ts: now.ts, subject: 'Addendum Issued for [Solicitation name] (RFQ-00-000), with a new submission due date', recipients: notify.map((v) => ({ name: v.name, email: v.email })), body: 'This is a notification that a new addendum has been issued for [Solicitation name] (RFQ-00-000). The submission due date was extended 7 days.', publicPosted: false, attachments: [] }] };
+          if (a.state === 'recallPending') return { ...a, state: 'recalled', emails: [...a.emails, { id: 'c' + now.ts + a.id, type: 'Addenda Recall Notice', sent: now.text, ts: now.ts, subject: 'Addendum ' + a.num + ' Recalled for [Solicitation name] (RFQ-00-000)', recipients: notify.map((v) => ({ name: v.name, email: v.email })), body: 'Addendum ' + a.num + ' for [Solicitation name] (RFQ-00-000) has been recalled. It no longer applies and no longer needs acknowledgment.', publicPosted: false, attachments: [] }] };
+          return a;
+        });
+        this._snapshot = { ...this.state.d, addenda };
+        this.setState({ editing: false, d: this._snapshot, panel: null, liveMsg: 'Edit Mode off. Changes saved.' });
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>
